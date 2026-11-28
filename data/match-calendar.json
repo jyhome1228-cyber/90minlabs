@@ -17973,6 +17973,72 @@
     },
     {
       "date": "2026-11-28",
+      "time": "21:30",
+      "league": "championship",
+      "home": "Blackburn Rovers",
+      "away": "Charlton Athletic",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-28",
+      "time": "21:30",
+      "league": "championship",
+      "home": "Lincoln City",
+      "away": "Wolverhampton Wanderers",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        0,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-28",
+      "time": "21:30",
+      "league": "championship",
+      "home": "Preston North End",
+      "away": "Norwich City",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-28",
       "time": "22:00",
       "league": "laliga",
       "home": "Real Betis",
@@ -17983,35 +18049,20 @@
       "awayTeam": "Rayo Vallecano",
       "awayTeamLeague": "laliga",
       "awayCrest": 87,
-      "status": "scheduled",
-      "round": "14"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "22:30",
-      "league": "championship",
-      "home": "Blackburn Rovers",
-      "away": "Charlton Athletic",
-      "status": "scheduled",
-      "round": "18"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "22:30",
-      "league": "championship",
-      "home": "Lincoln City",
-      "away": "Wolverhampton Wanderers",
-      "status": "scheduled",
-      "round": "18"
-    },
-    {
-      "date": "2026-11-28",
-      "time": "22:30",
-      "league": "championship",
-      "home": "Preston North End",
-      "away": "Norwich City",
-      "status": "scheduled",
-      "round": "18"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-28",
@@ -18024,8 +18075,20 @@
       "awayTeam": "Parma",
       "awayTeamLeague": "seriea",
       "awayCrest": 112,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        3,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/lazio-title-dream-gains-momentum-with-2-1-win-torino-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/lazio-title-dream-gains-momentum-with-2-1-win-torino-2026-11-28/",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-28",
@@ -18038,8 +18101,20 @@
       "homeCrest": 1,
       "awayTeam": "Elversberg",
       "awayTeamLeague": "bundesliga",
-      "status": "scheduled",
-      "round": "11"
+      "status": "finished",
+      "round": "11",
+      "score": [
+        5,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+      "scoreSourceUrls": [
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-28",
@@ -18053,8 +18128,20 @@
       "awayTeam": "Union Berlin",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 28,
-      "status": "scheduled",
-      "round": "11"
+      "status": "finished",
+      "round": "11",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+      "scoreSourceUrls": [
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-28",
@@ -18068,8 +18155,20 @@
       "awayTeam": "Bayern München",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 5,
-      "status": "scheduled",
-      "round": "11"
+      "status": "finished",
+      "round": "11",
+      "score": [
+        0,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.hsv.de/teams/maenner/spielplan",
+      "scoreSourceUrls": [
+        "https://www.hsv.de/teams/maenner/spielplan",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-28",
@@ -18082,8 +18181,20 @@
       "awayTeam": "Schalke",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 6,
-      "status": "scheduled",
-      "round": "11"
+      "status": "finished",
+      "round": "11",
+      "score": [
+        8,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+      "scoreSourceUrls": [
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18096,8 +18207,20 @@
       "homeCrest": 341,
       "awayTeam": "Coventry City",
       "awayTeamLeague": "epl",
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        3,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-leeds-aston-villa-latest-news-9vtdgm27v",
+      "scoreSourceUrls": [
+        "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-leeds-aston-villa-latest-news-9vtdgm27v",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18111,8 +18234,175 @@
       "awayTeam": "Brentford",
       "awayTeamLeague": "epl",
       "awayCrest": 402,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        0,
+        4
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/pochettinos-old-trafford-debut-turns-sour-united-lose-4-0-brentford-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/pochettinos-old-trafford-debut-turns-sour-united-lose-4-0-brentford-2026-11-28/",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Birmingham City",
+      "away": "Bolton Wanderers",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        2,
+        4
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Derby County",
+      "away": "Watford",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        0,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.skysports.com/football/news/13616454/derby-watford",
+        "https://www.dcfc.co.uk/news/2026/11/tickets-watford-h",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Millwall",
+      "away": "Burnley",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Queens Park Rangers",
+      "away": "Sheffield United",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "00:00",
+      "league": "championship",
+      "home": "West Bromwich Albion",
+      "away": "Bristol City",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "00:00",
+      "league": "championship",
+      "home": "West Ham United",
+      "away": "Stoke City",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+    },
+    {
+      "date": "2026-11-29",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Wrexham",
+      "away": "Portsmouth",
+      "status": "finished",
+      "round": "18",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/championship/fixtures-results",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/championship/fixtures-results",
+        "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw",
+        "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00",
+      "kickoffCorrectionSourceUrl": "https://www.footballwebpages.co.uk/national-league/national-league/fixtures-results/championship"
     },
     {
       "date": "2026-11-29",
@@ -18125,71 +18415,20 @@
       "awayTeam": "Athletic Club",
       "awayTeamLeague": "laliga",
       "awayCrest": 77,
-      "status": "scheduled",
-      "round": "14"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Birmingham City",
-      "away": "Bolton Wanderers",
-      "status": "scheduled",
-      "round": "18"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Derby County",
-      "away": "Watford",
-      "status": "scheduled",
-      "round": "18"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Millwall",
-      "away": "Burnley",
-      "status": "scheduled",
-      "round": "18"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Queens Park Rangers",
-      "away": "Sheffield United",
-      "status": "scheduled",
-      "round": "18"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "01:00",
-      "league": "championship",
-      "home": "West Bromwich Albion",
-      "away": "Bristol City",
-      "status": "scheduled",
-      "round": "18"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "01:00",
-      "league": "championship",
-      "home": "West Ham United",
-      "away": "Stoke City",
-      "status": "scheduled",
-      "round": "18"
-    },
-    {
-      "date": "2026-11-29",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Wrexham",
-      "away": "Portsmouth",
-      "status": "scheduled",
-      "round": "18"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        3,
+        4
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/14"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18202,8 +18441,20 @@
       "awayTeam": "Lens",
       "awayTeamLeague": "ligue1",
       "awayCrest": 546,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        2,
+        5
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+        "https://www.footballwebpages.co.uk/french-ligue-1/fixtures-results",
+        "https://www.footballwebpages.co.uk/french-ligue-1/20261128"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18217,8 +18468,20 @@
       "awayTeam": "Lazio",
       "awayTeamLeague": "seriea",
       "awayCrest": 110,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/lazio-title-dream-gains-momentum-with-2-1-win-torino-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/lazio-title-dream-gains-momentum-with-2-1-win-torino-2026-11-28/",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/28"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18232,8 +18495,20 @@
       "awayTeam": "Eintracht Frankfurt",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 19,
-      "status": "scheduled",
-      "round": "11"
+      "status": "finished",
+      "round": "11",
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-eintracht-frankfurt-match-report-highlights-matchday-11-40195",
+      "scoreSourceUrls": [
+        "https://www.bundesliga.com/en/bundesliga/news/vfb-stuttgart-eintracht-frankfurt-match-report-highlights-matchday-11-40195",
+        "https://en.eintracht.de/news/packendes-remis-gegen-den-vfb-180667/",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/28"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18247,8 +18522,20 @@
       "awayTeam": "Aston Villa",
       "awayTeamLeague": "epl",
       "awayCrest": 58,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-leeds-aston-villa-latest-news-9vtdgm27v",
+      "scoreSourceUrls": [
+        "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-manchester-united-leeds-aston-villa-latest-news-9vtdgm27v",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/28"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18262,8 +18549,20 @@
       "awayTeam": "Atlético de Madrid",
       "awayTeamLeague": "laliga",
       "awayCrest": 78,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        2,
+        3
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/real-madrids-unbeaten-home-record-ends-shock-defeat-by-alaves-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/real-madrids-unbeaten-home-record-ends-shock-defeat-by-alaves-2026-11-28/",
+        "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/28"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18275,8 +18574,20 @@
       "homeTeamLeague": "ligue1",
       "awayTeam": "Strasbourg",
       "awayTeamLeague": "ligue1",
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        1,
+        3
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+        "https://www.footballwebpages.co.uk/french-ligue-1/fixtures-results",
+        "https://www.footballwebpages.co.uk/french-ligue-1/20261128"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18289,8 +18600,20 @@
       "awayTeam": "Lille",
       "awayTeamLeague": "ligue1",
       "awayCrest": 521,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+        "https://www.footballwebpages.co.uk/french-ligue-1/fixtures-results",
+        "https://www.footballwebpages.co.uk/french-ligue-1/20261128"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18303,8 +18626,20 @@
       "homeCrest": 522,
       "awayTeam": "Troyes",
       "awayTeamLeague": "ligue1",
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        4,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+        "https://www.footballwebpages.co.uk/french-ligue-1/fixtures-results",
+        "https://www.footballwebpages.co.uk/french-ligue-1/20261128"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18318,8 +18653,20 @@
       "awayTeam": "Lorient",
       "awayTeamLeague": "ligue1",
       "awayCrest": 525,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/psg-extend-ligue-1-lead-five-goal-sima-steals-spotlight-lens-2026-11-28/",
+        "https://www.footballwebpages.co.uk/french-ligue-1/fixtures-results",
+        "https://www.footballwebpages.co.uk/french-ligue-1/20261128"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18333,8 +18680,20 @@
       "awayTeam": "Genoa",
       "awayTeamLeague": "seriea",
       "awayCrest": 107,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        4,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/lazio-title-dream-gains-momentum-with-2-1-win-torino-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/lazio-title-dream-gains-momentum-with-2-1-win-torino-2026-11-28/",
+        "https://sports.yahoo.com/soccer/articles/serie-inter-4-0-genoa-213900331.html",
+        "https://www.inter.it/en/match_center/5382"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18348,8 +18707,20 @@
       "awayTeam": "Deportivo Alavés",
       "awayTeamLeague": "laliga",
       "awayCrest": 263,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/real-madrids-unbeaten-home-record-ends-shock-defeat-by-alaves-2026-11-28/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/real-madrids-unbeaten-home-record-ends-shock-defeat-by-alaves-2026-11-28/",
+        "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/28"
+      ],
+      "scoreVerifiedAtKst": "2026-11-29T08:55:24+09:00"
     },
     {
       "date": "2026-11-29",
@@ -40648,7 +41019,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-11-28T09:00:00+09:00",
+  "verifiedAtKst": "2026-11-29T08:55:24+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",

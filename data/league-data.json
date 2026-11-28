@@ -3,7 +3,7 @@
   "leagues": {
     "epl": {
       "standings": {
-        "updatedAt": "2026-11-28T09:00:00+09:00",
+        "updatedAt": "2026-11-29T08:55:24+09:00",
         "sourceUrl": "https://scoremondo.com/en/competition/england-premier-league-538/standings",
         "rows": [
           {
@@ -48,6 +48,26 @@
           },
           {
             "rank": 5,
+            "team": "Brentford",
+            "played": 12,
+            "won": 5,
+            "drawn": 5,
+            "lost": 2,
+            "goalDifference": 13,
+            "points": 20
+          },
+          {
+            "rank": 6,
+            "team": "Leeds United",
+            "played": 12,
+            "won": 5,
+            "drawn": 5,
+            "lost": 2,
+            "goalDifference": 8,
+            "points": 20
+          },
+          {
+            "rank": 7,
             "team": "Bournemouth",
             "played": 11,
             "won": 5,
@@ -55,26 +75,6 @@
             "lost": 3,
             "goalDifference": 4,
             "points": 18
-          },
-          {
-            "rank": 6,
-            "team": "Brentford",
-            "played": 11,
-            "won": 4,
-            "drawn": 5,
-            "lost": 2,
-            "goalDifference": 9,
-            "points": 17
-          },
-          {
-            "rank": 7,
-            "team": "Leeds United",
-            "played": 11,
-            "won": 4,
-            "drawn": 5,
-            "lost": 2,
-            "goalDifference": 5,
-            "points": 17
           },
           {
             "rank": 8,
@@ -108,22 +108,22 @@
           },
           {
             "rank": 11,
+            "team": "Aston Villa",
+            "played": 12,
+            "won": 3,
+            "drawn": 6,
+            "lost": 3,
+            "goalDifference": -3,
+            "points": 15
+          },
+          {
+            "rank": 12,
             "team": "Hull City",
             "played": 11,
             "won": 3,
             "drawn": 5,
             "lost": 3,
             "goalDifference": 2,
-            "points": 14
-          },
-          {
-            "rank": 12,
-            "team": "Aston Villa",
-            "played": 11,
-            "won": 3,
-            "drawn": 5,
-            "lost": 3,
-            "goalDifference": -3,
             "points": 14
           },
           {
@@ -148,32 +148,32 @@
           },
           {
             "rank": 15,
-            "team": "Coventry City",
-            "played": 11,
-            "won": 4,
-            "drawn": 0,
-            "lost": 7,
-            "goalDifference": -8,
+            "team": "Ipswich Town",
+            "played": 12,
+            "won": 3,
+            "drawn": 3,
+            "lost": 6,
+            "goalDifference": -7,
             "points": 12
           },
           {
             "rank": 16,
+            "team": "Coventry City",
+            "played": 12,
+            "won": 4,
+            "drawn": 0,
+            "lost": 8,
+            "goalDifference": -11,
+            "points": 12
+          },
+          {
+            "rank": 17,
             "team": "Fulham",
             "played": 11,
             "won": 2,
             "drawn": 5,
             "lost": 4,
             "goalDifference": -2,
-            "points": 11
-          },
-          {
-            "rank": 17,
-            "team": "Ipswich Town",
-            "played": 11,
-            "won": 3,
-            "drawn": 2,
-            "lost": 6,
-            "goalDifference": -7,
             "points": 11
           },
           {
@@ -189,11 +189,11 @@
           {
             "rank": 19,
             "team": "Manchester United",
-            "played": 11,
+            "played": 12,
             "won": 1,
             "drawn": 5,
-            "lost": 5,
-            "goalDifference": -9,
+            "lost": 6,
+            "goalDifference": -13,
             "points": 8
           },
           {
@@ -207,7 +207,7 @@
             "points": 7
           }
         ],
-        "supplementalSourceUrl": "https://www.premierleague.com/en/news/4772242/match-report-nottingham-forest-3-2-chelsea",
+        "supplementalSourceUrl": "https://github.com/jyhome1228-cyber/90minlabs/blob/main/data/match-calendar.json",
         "provisional": true,
         "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정 및 승점 삭감 등은 공식 순위와 다를 수 있습니다."
       },
@@ -268,21 +268,31 @@
     },
     "seriea": {
       "standings": {
-        "updatedAt": "2026-11-28T09:00:00+09:00",
+        "updatedAt": "2026-11-29T08:55:24+09:00",
         "sourceUrl": "https://www.legaseriea.it/serie-a/classifica?lang=en",
         "rows": [
           {
             "rank": 1,
             "team": "Lazio",
-            "played": 12,
-            "won": 10,
+            "played": 13,
+            "won": 11,
             "drawn": 2,
             "lost": 0,
+            "goalDifference": 20,
+            "points": 35
+          },
+          {
+            "rank": 2,
+            "team": "Inter",
+            "played": 13,
+            "won": 10,
+            "drawn": 2,
+            "lost": 1,
             "goalDifference": 19,
             "points": 32
           },
           {
-            "rank": 2,
+            "rank": 3,
             "team": "Roma",
             "played": 12,
             "won": 9,
@@ -290,16 +300,6 @@
             "lost": 0,
             "goalDifference": 25,
             "points": 30
-          },
-          {
-            "rank": 3,
-            "team": "Inter",
-            "played": 12,
-            "won": 9,
-            "drawn": 2,
-            "lost": 1,
-            "goalDifference": 15,
-            "points": 29
           },
           {
             "rank": 4,
@@ -323,6 +323,16 @@
           },
           {
             "rank": 6,
+            "team": "Frosinone",
+            "played": 13,
+            "won": 7,
+            "drawn": 2,
+            "lost": 4,
+            "goalDifference": 8,
+            "points": 23
+          },
+          {
+            "rank": 7,
             "team": "Juventus",
             "played": 12,
             "won": 6,
@@ -330,16 +340,6 @@
             "lost": 3,
             "goalDifference": 7,
             "points": 21
-          },
-          {
-            "rank": 7,
-            "team": "Frosinone",
-            "played": 12,
-            "won": 6,
-            "drawn": 2,
-            "lost": 4,
-            "goalDifference": 5,
-            "points": 20
           },
           {
             "rank": 8,
@@ -364,11 +364,11 @@
           {
             "rank": 10,
             "team": "Genoa",
-            "played": 12,
+            "played": 13,
             "won": 5,
             "drawn": 1,
-            "lost": 6,
-            "goalDifference": -3,
+            "lost": 7,
+            "goalDifference": -7,
             "points": 16
           },
           {
@@ -394,11 +394,11 @@
           {
             "rank": 13,
             "team": "Torino",
-            "played": 12,
+            "played": 13,
             "won": 4,
             "drawn": 2,
-            "lost": 6,
-            "goalDifference": -3,
+            "lost": 7,
+            "goalDifference": -4,
             "points": 14
           },
           {
@@ -433,21 +433,21 @@
           },
           {
             "rank": 17,
-            "team": "Parma",
-            "played": 12,
-            "won": 2,
-            "drawn": 2,
-            "lost": 8,
-            "goalDifference": -12,
-            "points": 8
-          },
-          {
-            "rank": 18,
             "team": "Sassuolo",
             "played": 12,
             "won": 2,
             "drawn": 2,
             "lost": 8,
+            "goalDifference": -15,
+            "points": 8
+          },
+          {
+            "rank": 18,
+            "team": "Parma",
+            "played": 13,
+            "won": 2,
+            "drawn": 2,
+            "lost": 9,
             "goalDifference": -15,
             "points": 8
           },
@@ -472,7 +472,7 @@
             "points": 6
           }
         ],
-        "supplementalSourceUrl": "https://sport.sky.it/calcio/serie-a/partite/2026/giornata-13/venezia-bologna/video-highlights",
+        "supplementalSourceUrl": "https://github.com/jyhome1228-cyber/90minlabs/blob/main/data/match-calendar.json",
         "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정 및 승점 삭감 등은 공식 순위와 다를 수 있습니다.",
         "provisional": true
       },
@@ -533,7 +533,7 @@
     },
     "bundesliga": {
       "standings": {
-        "updatedAt": "2026-11-28T09:00:00+09:00",
+        "updatedAt": "2026-11-29T08:55:24+09:00",
         "sourceUrl": "https://www.bundesliga.com/en/bundesliga/table/2026-2027",
         "rows": [
           {
@@ -549,12 +549,12 @@
           {
             "rank": 2,
             "team": "Bayern München",
-            "played": 10,
+            "played": 11,
             "won": 6,
-            "drawn": 4,
+            "drawn": 5,
             "lost": 0,
             "goalDifference": 20,
-            "points": 22
+            "points": 23
           },
           {
             "rank": 3,
@@ -599,35 +599,75 @@
           {
             "rank": 7,
             "team": "Eintracht Frankfurt",
-            "played": 10,
+            "played": 11,
             "won": 4,
-            "drawn": 3,
+            "drawn": 4,
             "lost": 3,
             "goalDifference": -4,
-            "points": 15
+            "points": 16
           },
           {
             "rank": 8,
             "team": "Stuttgart",
-            "played": 10,
+            "played": 11,
             "won": 4,
-            "drawn": 1,
+            "drawn": 2,
             "lost": 5,
             "goalDifference": 0,
-            "points": 13
+            "points": 14
           },
           {
             "rank": 9,
-            "team": "Elversberg",
-            "played": 10,
-            "won": 4,
-            "drawn": 1,
-            "lost": 5,
-            "goalDifference": -2,
+            "team": "Köln",
+            "played": 11,
+            "won": 3,
+            "drawn": 4,
+            "lost": 4,
+            "goalDifference": 1,
             "points": 13
           },
           {
             "rank": 10,
+            "team": "Paderborn",
+            "played": 11,
+            "won": 3,
+            "drawn": 4,
+            "lost": 4,
+            "goalDifference": 0,
+            "points": 13
+          },
+          {
+            "rank": 11,
+            "team": "Mainz",
+            "played": 11,
+            "won": 4,
+            "drawn": 1,
+            "lost": 6,
+            "goalDifference": -2,
+            "points": 13
+          },
+          {
+            "rank": 12,
+            "team": "Elversberg",
+            "played": 11,
+            "won": 4,
+            "drawn": 1,
+            "lost": 6,
+            "goalDifference": -7,
+            "points": 13
+          },
+          {
+            "rank": 13,
+            "team": "Hamburg",
+            "played": 11,
+            "won": 4,
+            "drawn": 1,
+            "lost": 6,
+            "goalDifference": -14,
+            "points": 13
+          },
+          {
+            "rank": 14,
             "team": "Augsburg",
             "played": 10,
             "won": 3,
@@ -637,7 +677,7 @@
             "points": 12
           },
           {
-            "rank": 11,
+            "rank": 15,
             "team": "Hoffenheim",
             "played": 10,
             "won": 4,
@@ -647,63 +687,23 @@
             "points": 12
           },
           {
-            "rank": 12,
-            "team": "Hamburg",
-            "played": 10,
-            "won": 4,
-            "drawn": 0,
-            "lost": 6,
-            "goalDifference": -14,
-            "points": 12
-          },
-          {
-            "rank": 13,
-            "team": "Mainz",
-            "played": 10,
-            "won": 3,
-            "drawn": 1,
-            "lost": 6,
-            "goalDifference": -3,
-            "points": 10
-          },
-          {
-            "rank": 14,
-            "team": "Köln",
-            "played": 10,
-            "won": 2,
-            "drawn": 4,
-            "lost": 4,
-            "goalDifference": -4,
-            "points": 10
-          },
-          {
-            "rank": 15,
-            "team": "Paderborn",
-            "played": 10,
-            "won": 2,
-            "drawn": 4,
-            "lost": 4,
-            "goalDifference": -7,
-            "points": 10
-          },
-          {
             "rank": 16,
             "team": "Schalke",
-            "played": 10,
+            "played": 11,
             "won": 1,
             "drawn": 4,
-            "lost": 5,
-            "goalDifference": -6,
+            "lost": 6,
+            "goalDifference": -13,
             "points": 7
           },
           {
             "rank": 17,
             "team": "Union Berlin",
-            "played": 10,
+            "played": 11,
             "won": 1,
             "drawn": 4,
-            "lost": 5,
-            "goalDifference": -18,
+            "lost": 6,
+            "goalDifference": -19,
             "points": 7
           },
           {
@@ -717,7 +717,7 @@
             "points": 5
           }
         ],
-        "supplementalSourceUrl": "https://www.bundesliga.com/en/bundesliga/news/werder-bremen-borussia-monchengladbach-match-report-highlights-matchday-11-fullkrug-40169",
+        "supplementalSourceUrl": "https://github.com/jyhome1228-cyber/90minlabs/blob/main/data/match-calendar.json",
         "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정 및 승점 삭감 등은 공식 순위와 다를 수 있습니다.",
         "provisional": true
       },
@@ -766,18 +766,18 @@
     },
     "ligue1": {
       "standings": {
-        "updatedAt": "2026-11-28T09:00:00+09:00",
+        "updatedAt": "2026-11-29T08:55:24+09:00",
         "sourceUrl": "https://www.ninetyminutesplus.com/league/ligue-1/standings",
         "rows": [
           {
             "rank": 1,
             "team": "Paris Saint-Germain",
-            "played": 11,
-            "won": 8,
+            "played": 12,
+            "won": 9,
             "drawn": 2,
             "lost": 1,
-            "goalDifference": 13,
-            "points": 26
+            "goalDifference": 15,
+            "points": 29
           },
           {
             "rank": 2,
@@ -802,11 +802,11 @@
           {
             "rank": 4,
             "team": "Lille",
-            "played": 11,
+            "played": 12,
             "won": 6,
             "drawn": 3,
-            "lost": 2,
-            "goalDifference": 6,
+            "lost": 3,
+            "goalDifference": 5,
             "points": 21
           },
           {
@@ -821,6 +821,16 @@
           },
           {
             "rank": 6,
+            "team": "Nice",
+            "played": 12,
+            "won": 6,
+            "drawn": 2,
+            "lost": 4,
+            "goalDifference": 5,
+            "points": 20
+          },
+          {
+            "rank": 7,
             "team": "Marseille",
             "played": 11,
             "won": 6,
@@ -830,17 +840,17 @@
             "points": 18
           },
           {
-            "rank": 7,
-            "team": "Nice",
-            "played": 11,
+            "rank": 8,
+            "team": "Lens",
+            "played": 12,
             "won": 5,
             "drawn": 2,
-            "lost": 4,
-            "goalDifference": 2,
+            "lost": 5,
+            "goalDifference": 5,
             "points": 17
           },
           {
-            "rank": 8,
+            "rank": 9,
             "team": "Monaco",
             "played": 11,
             "won": 4,
@@ -850,7 +860,7 @@
             "points": 17
           },
           {
-            "rank": 9,
+            "rank": 10,
             "team": "Rennes",
             "played": 11,
             "won": 5,
@@ -860,24 +870,14 @@
             "points": 17
           },
           {
-            "rank": 10,
+            "rank": 11,
             "team": "Lorient",
-            "played": 11,
+            "played": 12,
             "won": 4,
             "drawn": 4,
-            "lost": 3,
-            "goalDifference": 1,
+            "lost": 4,
+            "goalDifference": -1,
             "points": 16
-          },
-          {
-            "rank": 11,
-            "team": "Lens",
-            "played": 11,
-            "won": 4,
-            "drawn": 2,
-            "lost": 5,
-            "goalDifference": 2,
-            "points": 14
           },
           {
             "rank": 12,
@@ -892,22 +892,22 @@
           {
             "rank": 13,
             "team": "Le Mans",
-            "played": 11,
-            "won": 2,
+            "played": 12,
+            "won": 3,
             "drawn": 5,
             "lost": 4,
-            "goalDifference": -6,
-            "points": 11
+            "goalDifference": -5,
+            "points": 14
           },
           {
             "rank": 14,
-            "team": "Troyes",
-            "played": 11,
-            "won": 3,
-            "drawn": 2,
-            "lost": 6,
-            "goalDifference": -8,
-            "points": 11
+            "team": "Strasbourg",
+            "played": 12,
+            "won": 4,
+            "drawn": 1,
+            "lost": 7,
+            "goalDifference": -3,
+            "points": 13
           },
           {
             "rank": 15,
@@ -921,37 +921,37 @@
           },
           {
             "rank": 16,
-            "team": "Strasbourg",
-            "played": 11,
+            "team": "Troyes",
+            "played": 12,
             "won": 3,
-            "drawn": 1,
+            "drawn": 2,
             "lost": 7,
-            "goalDifference": -5,
-            "points": 10
+            "goalDifference": -11,
+            "points": 11
           },
           {
             "rank": 17,
             "team": "Angers",
-            "played": 11,
+            "played": 12,
             "won": 2,
             "drawn": 2,
-            "lost": 7,
-            "goalDifference": -14,
+            "lost": 8,
+            "goalDifference": -17,
             "points": 8
           },
           {
             "rank": 18,
             "team": "Le Havre",
-            "played": 11,
+            "played": 12,
             "won": 0,
             "drawn": 2,
-            "lost": 9,
-            "goalDifference": -15,
+            "lost": 10,
+            "goalDifference": -17,
             "points": 2
           }
         ],
         "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정 및 승점 삭감 등은 공식 순위와 다를 수 있습니다.",
-        "supplementalSourceUrl": "https://www.reuters.com/sports/soccer/brest-go-third-ligue-1-with-1-0-win-over-paris-fc-2026-11-27/",
+        "supplementalSourceUrl": "https://github.com/jyhome1228-cyber/90minlabs/blob/main/data/match-calendar.json",
         "provisional": true
       },
       "scorers": {
@@ -1005,7 +1005,7 @@
     },
     "laliga": {
       "standings": {
-        "updatedAt": "2026-11-28T09:00:00+09:00",
+        "updatedAt": "2026-11-29T08:55:24+09:00",
         "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing",
         "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정 및 승점 삭감 등은 공식 순위와 다를 수 있습니다.",
         "rows": [
@@ -1021,32 +1021,32 @@
           },
           {
             "rank": 2,
-            "team": "Real Madrid",
-            "played": 13,
+            "team": "Atlético de Madrid",
+            "played": 14,
             "won": 11,
-            "drawn": 0,
+            "drawn": 1,
             "lost": 2,
-            "goalDifference": 22,
-            "points": 33
+            "goalDifference": 17,
+            "points": 34
           },
           {
             "rank": 3,
-            "team": "Atlético de Madrid",
-            "played": 13,
-            "won": 10,
-            "drawn": 1,
-            "lost": 2,
-            "goalDifference": 16,
-            "points": 31
+            "team": "Real Madrid",
+            "played": 14,
+            "won": 11,
+            "drawn": 0,
+            "lost": 3,
+            "goalDifference": 21,
+            "points": 33
           },
           {
             "rank": 4,
             "team": "Real Betis",
-            "played": 13,
+            "played": 14,
             "won": 8,
             "drawn": 3,
-            "lost": 2,
-            "goalDifference": 5,
+            "lost": 3,
+            "goalDifference": 4,
             "points": 27
           },
           {
@@ -1071,6 +1071,26 @@
           },
           {
             "rank": 7,
+            "team": "Athletic Club",
+            "played": 13,
+            "won": 5,
+            "drawn": 4,
+            "lost": 4,
+            "goalDifference": 4,
+            "points": 19
+          },
+          {
+            "rank": 8,
+            "team": "Deportivo Alavés",
+            "played": 14,
+            "won": 5,
+            "drawn": 4,
+            "lost": 5,
+            "goalDifference": 1,
+            "points": 19
+          },
+          {
+            "rank": 9,
             "team": "Sevilla FC",
             "played": 13,
             "won": 5,
@@ -1078,26 +1098,6 @@
             "lost": 4,
             "goalDifference": -2,
             "points": 19
-          },
-          {
-            "rank": 8,
-            "team": "Athletic Club",
-            "played": 12,
-            "won": 4,
-            "drawn": 4,
-            "lost": 4,
-            "goalDifference": 3,
-            "points": 16
-          },
-          {
-            "rank": 9,
-            "team": "Deportivo Alavés",
-            "played": 13,
-            "won": 4,
-            "drawn": 4,
-            "lost": 5,
-            "goalDifference": 0,
-            "points": 16
           },
           {
             "rank": 10,
@@ -1131,6 +1131,16 @@
           },
           {
             "rank": 13,
+            "team": "Rayo Vallecano",
+            "played": 13,
+            "won": 4,
+            "drawn": 3,
+            "lost": 6,
+            "goalDifference": -6,
+            "points": 15
+          },
+          {
+            "rank": 14,
             "team": "CA Osasuna",
             "played": 13,
             "won": 4,
@@ -1140,7 +1150,7 @@
             "points": 15
           },
           {
-            "rank": 14,
+            "rank": 15,
             "team": "Celta",
             "played": 13,
             "won": 2,
@@ -1150,21 +1160,11 @@
             "points": 13
           },
           {
-            "rank": 15,
+            "rank": 16,
             "team": "Levante UD",
             "played": 14,
             "won": 2,
             "drawn": 6,
-            "lost": 6,
-            "goalDifference": -7,
-            "points": 12
-          },
-          {
-            "rank": 16,
-            "team": "Rayo Vallecano",
-            "played": 12,
-            "won": 3,
-            "drawn": 3,
             "lost": 6,
             "goalDifference": -7,
             "points": 12
@@ -1192,25 +1192,25 @@
           {
             "rank": 19,
             "team": "Elche CF",
-            "played": 13,
+            "played": 14,
             "won": 2,
             "drawn": 5,
-            "lost": 6,
-            "goalDifference": -6,
+            "lost": 7,
+            "goalDifference": -7,
             "points": 11
           },
           {
             "rank": 20,
             "team": "Málaga CF",
-            "played": 13,
+            "played": 14,
             "won": 0,
             "drawn": 5,
-            "lost": 8,
-            "goalDifference": -15,
+            "lost": 9,
+            "goalDifference": -16,
             "points": 5
           }
         ],
-        "supplementalSourceUrl": "https://cadenaser.com/cantabria/2026/11/27/pablo-garcia-sube-al-racing-a-conference-league-1-3-radio-santander/",
+        "supplementalSourceUrl": "https://github.com/jyhome1228-cyber/90minlabs/blob/main/data/match-calendar.json",
         "provisional": true
       },
       "scorers": {
