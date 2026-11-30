@@ -8,9 +8,20 @@
       "team": "Arsenal",
       "league": "epl",
       "matchName": "Arsenal",
-      "lastMatchDate": "2026-11-24",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Arsenal",
+          "away": "Man City",
+          "homeScore": 2,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-24",
           "home": "Arsenal",
@@ -94,24 +105,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Arsenal",
-          "away": "Chelsea",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-31",
-          "home": "Aston Villa",
-          "away": "Arsenal",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "2",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -119,9 +112,20 @@
       "team": "Brighton",
       "league": "epl",
       "matchName": "Brighton",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Brighton",
+          "away": "Newcastle",
+          "homeScore": 0,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Brighton",
@@ -205,15 +209,6 @@
           "awayScore": 5,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Brighton",
-          "away": "Leeds",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -221,9 +216,20 @@
       "team": "Manchester City",
       "league": "epl",
       "matchName": "Man City",
-      "lastMatchDate": "2026-11-24",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Arsenal",
+          "away": "Man City",
+          "homeScore": 2,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-24",
           "home": "Man City",
@@ -307,24 +313,6 @@
           "awayScore": 1,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Man City",
-          "away": "Coventry",
-          "homeScore": 1,
-          "awayScore": 0,
-          "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-28",
-          "home": "Crystal Palace",
-          "away": "Man City",
-          "homeScore": 1,
-          "awayScore": 4,
-          "round": "2",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -332,9 +320,20 @@
       "team": "Liverpool",
       "league": "epl",
       "matchName": "Liverpool",
-      "lastMatchDate": "2026-11-25",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Everton",
+          "away": "Liverpool",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-25",
           "home": "Club Brugge",
@@ -419,24 +418,6 @@
           "awayScore": 0,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-04",
-          "home": "Ipswich",
-          "away": "Liverpool",
-          "homeScore": 0,
-          "awayScore": 2,
-          "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "Liverpool",
-          "away": "Nott'm Forest",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "2",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -446,9 +427,20 @@
       "team": "Bournemouth",
       "league": "epl",
       "matchName": "Bournemouth",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Fulham",
+          "away": "Bournemouth",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Celta",
@@ -531,15 +523,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Newcastle",
-          "away": "Bournemouth",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -654,9 +637,20 @@
       "team": "Everton",
       "league": "epl",
       "matchName": "Everton",
-      "lastMatchDate": "2026-11-23",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Everton",
+          "away": "Liverpool",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-23",
           "home": "Brentford",
@@ -737,15 +731,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "Bournemouth",
-          "away": "Everton",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "2",
           "provider": "fixturedl"
         }
       ]
@@ -859,9 +844,20 @@
       "team": "Tottenham",
       "league": "epl",
       "matchName": "Spurs",
-      "lastMatchDate": "2026-11-21",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Sunderland",
+          "away": "Spurs",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-21",
           "home": "Spurs",
@@ -941,15 +937,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "Spurs",
-          "away": "Newcastle",
-          "homeScore": 0,
-          "awayScore": 2,
-          "round": "2",
           "provider": "fixturedl"
         }
       ]
@@ -1065,9 +1052,20 @@
       "team": "Hull City",
       "league": "epl",
       "matchName": "Hull",
-      "lastMatchDate": "2026-11-22",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Crystal Palace",
+          "away": "Hull",
+          "homeScore": 2,
+          "awayScore": 3,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-22",
           "home": "Hull",
@@ -1147,15 +1145,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "Coventry",
-          "away": "Hull",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "2",
           "provider": "fixturedl"
         }
       ]
@@ -1273,9 +1262,20 @@
       "team": "Newcastle",
       "league": "epl",
       "matchName": "Newcastle",
-      "lastMatchDate": "2026-11-21",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Brighton",
+          "away": "Newcastle",
+          "homeScore": 0,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-21",
           "home": "Newcastle",
@@ -1355,15 +1355,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "Spurs",
-          "away": "Newcastle",
-          "homeScore": 0,
-          "awayScore": 2,
-          "round": "2",
           "provider": "fixturedl"
         }
       ]
@@ -1478,9 +1469,20 @@
       "team": "Fulham",
       "league": "epl",
       "matchName": "Fulham",
-      "lastMatchDate": "2026-11-21",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Fulham",
+          "away": "Bournemouth",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-21",
           "home": "Man City",
@@ -1560,15 +1562,6 @@
           "homeScore": 2,
           "awayScore": 3,
           "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-30",
-          "home": "Sunderland",
-          "away": "Fulham",
-          "homeScore": 1,
-          "awayScore": 0,
-          "round": "2",
           "provider": "fixturedl"
         }
       ]
@@ -1788,9 +1781,20 @@
       "team": "Sunderland",
       "league": "epl",
       "matchName": "Sunderland",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Sunderland",
+          "away": "Spurs",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Sunderland",
@@ -1873,15 +1877,6 @@
           "homeScore": 0,
           "awayScore": 2,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Brentford",
-          "away": "Sunderland",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -2002,9 +1997,20 @@
       "team": "Crystal Palace",
       "league": "epl",
       "matchName": "Crystal Palace",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Crystal Palace",
+          "away": "Hull",
+          "homeScore": 2,
+          "awayScore": 3,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Crystal Palace",
@@ -2087,15 +2093,6 @@
           "homeScore": 2,
           "awayScore": 3,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Fulham",
-          "away": "Crystal Palace",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -2210,9 +2207,20 @@
       "team": "Roma",
       "league": "seriea",
       "matchName": "Roma",
-      "lastMatchDate": "2026-11-25",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Roma",
+          "away": "Monza",
+          "homeScore": 4,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.legaseriea.it/serie-a",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-25",
           "home": "Paris",
@@ -2295,24 +2303,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-14",
-          "home": "Torino",
-          "away": "Roma",
-          "homeScore": 0,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Roma",
-          "away": "Atalanta",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -2538,9 +2528,20 @@
       "team": "Como",
       "league": "seriea",
       "matchName": "Como",
-      "lastMatchDate": "2026-11-24",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Como",
+          "away": "Juventus",
+          "homeScore": 3,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.juventus.com/it/news/articoli/serie-a-como-juventus-il-tabellino",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-24",
           "home": "Como",
@@ -2624,24 +2625,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-14",
-          "home": "Como",
-          "away": "Parma",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-04",
-          "home": "Genoa",
-          "away": "Como",
-          "homeScore": 1,
-          "awayScore": 4,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -2649,9 +2632,20 @@
       "team": "Juventus",
       "league": "seriea",
       "matchName": "Juventus",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Como",
+          "away": "Juventus",
+          "homeScore": 3,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.juventus.com/it/news/articoli/serie-a-como-juventus-il-tabellino",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Juventus",
@@ -2734,15 +2728,6 @@
           "homeScore": 2,
           "awayScore": 0,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Sassuolo",
-          "away": "Juventus",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -2860,9 +2845,20 @@
       "team": "Napoli",
       "league": "seriea",
       "matchName": "Napoli",
-      "lastMatchDate": "2026-11-24",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Sassuolo",
+          "away": "Napoli",
+          "homeScore": 0,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.legaseriea.it/serie-a",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-24",
           "home": "Man City",
@@ -2945,24 +2941,6 @@
           "homeScore": 1,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Napoli",
-          "away": "Bologna",
-          "homeScore": 1,
-          "awayScore": 0,
-          "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Internazionale",
-          "away": "Napoli",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -3592,9 +3570,20 @@
       "team": "Fiorentina",
       "league": "seriea",
       "matchName": "Fiorentina",
-      "lastMatchDate": "2026-11-23",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Udinese",
+          "away": "Fiorentina",
+          "homeScore": 1,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.legaseriea.it/serie-a",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-23",
           "home": "Monza",
@@ -3675,15 +3664,6 @@
           "homeScore": 2,
           "awayScore": 4,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Fiorentina",
-          "away": "Torino",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -3798,9 +3778,20 @@
       "team": "Sassuolo",
       "league": "seriea",
       "matchName": "Sassuolo",
-      "lastMatchDate": "2026-11-22",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Sassuolo",
+          "away": "Napoli",
+          "homeScore": 0,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.legaseriea.it/serie-a",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-22",
           "home": "Sassuolo",
@@ -3881,15 +3872,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Bologna",
-          "away": "Sassuolo",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -3897,9 +3879,20 @@
       "team": "Monza",
       "league": "seriea",
       "matchName": "Monza",
-      "lastMatchDate": "2026-11-23",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Roma",
+          "away": "Monza",
+          "homeScore": 4,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.legaseriea.it/serie-a",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-23",
           "home": "Monza",
@@ -3981,15 +3974,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Parma",
-          "away": "Monza",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -3997,9 +3981,20 @@
       "team": "Udinese",
       "league": "seriea",
       "matchName": "Udinese",
-      "lastMatchDate": "2026-11-22",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Udinese",
+          "away": "Fiorentina",
+          "homeScore": 1,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.legaseriea.it/serie-a",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-22",
           "home": "Bologna",
@@ -4079,15 +4074,6 @@
           "homeScore": 5,
           "awayScore": 3,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-07",
-          "home": "Udinese",
-          "away": "Lazio",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -4202,9 +4188,20 @@
       "team": "Borussia Dortmund",
       "league": "bundesliga",
       "matchName": "Borussia Dortmund",
-      "lastMatchDate": "2026-11-24",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Borussia Dortmund",
+          "away": "Bayer 04 Leverkusen",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "11",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-24",
           "home": "Arsenal",
@@ -4287,24 +4284,6 @@
           "homeScore": 3,
           "awayScore": 0,
           "round": "3",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "TSG Hoffenheim",
-          "away": "Borussia Dortmund",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "2",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "Borussia Dortmund",
-          "away": "Hamburger SV",
-          "homeScore": 2,
-          "awayScore": 0,
-          "round": "1",
           "provider": "openligadb"
         }
       ]
@@ -4422,9 +4401,20 @@
       "team": "Freiburg",
       "league": "bundesliga",
       "matchName": "SC Freiburg",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "SC Freiburg",
+          "away": "RB Leipzig",
+          "homeScore": 2,
+          "awayScore": 2,
+          "round": "11",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Freiburg",
@@ -4508,15 +4498,6 @@
           "awayScore": 0,
           "round": "3",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "SC Paderborn 07",
-          "away": "SC Freiburg",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "2",
-          "provider": "openligadb"
         }
       ]
     },
@@ -4524,9 +4505,20 @@
       "team": "RB Leipzig",
       "league": "bundesliga",
       "matchName": "RB Leipzig",
-      "lastMatchDate": "2026-11-24",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "SC Freiburg",
+          "away": "RB Leipzig",
+          "homeScore": 2,
+          "awayScore": 2,
+          "round": "11",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-24",
           "home": "Leipzig",
@@ -4610,24 +4602,6 @@
           "awayScore": 0,
           "round": "3",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "SV Werder Bremen",
-          "away": "RB Leipzig",
-          "homeScore": 3,
-          "awayScore": 1,
-          "round": "2",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "RB Leipzig",
-          "away": "Borussia Mönchengladbach",
-          "homeScore": 3,
-          "awayScore": 0,
-          "round": "1",
-          "provider": "openligadb"
         }
       ]
     },
@@ -4635,9 +4609,20 @@
       "team": "Bayer Leverkusen",
       "league": "bundesliga",
       "matchName": "Bayer 04 Leverkusen",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Borussia Dortmund",
+          "away": "Bayer 04 Leverkusen",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "11",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "GNK Dinamo",
@@ -4720,15 +4705,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "3",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Bayer 04 Leverkusen",
-          "away": "1. FC Union Berlin",
-          "homeScore": 4,
-          "awayScore": 0,
-          "round": "2",
           "provider": "openligadb"
         }
       ]
@@ -5166,9 +5142,20 @@
       "team": "Augsburg",
       "league": "bundesliga",
       "matchName": "FC Augsburg",
-      "lastMatchDate": "2026-11-22",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "TSG Hoffenheim",
+          "away": "FC Augsburg",
+          "homeScore": 0,
+          "awayScore": 4,
+          "round": "11",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-22",
           "home": "FC Augsburg",
@@ -5249,15 +5236,6 @@
           "awayScore": 4,
           "round": "2",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-08-30",
-          "home": "FC Augsburg",
-          "away": "FC Schalke 04",
-          "homeScore": 3,
-          "awayScore": 0,
-          "round": "1",
-          "provider": "openligadb"
         }
       ]
     },
@@ -5265,9 +5243,20 @@
       "team": "Hoffenheim",
       "league": "bundesliga",
       "matchName": "TSG Hoffenheim",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "TSG Hoffenheim",
+          "away": "FC Augsburg",
+          "homeScore": 0,
+          "awayScore": 4,
+          "round": "11",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Hoffenheim",
@@ -5350,15 +5339,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "3",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "TSG Hoffenheim",
-          "away": "Borussia Dortmund",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "2",
           "provider": "openligadb"
         }
       ]
@@ -6434,9 +6414,20 @@
       "team": "Lyon",
       "league": "ligue1",
       "matchName": "Olympique Lyonnais",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Olympique Lyonnais",
+          "away": "AS Monaco",
+          "homeScore": 1,
+          "awayScore": 3,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Lyon",
@@ -6520,15 +6511,6 @@
           "awayScore": 0,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-04",
-          "home": "Olympique Lyonnais",
-          "away": "AJ Auxerre",
-          "homeScore": 3,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -6536,9 +6518,20 @@
       "team": "Marseille",
       "league": "ligue1",
       "matchName": "Olympique de Marseille",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "AJ Auxerre",
+          "away": "Olympique de Marseille",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Marseille",
@@ -6622,15 +6615,6 @@
           "homeScore": 1,
           "awayScore": 0,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Olympique de Marseille",
-          "away": "Paris FC",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "3",
           "provider": "fixturedl"
         }
       ],
@@ -6852,9 +6836,20 @@
       "team": "Monaco",
       "league": "ligue1",
       "matchName": "AS Monaco",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Olympique Lyonnais",
+          "away": "AS Monaco",
+          "homeScore": 1,
+          "awayScore": 3,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Hearts",
@@ -6938,15 +6933,6 @@
           "awayScore": 1,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-04",
-          "home": "Paris Saint-Germain",
-          "away": "AS Monaco",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -6954,9 +6940,20 @@
       "team": "Rennes",
       "league": "ligue1",
       "matchName": "Stade Rennais FC",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Toulouse FC",
+          "away": "Stade Rennais FC",
+          "homeScore": 3,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "N.E.C.",
@@ -7040,15 +7037,6 @@
           "homeScore": 1,
           "awayScore": 0,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Angers SCO",
-          "away": "Stade Rennais FC",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "3",
           "provider": "fixturedl"
         }
       ],
@@ -7277,9 +7265,20 @@
       "team": "Toulouse",
       "league": "ligue1",
       "matchName": "Toulouse FC",
-      "lastMatchDate": "2026-11-21",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Toulouse FC",
+          "away": "Stade Rennais FC",
+          "homeScore": 3,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-21",
           "home": "RC Lens",
@@ -7360,15 +7359,6 @@
           "awayScore": 1,
           "round": "3",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "Stade Brestois 29",
-          "away": "Toulouse FC",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "2",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -7376,9 +7366,20 @@
       "team": "Auxerre",
       "league": "ligue1",
       "matchName": "AJ Auxerre",
-      "lastMatchDate": "2026-11-21",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "AJ Auxerre",
+          "away": "Olympique de Marseille",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-21",
           "home": "AS Monaco",
@@ -7458,15 +7459,6 @@
           "homeScore": 3,
           "awayScore": 1,
           "round": "3",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-08-29",
-          "home": "AJ Auxerre",
-          "away": "Angers SCO",
-          "homeScore": 1,
-          "awayScore": 3,
-          "round": "2",
           "provider": "fixturedl"
         }
       ]
@@ -8226,9 +8218,20 @@
       "team": "CA Osasuna",
       "league": "laliga",
       "matchName": "CA Osasuna",
-      "lastMatchDate": "2026-11-22",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Valencia CF",
+          "away": "CA Osasuna",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-22",
           "home": "CA Osasuna",
@@ -8310,15 +8313,6 @@
           "awayScore": 2,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Deportivo Alavés",
-          "away": "CA Osasuna",
-          "homeScore": 5,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -8328,9 +8322,20 @@
       "team": "Celta",
       "league": "laliga",
       "matchName": "Celta",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Celta",
+          "away": "Villarreal CF",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Celta",
@@ -8413,15 +8418,6 @@
           "homeScore": 1,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-07",
-          "home": "Getafe CF",
-          "away": "Celta",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -8643,9 +8639,20 @@
       "team": "FC Barcelona",
       "league": "laliga",
       "matchName": "FC Barcelona",
-      "lastMatchDate": "2026-11-25",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "RC Deportivo",
+          "away": "FC Barcelona",
+          "homeScore": 1,
+          "awayScore": 5,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-15-fc-barcelona-five-goals-and-five-points-clear",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-25",
           "home": "Sabah",
@@ -8728,24 +8735,6 @@
           "homeScore": 7,
           "awayScore": 2,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Levante UD",
-          "away": "FC Barcelona",
-          "homeScore": 2,
-          "awayScore": 4,
-          "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Valencia CF",
-          "away": "FC Barcelona",
-          "homeScore": 0,
-          "awayScore": 5,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -9184,9 +9173,20 @@
       "team": "RC Deportivo",
       "league": "laliga",
       "matchName": "RC Deportivo",
-      "lastMatchDate": "2026-11-21",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "RC Deportivo",
+          "away": "FC Barcelona",
+          "homeScore": 1,
+          "awayScore": 5,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-15-fc-barcelona-five-goals-and-five-points-clear",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-21",
           "home": "Deportivo Alavés",
@@ -9266,15 +9266,6 @@
           "homeScore": 1,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Villarreal CF",
-          "away": "RC Deportivo",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -9706,9 +9697,20 @@
       "team": "Real Sociedad",
       "league": "laliga",
       "matchName": "Real Sociedad",
-      "lastMatchDate": "2026-11-26",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Real Sociedad",
+          "away": "Sevilla FC",
+          "homeScore": 2,
+          "awayScore": 4,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.realsociedad.eus/en/news/details/a-day-to-forget",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-26",
           "home": "Crystal Palace",
@@ -9793,15 +9795,6 @@
           "awayScore": 3,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-07",
-          "home": "Elche CF",
-          "away": "Real Sociedad",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -9811,9 +9804,20 @@
       "team": "Sevilla FC",
       "league": "laliga",
       "matchName": "Sevilla FC",
-      "lastMatchDate": "2026-11-21",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Real Sociedad",
+          "away": "Sevilla FC",
+          "homeScore": 2,
+          "awayScore": 4,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.realsociedad.eus/en/news/details/a-day-to-forget",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-21",
           "home": "Sevilla FC",
@@ -9894,15 +9898,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "RCD Espanyol de Barcelona",
-          "away": "Sevilla FC",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -9910,9 +9905,20 @@
       "team": "Valencia CF",
       "league": "laliga",
       "matchName": "Valencia CF",
-      "lastMatchDate": "2026-11-21",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Valencia CF",
+          "away": "CA Osasuna",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-21",
           "home": "Rayo Vallecano",
@@ -9993,15 +9999,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Valencia CF",
-          "away": "FC Barcelona",
-          "homeScore": 0,
-          "awayScore": 5,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -10009,9 +10006,20 @@
       "team": "Villarreal CF",
       "league": "laliga",
       "matchName": "Villarreal CF",
-      "lastMatchDate": "2026-11-25",
+      "lastMatchDate": "2026-11-29",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-11-29",
+          "home": "Celta",
+          "away": "Villarreal CF",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+          "verifiedAtKst": "2026-11-30T09:03:21+09:00"
+        },
         {
           "date": "2026-11-25",
           "home": "Slavia Praha",
@@ -10094,24 +10102,6 @@
           "homeScore": 1,
           "awayScore": 3,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-14",
-          "home": "Villarreal CF",
-          "away": "Real Betis",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Villarreal CF",
-          "away": "RC Deportivo",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -17681,7 +17671,7 @@
     }
   },
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
-  "supplementalVerifiedAtKst": "2026-11-29T08:55:24+09:00",
-  "supplementalSourceUrl": "https://www.bundesliga.com/en/bundesliga/news/werder-bremen-borussia-monchengladbach-match-report-highlights-matchday-11-fullkrug-40169",
+  "supplementalVerifiedAtKst": "2026-11-30T09:03:21+09:00",
+  "supplementalSourceUrl": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
   "lastAutoSyncAtKst": "2026-11-25T17:35:44+09:00"
 }

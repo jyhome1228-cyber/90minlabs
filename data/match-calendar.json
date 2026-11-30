@@ -18734,8 +18734,20 @@
       "awayTeam": "Fiorentina",
       "awayTeamLeague": "seriea",
       "awayCrest": 99,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.legaseriea.it/serie-a",
+      "scoreSourceUrls": [
+        "https://www.legaseriea.it/serie-a",
+        "https://en.legaseriea.it/serie-a/fixtures-results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18749,17 +18761,44 @@
       "awayTeam": "Liverpool",
       "awayTeamLeague": "epl",
       "awayCrest": 64,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+      "scoreSourceUrls": [
+        "https://www.theguardian.com/football/live/2026/nov/29/everton-v-liverpool-premier-league-live",
+        "https://www.footballwebpages.co.uk/internationals/internationals/fixtures-results/premier-league",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
-      "time": "22:00",
+      "time": "21:00",
       "league": "championship",
       "home": "Swansea City",
       "away": "Cardiff City",
-      "status": "scheduled",
-      "round": "18"
+      "status": "finished",
+      "round": "18",
+      "score": [
+        3,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.itv.com/news/wales/2026-11-29/swansea-beat-cardiff-3-0-to-win-south-wales-derby",
+      "scoreSourceUrls": [
+        "https://www.itv.com/news/wales/2026-11-29/swansea-beat-cardiff-3-0-to-win-south-wales-derby",
+        "https://www.theguardian.com/football/2026/nov/29/swansea-cardiff-championship-match-report",
+        "https://livefootyguide.com/matches/swansea-vs-cardiff-1563295",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00",
+      "kickoffSourceUrl": "https://www.theguardian.com/football/fixtures/2026/Nov/29",
+      "kickoffVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18773,8 +18812,20 @@
       "awayTeam": "CA Osasuna",
       "awayTeamLeague": "laliga",
       "awayCrest": 79,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+        "https://english.ahram.org.eg/NewsContentP/6/583413/Sports/Spain-La-Liga-results-amp;-fixtures-Matchday-.aspx",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18787,8 +18838,20 @@
       "awayTeam": "Marseille",
       "awayTeamLeague": "ligue1",
       "awayCrest": 516,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        0,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+        "https://www.theguardian.com/football/ligue1football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18802,8 +18865,20 @@
       "awayTeam": "Napoli",
       "awayTeamLeague": "seriea",
       "awayCrest": 113,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        0,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.legaseriea.it/serie-a",
+      "scoreSourceUrls": [
+        "https://www.legaseriea.it/serie-a",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18817,8 +18892,20 @@
       "awayTeam": "Newcastle",
       "awayTeamLeague": "epl",
       "awayCrest": 67,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+      "scoreSourceUrls": [
+        "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+        "https://www.footballwebpages.co.uk/internationals/internationals/fixtures-results/premier-league",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18831,8 +18918,20 @@
       "homeCrest": 354,
       "awayTeam": "Hull City",
       "awayTeamLeague": "epl",
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        2,
+        3
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+      "scoreSourceUrls": [
+        "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+        "https://www.footballwebpages.co.uk/internationals/internationals/fixtures-results/premier-league",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18846,8 +18945,20 @@
       "awayTeam": "Bournemouth",
       "awayTeamLeague": "epl",
       "awayCrest": 1044,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+      "scoreSourceUrls": [
+        "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+        "https://www.footballwebpages.co.uk/internationals/internationals/fixtures-results/premier-league",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18861,8 +18972,20 @@
       "awayTeam": "Tottenham",
       "awayTeamLeague": "epl",
       "awayCrest": 73,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        0,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+      "scoreSourceUrls": [
+        "https://www.theguardian.com/football/live/2026/nov/29/brighton-v-newcastle-sunderland-v-tottenham-and-more-premier-league-live",
+        "https://www.footballwebpages.co.uk/internationals/internationals/fixtures-results/premier-league",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-29",
@@ -18876,8 +18999,20 @@
       "awayTeam": "RB Leipzig",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 721,
-      "status": "scheduled",
-      "round": "11"
+      "status": "finished",
+      "round": "11",
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+      "scoreSourceUrls": [
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+        "https://www.reuters.com/sports/soccer/leverkusen-stun-dortmund-with-2-1-win-freiburg-held-by-leipzig-2026-11-29/",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -18890,8 +19025,20 @@
       "awayTeam": "FC Barcelona",
       "awayTeamLeague": "laliga",
       "awayCrest": 81,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        5
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-15-fc-barcelona-five-goals-and-five-points-clear",
+      "scoreSourceUrls": [
+        "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-15-fc-barcelona-five-goals-and-five-points-clear",
+        "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -18905,8 +19052,20 @@
       "awayTeam": "Rennes",
       "awayTeamLeague": "ligue1",
       "awayCrest": 529,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        3,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+        "https://www.theguardian.com/football/ligue1football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -18920,8 +19079,20 @@
       "awayTeam": "Augsburg",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 16,
-      "status": "scheduled",
-      "round": "11"
+      "status": "finished",
+      "round": "11",
+      "score": [
+        0,
+        4
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+      "scoreSourceUrls": [
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+        "https://www.reuters.com/sports/soccer/leverkusen-stun-dortmund-with-2-1-win-freiburg-held-by-leipzig-2026-11-29/",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -18935,8 +19106,20 @@
       "awayTeam": "Manchester City",
       "awayTeamLeague": "epl",
       "awayCrest": 65,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league",
+      "scoreSourceUrls": [
+        "https://www.aljazeera.com/sports/liveblog/2026/11/29/arsenal-vs-manchester-city-live-premier-league",
+        "https://www.theguardian.com/football/live/2026/nov/29/arsenal-v-manchester-city-premier-league-live-score-updates?page=with%3Ablock-6b0c505d8f0873ed65051f53",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -18949,8 +19132,20 @@
       "homeCrest": 100,
       "awayTeam": "Monza",
       "awayTeamLeague": "seriea",
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        4,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.legaseriea.it/serie-a",
+      "scoreSourceUrls": [
+        "https://www.legaseriea.it/serie-a",
+        "https://www.theguardian.com/football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -18964,8 +19159,20 @@
       "awayTeam": "Villarreal CF",
       "awayTeamLeague": "laliga",
       "awayCrest": 94,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+      "scoreSourceUrls": [
+        "https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/november",
+        "https://www.theguardian.com/football/celtavigo/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -18979,8 +19186,20 @@
       "awayTeam": "Bayer Leverkusen",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 3,
-      "status": "scheduled",
-      "round": "11"
+      "status": "finished",
+      "round": "11",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+      "scoreSourceUrls": [
+        "https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/11",
+        "https://www.reuters.com/sports/soccer/leverkusen-stun-dortmund-with-2-1-win-freiburg-held-by-leipzig-2026-11-29/",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -18994,8 +19213,20 @@
       "awayTeam": "Monaco",
       "awayTeamLeague": "ligue1",
       "awayCrest": 548,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        1,
+        3
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+      "scoreSourceUrls": [
+        "https://www.reuters.com/sports/soccer/marseille-climb-third-ligue-1-lyon-miss-chance-be-among-leaders-2026-11-29/",
+        "https://www.theguardian.com/football/ligue1football/results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -19009,8 +19240,20 @@
       "awayTeam": "Juventus",
       "awayTeamLeague": "seriea",
       "awayCrest": 109,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        3,
+        0
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.juventus.com/it/news/articoli/serie-a-como-juventus-il-tabellino",
+      "scoreSourceUrls": [
+        "https://www.juventus.com/it/news/articoli/serie-a-como-juventus-il-tabellino",
+        "https://en.legaseriea.it/serie-a/fixtures-results",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-11-30",
@@ -19024,8 +19267,20 @@
       "awayTeam": "Sevilla FC",
       "awayTeamLeague": "laliga",
       "awayCrest": 559,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        2,
+        4
+      ],
+      "scoreSource": "official club/league or independent match reports",
+      "scoreSourceUrl": "https://www.realsociedad.eus/en/news/details/a-day-to-forget",
+      "scoreSourceUrls": [
+        "https://www.realsociedad.eus/en/news/details/a-day-to-forget",
+        "https://www.flashscore.com/news/soccer-laliga-real-sociedad-sevilla-report-2026-11-29/AHUFeqKi/",
+        "https://www.theguardian.com/football/fixtures/2026/Nov/29"
+      ],
+      "scoreVerifiedAtKst": "2026-11-30T09:03:21+09:00"
     },
     {
       "date": "2026-12-01",
@@ -41019,7 +41274,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-11-29T08:55:24+09:00",
+  "verifiedAtKst": "2026-11-30T09:03:21+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
