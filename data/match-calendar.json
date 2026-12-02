@@ -19375,8 +19375,21 @@
       "awayTeam": "Ipswich Town",
       "awayTeamLeague": "epl",
       "awayCrest": 349,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "independent match reports (Sky Sports, Guardian, Associated Press)",
+      "scoreSourceUrl": "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone",
+        "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
+        "https://www.houstonchronicle.com/sports/article/coventry-wins-again-to-keep-rising-in-the-premier-22559352.php",
+        "https://www.radiotimes.com/tv/sport/football/coventry-ipswich-premier-league-2026-27-preview/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-02T09:01:40+09:00"
     },
     {
       "date": "2026-12-03",
@@ -41311,7 +41324,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-01T09:02:25+09:00",
+  "verifiedAtKst": "2026-12-02T09:01:40+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",

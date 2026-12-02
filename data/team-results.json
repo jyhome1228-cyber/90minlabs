@@ -1363,9 +1363,26 @@
       "team": "Coventry City",
       "league": "epl",
       "matchName": "Coventry",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-01",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-01",
+          "home": "Coventry",
+          "away": "Ipswich",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-supplemental",
+          "verificationUrl": "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone",
+          "verificationUrls": [
+            "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone",
+            "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
+            "https://www.houstonchronicle.com/sports/article/coventry-wins-again-to-keep-rising-in-the-premier-22559352.php",
+            "https://www.radiotimes.com/tv/sport/football/coventry-ipswich-premier-league-2026-27-preview/"
+          ],
+          "verifiedAtKst": "2026-12-02T09:01:40+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Leeds",
@@ -1452,15 +1469,6 @@
           "homeScore": 0,
           "awayScore": 5,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Man City",
-          "away": "Coventry",
-          "homeScore": 1,
-          "awayScore": 0,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -1570,9 +1578,26 @@
       "team": "Ipswich Town",
       "league": "epl",
       "matchName": "Ipswich",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-01",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-01",
+          "home": "Coventry",
+          "away": "Ipswich",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-supplemental",
+          "verificationUrl": "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone",
+          "verificationUrls": [
+            "https://www.skysports.com/football/news/13618329/coventry-2-0-ipswich-brandon-thomas-asante-scores-twice-to-move-sky-blues-six-points-clear-of-relegation-zone",
+            "https://www.theguardian.com/football/2026/dec/01/coventry-ipswich-premier-league-match-report",
+            "https://www.houstonchronicle.com/sports/article/coventry-wins-again-to-keep-rising-in-the-premier-22559352.php",
+            "https://www.radiotimes.com/tv/sport/football/coventry-ipswich-premier-league-2026-27-preview/"
+          ],
+          "verifiedAtKst": "2026-12-02T09:01:40+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Ipswich",
@@ -1659,15 +1684,6 @@
           "homeScore": 2,
           "awayScore": 3,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-04",
-          "home": "Ipswich",
-          "away": "Liverpool",
-          "homeScore": 0,
-          "awayScore": 2,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -17689,7 +17705,7 @@
     }
   },
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
-  "supplementalVerifiedAtKst": "2026-12-01T09:02:25+09:00",
+  "supplementalVerifiedAtKst": "2026-12-02T09:01:40+09:00",
   "supplementalSourceUrl": "https://github.com/jyhome1228-cyber/90minlabs/blob/main/data/match-calendar.json",
   "lastAutoSyncAtKst": "2026-11-25T17:35:44+09:00"
 }
