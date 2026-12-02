@@ -19403,8 +19403,15 @@
       "awayTeam": "Real Madrid",
       "awayTeamLeague": "laliga",
       "awayCrest": 86,
-      "status": "scheduled",
-      "round": "23"
+      "status": "finished",
+      "round": "23",
+      "score": [
+        0,
+        4
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ESP_1_la-liga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-03T06:35:00+09:00"
     },
     {
       "date": "2026-12-03",
@@ -41324,7 +41331,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-02T09:01:40+09:00",
+  "verifiedAtKst": "2026-12-03T06:35:00+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
@@ -41336,5 +41343,5 @@
     "supplementalSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
     "supplementalVerifiedAtKst": "2026-11-23T13:18:35+09:00"
   },
-  "providerNotes": "Existing verified scores retained. Supplemental finals verified against official competition/club or independent match reports; see per-fixture source URLs and verification timestamps."
+  "providerNotes": "Daily verified scores imported from open-matchday (09:00 KST GitHub Actions). Completed existing scores are never overwritten."
 }
