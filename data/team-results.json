@@ -8,9 +8,25 @@
       "team": "Arsenal",
       "league": "epl",
       "matchName": "Arsenal",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/brentford-vs-arsenal/live/559566",
+          "verificationUrls": [
+            "https://www.skysports.com/football/brentford-vs-arsenal/live/559566",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Arsenal",
@@ -96,15 +112,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Sunderland",
-          "away": "Arsenal",
-          "homeScore": 0,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -112,9 +119,25 @@
       "team": "Brighton",
       "league": "epl",
       "matchName": "Brighton",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Bournemouth",
+          "away": "Brighton",
+          "homeScore": 0,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/live-blog/13618439/bournemouth-vs-brighton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "verificationUrls": [
+            "https://www.skysports.com/football/live-blog/13618439/bournemouth-vs-brighton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Brighton",
@@ -200,15 +223,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Coventry",
-          "away": "Brighton",
-          "homeScore": 0,
-          "awayScore": 5,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -216,9 +230,25 @@
       "team": "Manchester City",
       "league": "epl",
       "matchName": "Man City",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Man City",
+          "away": "Leeds",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "verificationUrls": [
+            "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Arsenal",
@@ -304,15 +334,6 @@
           "awayScore": 3,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Man Utd",
-          "away": "Man City",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -320,9 +341,25 @@
       "team": "Liverpool",
       "league": "epl",
       "matchName": "Liverpool",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/news/13618373/liverpool-2-1-sunderland-bradley-barcolas-first-premier-league-goal-is-a-dramatic-95th-minute-winner-at-anfield",
+          "verificationUrls": [
+            "https://www.skysports.com/football/news/13618373/liverpool-2-1-sunderland-bradley-barcolas-first-premier-league-goal-is-a-dramatic-95th-minute-winner-at-anfield",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Everton",
@@ -409,15 +446,6 @@
           "awayScore": 1,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Liverpool",
-          "away": "Fulham",
-          "homeScore": 0,
-          "awayScore": 0,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -427,9 +455,25 @@
       "team": "Bournemouth",
       "league": "epl",
       "matchName": "Bournemouth",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Bournemouth",
+          "away": "Brighton",
+          "homeScore": 0,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/live-blog/13618439/bournemouth-vs-brighton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "verificationUrls": [
+            "https://www.skysports.com/football/live-blog/13618439/bournemouth-vs-brighton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Fulham",
@@ -515,15 +559,6 @@
           "awayScore": 1,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Bournemouth",
-          "away": "Brentford",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -531,9 +566,25 @@
       "team": "Leeds United",
       "league": "epl",
       "matchName": "Leeds",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Man City",
+          "away": "Leeds",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+          "verificationUrls": [
+            "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Leeds",
@@ -621,15 +672,6 @@
           "awayScore": 1,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Brighton",
-          "away": "Leeds",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -637,9 +679,25 @@
       "team": "Everton",
       "league": "epl",
       "matchName": "Everton",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/news/13618388/aston-villa-2-1-everton-incredible-brian-madjo-strike-ends-villas-winless-run-with-premier-league-victory",
+          "verificationUrls": [
+            "https://www.skysports.com/football/news/13618388/aston-villa-2-1-everton-incredible-brian-madjo-strike-ends-villas-winless-run-with-premier-league-victory",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Everton",
@@ -723,15 +781,6 @@
           "awayScore": 0,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Everton",
-          "away": "Man Utd",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -739,9 +788,25 @@
       "team": "Chelsea",
       "league": "epl",
       "matchName": "Chelsea",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/chelsea-vs-crystal-palace/live/559567",
+          "verificationUrls": [
+            "https://www.skysports.com/football/chelsea-vs-crystal-palace/live/559567",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-27",
           "home": "Nott'm Forest",
@@ -827,15 +892,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Arsenal",
-          "away": "Chelsea",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -945,9 +1001,25 @@
       "team": "Brentford",
       "league": "epl",
       "matchName": "Brentford",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Brentford",
+          "away": "Arsenal",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/brentford-vs-arsenal/live/559566",
+          "verificationUrls": [
+            "https://www.skysports.com/football/brentford-vs-arsenal/live/559566",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Man Utd",
@@ -1036,15 +1108,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Brentford",
-          "away": "Sunderland",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1052,9 +1115,25 @@
       "team": "Hull City",
       "league": "epl",
       "matchName": "Hull",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Hull",
+          "away": "Nott'm Forest",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/hull-city-vs-nottingham-forest/live/559569",
+          "verificationUrls": [
+            "https://www.skysports.com/football/hull-city-vs-nottingham-forest/live/559569",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Crystal Palace",
@@ -1137,15 +1216,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Hull",
-          "away": "Aston Villa",
-          "homeScore": 0,
-          "awayScore": 0,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1153,9 +1223,25 @@
       "team": "Aston Villa",
       "league": "epl",
       "matchName": "Aston Villa",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Aston Villa",
+          "away": "Everton",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/news/13618388/aston-villa-2-1-everton-incredible-brian-madjo-strike-ends-villas-winless-run-with-premier-league-victory",
+          "verificationUrls": [
+            "https://www.skysports.com/football/news/13618388/aston-villa-2-1-everton-incredible-brian-madjo-strike-ends-villas-winless-run-with-premier-league-victory",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Ipswich",
@@ -1246,15 +1332,6 @@
           "awayScore": 3,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Aston Villa",
-          "away": "Nott'm Forest",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1262,9 +1339,25 @@
       "team": "Newcastle",
       "league": "epl",
       "matchName": "Newcastle",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Newcastle",
+          "away": "Man Utd",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+          "verificationUrls": [
+            "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Brighton",
@@ -1346,15 +1439,6 @@
           "homeScore": 4,
           "awayScore": 1,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Newcastle",
-          "away": "Bournemouth",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -1692,9 +1776,25 @@
       "team": "Nottingham Forest",
       "league": "epl",
       "matchName": "Nott'm Forest",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Hull",
+          "away": "Nott'm Forest",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/hull-city-vs-nottingham-forest/live/559569",
+          "verificationUrls": [
+            "https://www.skysports.com/football/hull-city-vs-nottingham-forest/live/559569",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-27",
           "home": "Nott'm Forest",
@@ -1781,15 +1881,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Nott'm Forest",
-          "away": "Spurs",
-          "homeScore": 0,
-          "awayScore": 0,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1797,9 +1888,25 @@
       "team": "Sunderland",
       "league": "epl",
       "matchName": "Sunderland",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Liverpool",
+          "away": "Sunderland",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/news/13618373/liverpool-2-1-sunderland-bradley-barcolas-first-premier-league-goal-is-a-dramatic-95th-minute-winner-at-anfield",
+          "verificationUrls": [
+            "https://www.skysports.com/football/news/13618373/liverpool-2-1-sunderland-bradley-barcolas-first-premier-league-goal-is-a-dramatic-95th-minute-winner-at-anfield",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Sunderland",
@@ -1885,15 +1992,6 @@
           "awayScore": 3,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Sunderland",
-          "away": "Arsenal",
-          "homeScore": 0,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1901,9 +1999,25 @@
       "team": "Manchester United",
       "league": "epl",
       "matchName": "Man Utd",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Newcastle",
+          "away": "Man Utd",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+          "verificationUrls": [
+            "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Man Utd",
@@ -1995,15 +2109,6 @@
           "awayScore": 1,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Man Utd",
-          "away": "Man City",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -2013,9 +2118,25 @@
       "team": "Crystal Palace",
       "league": "epl",
       "matchName": "Crystal Palace",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "Chelsea",
+          "away": "Crystal Palace",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/chelsea-vs-crystal-palace/live/559567",
+          "verificationUrls": [
+            "https://www.skysports.com/football/chelsea-vs-crystal-palace/live/559567",
+            "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Crystal Palace",
@@ -2100,15 +2221,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Crystal Palace",
-          "away": "Ipswich",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -8134,9 +8246,24 @@
       "team": "Atlético de Madrid",
       "league": "laliga",
       "matchName": "Atlético de Madrid",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "FC Barcelona",
+          "away": "Atlético de Madrid",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "23",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-la-liga-2026-2027",
+          "verificationUrls": [
+            "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-la-liga-2026-2027",
+            "https://www.foxsports.com/articles/soccer/yamal-leads-barcelona-in-spanish-league-dortmund-falls-in-german-cup-and-leipzig-wins-thriller"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Elche CF",
@@ -8227,15 +8354,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-16",
-          "home": "Atlético de Madrid",
-          "away": "CA Osasuna",
-          "homeScore": 4,
-          "awayScore": 0,
-          "round": "6",
           "provider": "fixturedl"
         }
       ],
@@ -8667,9 +8785,24 @@
       "team": "FC Barcelona",
       "league": "laliga",
       "matchName": "FC Barcelona",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-02",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-02",
+          "home": "FC Barcelona",
+          "away": "Atlético de Madrid",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "23",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-la-liga-2026-2027",
+          "verificationUrls": [
+            "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-la-liga-2026-2027",
+            "https://www.foxsports.com/articles/soccer/yamal-leads-barcelona-in-spanish-league-dortmund-falls-in-german-cup-and-leipzig-wins-thriller"
+          ],
+          "verifiedAtKst": "2026-12-03T09:04:22+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "RC Deportivo",
@@ -8754,15 +8887,6 @@
           "homeScore": 1,
           "awayScore": 3,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-16",
-          "home": "FC Barcelona",
-          "away": "R. Racing Club",
-          "homeScore": 7,
-          "awayScore": 2,
-          "round": "6",
           "provider": "fixturedl"
         }
       ]
@@ -17705,7 +17829,7 @@
     }
   },
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
-  "supplementalVerifiedAtKst": "2026-12-02T09:01:40+09:00",
-  "supplementalSourceUrl": "https://github.com/jyhome1228-cyber/90minlabs/blob/main/data/match-calendar.json",
+  "supplementalVerifiedAtKst": "2026-12-03T09:04:22+09:00",
+  "supplementalSourceUrl": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
   "lastAutoSyncAtKst": "2026-12-03T06:35:00+09:00"
 }

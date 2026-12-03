@@ -19425,8 +19425,20 @@
       "awayTeam": "Crystal Palace",
       "awayTeamLeague": "epl",
       "awayCrest": 354,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "Sky Sports and Guardian; official Premier League schedule",
+      "scoreSourceUrl": "https://www.skysports.com/football/chelsea-vs-crystal-palace/live/559567",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/chelsea-vs-crystal-palace/live/559567",
+        "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-03",
@@ -19439,8 +19451,20 @@
       "awayTeam": "Nottingham Forest",
       "awayTeamLeague": "epl",
       "awayCrest": 351,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "Sky Sports and Guardian; official Premier League schedule",
+      "scoreSourceUrl": "https://www.skysports.com/football/hull-city-vs-nottingham-forest/live/559569",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/hull-city-vs-nottingham-forest/live/559569",
+        "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-03",
@@ -19454,8 +19478,20 @@
       "awayTeam": "Sunderland",
       "awayTeamLeague": "epl",
       "awayCrest": 71,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "Sky Sports and Guardian; official Premier League schedule",
+      "scoreSourceUrl": "https://www.skysports.com/football/news/13618373/liverpool-2-1-sunderland-bradley-barcolas-first-premier-league-goal-is-a-dramatic-95th-minute-winner-at-anfield",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/news/13618373/liverpool-2-1-sunderland-bradley-barcolas-first-premier-league-goal-is-a-dramatic-95th-minute-winner-at-anfield",
+        "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-03",
@@ -19469,8 +19505,20 @@
       "awayTeam": "Leeds United",
       "awayTeamLeague": "epl",
       "awayCrest": 341,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "Sky Sports and Guardian; official Premier League schedule",
+      "scoreSourceUrl": "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/live-blog/13618419/man-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+        "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-03",
@@ -19484,8 +19532,20 @@
       "awayTeam": "Everton",
       "awayTeamLeague": "epl",
       "awayCrest": 62,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "Sky Sports and Guardian; official Premier League schedule",
+      "scoreSourceUrl": "https://www.skysports.com/football/news/13618388/aston-villa-2-1-everton-incredible-brian-madjo-strike-ends-villas-winless-run-with-premier-league-victory",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/news/13618388/aston-villa-2-1-everton-incredible-brian-madjo-strike-ends-villas-winless-run-with-premier-league-victory",
+        "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-03",
@@ -19499,8 +19559,20 @@
       "awayTeam": "Brighton",
       "awayTeamLeague": "epl",
       "awayCrest": 397,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        0,
+        0
+      ],
+      "scoreSource": "Sky Sports and Guardian; official Premier League schedule",
+      "scoreSourceUrl": "https://www.skysports.com/football/live-blog/13618439/bournemouth-vs-brighton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/live-blog/13618439/bournemouth-vs-brighton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
+        "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-03",
@@ -19514,8 +19586,20 @@
       "awayTeam": "Arsenal",
       "awayTeamLeague": "epl",
       "awayCrest": 57,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "Sky Sports and Guardian; official Premier League schedule",
+      "scoreSourceUrl": "https://www.skysports.com/football/brentford-vs-arsenal/live/559566",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/brentford-vs-arsenal/live/559566",
+        "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-03",
@@ -19529,8 +19613,20 @@
       "awayTeam": "Manchester United",
       "awayTeamLeague": "epl",
       "awayCrest": 66,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "Sky Sports and Guardian; official Premier League schedule",
+      "scoreSourceUrl": "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/live-blog/13618457/newcastle-vs-man-utd-live-premier-league-score-updates-news-prediction-lineups-and-how-to-watch-or-stream",
+        "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-season-2026-27"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-03",
@@ -19544,8 +19640,19 @@
       "awayTeam": "Atlético de Madrid",
       "awayTeamLeague": "laliga",
       "awayCrest": 78,
-      "status": "scheduled",
-      "round": "23"
+      "status": "finished",
+      "round": "23",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "FC Barcelona official match result; Associated Press",
+      "scoreSourceUrl": "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-la-liga-2026-2027",
+      "scoreSourceUrls": [
+        "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-la-liga-2026-2027",
+        "https://www.foxsports.com/articles/soccer/yamal-leads-barcelona-in-spanish-league-dortmund-falls-in-german-cup-and-leipzig-wins-thriller"
+      ],
+      "scoreVerifiedAtKst": "2026-12-03T09:04:22+09:00"
     },
     {
       "date": "2026-12-04",
@@ -41331,7 +41438,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-03T06:35:00+09:00",
+  "verifiedAtKst": "2026-12-03T09:04:22+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
