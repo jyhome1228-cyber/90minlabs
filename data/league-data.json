@@ -3,7 +3,7 @@
   "leagues": {
     "epl": {
       "standings": {
-        "updatedAt": "2026-12-03T09:04:22+09:00",
+        "updatedAt": "2026-12-04T09:04:16+09:00",
         "sourceUrl": "https://scoremondo.com/en/competition/england-premier-league-538/standings",
         "rows": [
           {
@@ -78,6 +78,16 @@
           },
           {
             "rank": 8,
+            "team": "Tottenham",
+            "played": 13,
+            "won": 5,
+            "drawn": 4,
+            "lost": 4,
+            "goalDifference": 3,
+            "points": 19
+          },
+          {
+            "rank": 9,
             "team": "Chelsea",
             "played": 13,
             "won": 6,
@@ -87,7 +97,7 @@
             "points": 19
           },
           {
-            "rank": 9,
+            "rank": 10,
             "team": "Newcastle",
             "played": 13,
             "won": 5,
@@ -97,22 +107,12 @@
             "points": 19
           },
           {
-            "rank": 10,
+            "rank": 11,
             "team": "Hull City",
             "played": 13,
             "won": 4,
             "drawn": 6,
             "lost": 3,
-            "goalDifference": 3,
-            "points": 18
-          },
-          {
-            "rank": 11,
-            "team": "Tottenham",
-            "played": 12,
-            "won": 5,
-            "drawn": 3,
-            "lost": 4,
             "goalDifference": 3,
             "points": 18
           },
@@ -158,6 +158,16 @@
           },
           {
             "rank": 16,
+            "team": "Fulham",
+            "played": 13,
+            "won": 2,
+            "drawn": 6,
+            "lost": 5,
+            "goalDifference": -3,
+            "points": 12
+          },
+          {
+            "rank": 17,
             "team": "Ipswich Town",
             "played": 13,
             "won": 3,
@@ -165,16 +175,6 @@
             "lost": 7,
             "goalDifference": -9,
             "points": 12
-          },
-          {
-            "rank": 17,
-            "team": "Fulham",
-            "played": 12,
-            "won": 2,
-            "drawn": 5,
-            "lost": 5,
-            "goalDifference": -3,
-            "points": 11
           },
           {
             "rank": 18,
@@ -207,7 +207,7 @@
             "points": 7
           }
         ],
-        "supplementalSourceUrl": "https://www.theguardian.com/football/live/2026/dec/02/brentford-arsenal-manchester-city-leeds-liverpool-sunderland-premier-league-live?page=with%3Ablock-6b1062dc8f08be217e68de68",
+        "supplementalSourceUrl": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
         "provisional": true,
         "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다."
       },

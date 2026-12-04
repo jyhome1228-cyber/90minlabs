@@ -19666,8 +19666,20 @@
       "awayTeam": "Fulham",
       "awayTeamLeague": "epl",
       "awayCrest": 63,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "The Guardian and The Times; official Premier League fixture amendment",
+      "scoreSourceUrl": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
+      "scoreSourceUrls": [
+        "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
+        "https://www.thetimes.com/sport/football/article/tottenham-hotspur-fulham-match-report-round-up-jtk8qgrvb",
+        "https://www.premierleague.com/en/news/4743152/fixture-amendments-for-premier-league-matches-in-december/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-04T09:04:16+09:00"
     },
     {
       "date": "2026-12-05",
@@ -41438,7 +41450,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-03T09:04:22+09:00",
+  "verifiedAtKst": "2026-12-04T09:04:16+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
