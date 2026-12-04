@@ -268,7 +268,7 @@
     },
     "seriea": {
       "standings": {
-        "updatedAt": "2026-12-03T06:35:00+09:00",
+        "updatedAt": "2026-12-05T08:57:32+09:00",
         "sourceUrl": "https://www.legaseriea.it/serie-a/classifica?lang=en",
         "rows": [
           {
@@ -284,11 +284,11 @@
           {
             "rank": 2,
             "team": "Roma",
-            "played": 13,
+            "played": 14,
             "won": 10,
             "drawn": 3,
-            "lost": 0,
-            "goalDifference": 29,
+            "lost": 1,
+            "goalDifference": 28,
             "points": 33
           },
           {
@@ -333,6 +333,16 @@
           },
           {
             "rank": 7,
+            "team": "Bologna",
+            "played": 14,
+            "won": 6,
+            "drawn": 4,
+            "lost": 4,
+            "goalDifference": 3,
+            "points": 22
+          },
+          {
+            "rank": 8,
             "team": "Juventus",
             "played": 13,
             "won": 6,
@@ -342,23 +352,13 @@
             "points": 21
           },
           {
-            "rank": 8,
+            "rank": 9,
             "team": "Napoli",
             "played": 13,
             "won": 5,
             "drawn": 4,
             "lost": 4,
             "goalDifference": 5,
-            "points": 19
-          },
-          {
-            "rank": 9,
-            "team": "Bologna",
-            "played": 13,
-            "won": 5,
-            "drawn": 4,
-            "lost": 4,
-            "goalDifference": 2,
             "points": 19
           },
           {
@@ -472,8 +472,8 @@
             "points": 7
           }
         ],
-        "supplementalSourceUrl": "https://github.com/oladeeayo/open-matchday",
-        "note": "2026/27 시즌 확정 경기 결과로 자동 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
+        "supplementalSourceUrl": "https://www.asroma.com/it/notizie/76333/la-gallery-di-bologna-roma",
+        "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
         "provisional": true
       },
       "scorers": {
@@ -533,11 +533,21 @@
     },
     "bundesliga": {
       "standings": {
-        "updatedAt": "2026-12-03T06:35:00+09:00",
+        "updatedAt": "2026-12-05T08:57:32+09:00",
         "sourceUrl": "https://www.bundesliga.com/en/bundesliga/table/2026-2027",
         "rows": [
           {
             "rank": 1,
+            "team": "Bayern München",
+            "played": 12,
+            "won": 7,
+            "drawn": 5,
+            "lost": 0,
+            "goalDifference": 21,
+            "points": 26
+          },
+          {
+            "rank": 2,
             "team": "Borussia Dortmund",
             "played": 11,
             "won": 7,
@@ -545,16 +555,6 @@
             "lost": 1,
             "goalDifference": 9,
             "points": 24
-          },
-          {
-            "rank": 2,
-            "team": "Bayern München",
-            "played": 11,
-            "won": 6,
-            "drawn": 5,
-            "lost": 0,
-            "goalDifference": 20,
-            "points": 23
           },
           {
             "rank": 3,
@@ -639,11 +639,11 @@
           {
             "rank": 11,
             "team": "Paderborn",
-            "played": 11,
+            "played": 12,
             "won": 3,
             "drawn": 4,
-            "lost": 4,
-            "goalDifference": 0,
+            "lost": 5,
+            "goalDifference": -1,
             "points": 13
           },
           {
@@ -717,8 +717,8 @@
             "points": 5
           }
         ],
-        "supplementalSourceUrl": "https://github.com/oladeeayo/open-matchday",
-        "note": "2026/27 시즌 확정 경기 결과로 자동 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
+        "supplementalSourceUrl": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+        "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
         "provisional": true
       },
       "scorers": {
@@ -766,18 +766,18 @@
     },
     "ligue1": {
       "standings": {
-        "updatedAt": "2026-12-03T06:35:00+09:00",
+        "updatedAt": "2026-12-05T08:57:32+09:00",
         "sourceUrl": "https://www.ninetyminutesplus.com/league/ligue-1/standings",
         "rows": [
           {
             "rank": 1,
             "team": "Paris Saint-Germain",
-            "played": 12,
-            "won": 9,
+            "played": 13,
+            "won": 10,
             "drawn": 2,
             "lost": 1,
-            "goalDifference": 15,
-            "points": 29
+            "goalDifference": 17,
+            "points": 32
           },
           {
             "rank": 2,
@@ -862,11 +862,11 @@
           {
             "rank": 10,
             "team": "Toulouse",
-            "played": 12,
+            "played": 13,
             "won": 4,
             "drawn": 5,
-            "lost": 3,
-            "goalDifference": 2,
+            "lost": 4,
+            "goalDifference": 0,
             "points": 17
           },
           {
@@ -950,8 +950,8 @@
             "points": 2
           }
         ],
-        "note": "2026/27 시즌 확정 경기 결과로 자동 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
-        "supplementalSourceUrl": "https://github.com/oladeeayo/open-matchday",
+        "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
+        "supplementalSourceUrl": "https://www.sofascore.com/football/match/toulouse-paris-saint-germain/YMTc",
         "provisional": true
       },
       "scorers": {
@@ -1005,7 +1005,7 @@
     },
     "laliga": {
       "standings": {
-        "updatedAt": "2026-12-03T09:04:22+09:00",
+        "updatedAt": "2026-12-05T08:57:32+09:00",
         "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing",
         "note": "2026/27 시즌 확정 경기 결과로 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
         "rows": [
@@ -1071,6 +1071,16 @@
           },
           {
             "rank": 7,
+            "team": "Deportivo Alavés",
+            "played": 15,
+            "won": 5,
+            "drawn": 5,
+            "lost": 5,
+            "goalDifference": 1,
+            "points": 20
+          },
+          {
+            "rank": 8,
             "team": "R. Racing Club",
             "played": 14,
             "won": 6,
@@ -1080,23 +1090,13 @@
             "points": 20
           },
           {
-            "rank": 8,
+            "rank": 9,
             "team": "Athletic Club",
             "played": 13,
             "won": 5,
             "drawn": 4,
             "lost": 4,
             "goalDifference": 4,
-            "points": 19
-          },
-          {
-            "rank": 9,
-            "team": "Deportivo Alavés",
-            "played": 14,
-            "won": 5,
-            "drawn": 4,
-            "lost": 5,
-            "goalDifference": 1,
             "points": 19
           },
           {
@@ -1112,12 +1112,12 @@
           {
             "rank": 11,
             "team": "RCD Espanyol de Barcelona",
-            "played": 14,
+            "played": 15,
             "won": 4,
-            "drawn": 4,
+            "drawn": 5,
             "lost": 6,
             "goalDifference": 0,
-            "points": 16
+            "points": 17
           },
           {
             "rank": 12,
@@ -1210,7 +1210,7 @@
             "points": 5
           }
         ],
-        "supplementalSourceUrl": "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-la-liga-2026-2027",
+        "supplementalSourceUrl": "https://cadenaser.com/nacional/2026/12/04/alaves-2-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
         "provisional": true
       },
       "scorers": {

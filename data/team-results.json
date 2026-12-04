@@ -2349,9 +2349,25 @@
       "team": "Roma",
       "league": "seriea",
       "matchName": "Roma",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-04",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-04",
+          "home": "Bologna",
+          "away": "Roma",
+          "homeScore": 1,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.asroma.com/it/notizie/76333/la-gallery-di-bologna-roma",
+          "verificationUrls": [
+            "https://www.asroma.com/it/notizie/76333/la-gallery-di-bologna-roma",
+            "https://www.sofascore.com/news/bologna-1-0-roma-skorupskis-penalty-save-makes-pobegas-goal-count",
+            "https://en.legaseriea.it/serie-a/match/839fd8be82ae470d8d25b46a98ccdd22/bologna-vs-roma"
+          ],
+          "verifiedAtKst": "2026-12-05T08:57:32+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Roma",
@@ -2436,15 +2452,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Roma",
-          "away": "Internazionale",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -3093,9 +3100,25 @@
       "team": "Bologna",
       "league": "seriea",
       "matchName": "Bologna",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-04",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-04",
+          "home": "Bologna",
+          "away": "Roma",
+          "homeScore": 1,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.asroma.com/it/notizie/76333/la-gallery-di-bologna-roma",
+          "verificationUrls": [
+            "https://www.asroma.com/it/notizie/76333/la-gallery-di-bologna-roma",
+            "https://www.sofascore.com/news/bologna-1-0-roma-skorupskis-penalty-save-makes-pobegas-goal-count",
+            "https://en.legaseriea.it/serie-a/match/839fd8be82ae470d8d25b46a98ccdd22/bologna-vs-roma"
+          ],
+          "verifiedAtKst": "2026-12-05T08:57:32+09:00"
+        },
         {
           "date": "2026-11-27",
           "home": "Venezia",
@@ -3182,15 +3205,6 @@
           "homeScore": 1,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Napoli",
-          "away": "Bologna",
-          "homeScore": 1,
-          "awayScore": 0,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -4446,9 +4460,24 @@
       "team": "Bayern München",
       "league": "bundesliga",
       "matchName": "FC Bayern München",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-04",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-04",
+          "home": "FC Bayern München",
+          "away": "SC Paderborn 07",
+          "homeScore": 1,
+          "awayScore": 0,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+          "verificationUrls": [
+            "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+            "https://www.ndr.de/sport/ergebnisse/spielstatistik-8140.html"
+          ],
+          "verifiedAtKst": "2026-12-05T08:57:32+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Hamburger SV",
@@ -4538,15 +4567,6 @@
           "homeScore": 7,
           "awayScore": 0,
           "round": "4",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "SV 07 Elversberg",
-          "away": "FC Bayern München",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "3",
           "provider": "openligadb"
         }
       ]
@@ -5822,9 +5842,24 @@
       "team": "Paderborn",
       "league": "bundesliga",
       "matchName": "SC Paderborn 07",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-04",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-04",
+          "home": "FC Bayern München",
+          "away": "SC Paderborn 07",
+          "homeScore": 1,
+          "awayScore": 0,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+          "verificationUrls": [
+            "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+            "https://www.ndr.de/sport/ergebnisse/spielstatistik-8140.html"
+          ],
+          "verifiedAtKst": "2026-12-05T08:57:32+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "SC Paderborn 07",
@@ -5911,15 +5946,6 @@
           "homeScore": 3,
           "awayScore": 0,
           "round": "3",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "SC Paderborn 07",
-          "away": "SC Freiburg",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "2",
           "provider": "openligadb"
         }
       ]
@@ -6245,9 +6271,25 @@
       "team": "Paris Saint-Germain",
       "league": "ligue1",
       "matchName": "Paris Saint-Germain",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-04",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-04",
+          "home": "Toulouse FC",
+          "away": "Paris Saint-Germain",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.sofascore.com/football/match/toulouse-paris-saint-germain/YMTc",
+          "verificationUrls": [
+            "https://www.sofascore.com/football/match/toulouse-paris-saint-germain/YMTc",
+            "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-malgre-l-expulsion-de-mayulu-le-psg-recu-10-sur-10-a-toulouse-20261204",
+            "https://www.psg.fr/en/content/the-schedule-for-matchday-13-of-ligue-1-toulouse-fc-v-paris-saint-germain-20262027"
+          ],
+          "verifiedAtKst": "2026-12-05T08:57:32+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Paris Saint-Germain",
@@ -6337,15 +6379,6 @@
           "homeScore": 1,
           "awayScore": 2,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Stade Brestois 29",
-          "away": "Paris Saint-Germain",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -7419,9 +7452,25 @@
       "team": "Toulouse",
       "league": "ligue1",
       "matchName": "Toulouse FC",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-04",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-04",
+          "home": "Toulouse FC",
+          "away": "Paris Saint-Germain",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.sofascore.com/football/match/toulouse-paris-saint-germain/YMTc",
+          "verificationUrls": [
+            "https://www.sofascore.com/football/match/toulouse-paris-saint-germain/YMTc",
+            "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-malgre-l-expulsion-de-mayulu-le-psg-recu-10-sur-10-a-toulouse-20261204",
+            "https://www.psg.fr/en/content/the-schedule-for-matchday-13-of-ligue-1-toulouse-fc-v-paris-saint-germain-20262027"
+          ],
+          "verifiedAtKst": "2026-12-05T08:57:32+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Toulouse FC",
@@ -7503,15 +7552,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-03",
-          "home": "Toulouse FC",
-          "away": "LOSC Lille",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -8586,9 +8626,25 @@
       "team": "Deportivo Alavés",
       "league": "laliga",
       "matchName": "Deportivo Alavés",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-04",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-04",
+          "home": "Deportivo Alavés",
+          "away": "RCD Espanyol de Barcelona",
+          "homeScore": 2,
+          "awayScore": 2,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://cadenaser.com/nacional/2026/12/04/alaves-2-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
+          "verificationUrls": [
+            "https://cadenaser.com/nacional/2026/12/04/alaves-2-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
+            "https://elpais.com/deportes/futbol/2026-12-04/jornada-15-de-la-liga-horarios-resultados-de-los-partidos-y-resumen.html",
+            "https://www.laliga.com/es-EG/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-rcd-espanyol-de-barcelona-15"
+          ],
+          "verifiedAtKst": "2026-12-05T08:57:32+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Real Madrid",
@@ -8675,15 +8731,6 @@
           "homeScore": 0,
           "awayScore": 1,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "R. Racing Club",
-          "away": "Deportivo Alavés",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -9442,9 +9489,25 @@
       "team": "RCD Espanyol de Barcelona",
       "league": "laliga",
       "matchName": "RCD Espanyol de Barcelona",
-      "lastMatchDate": "2026-11-30",
+      "lastMatchDate": "2026-12-04",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-04",
+          "home": "Deportivo Alavés",
+          "away": "RCD Espanyol de Barcelona",
+          "homeScore": 2,
+          "awayScore": 2,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://cadenaser.com/nacional/2026/12/04/alaves-2-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
+          "verificationUrls": [
+            "https://cadenaser.com/nacional/2026/12/04/alaves-2-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
+            "https://elpais.com/deportes/futbol/2026-12-04/jornada-15-de-la-liga-horarios-resultados-de-los-partidos-y-resumen.html",
+            "https://www.laliga.com/es-EG/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-rcd-espanyol-de-barcelona-15"
+          ],
+          "verifiedAtKst": "2026-12-05T08:57:32+09:00"
+        },
         {
           "date": "2026-11-30",
           "home": "RCD Espanyol de Barcelona",
@@ -9526,15 +9589,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "CA Osasuna",
-          "away": "RCD Espanyol de Barcelona",
-          "homeScore": 0,
-          "awayScore": 2,
-          "round": "5",
           "provider": "fixturedl"
         }
       ],
@@ -17843,7 +17897,7 @@
     }
   },
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
-  "supplementalVerifiedAtKst": "2026-12-04T09:04:16+09:00",
-  "supplementalSourceUrl": "https://www.theguardian.com/football/live/2026/dec/03/tottenham-hotspur-v-fulham-premier-league-live-score-updates",
+  "supplementalVerifiedAtKst": "2026-12-05T08:57:32+09:00",
+  "supplementalSourceUrl": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
   "lastAutoSyncAtKst": "2026-12-03T06:35:00+09:00"
 }

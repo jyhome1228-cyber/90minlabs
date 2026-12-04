@@ -19692,8 +19692,19 @@
       "homeCrest": 5,
       "awayTeam": "Paderborn",
       "awayTeamLeague": "bundesliga",
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+      "scoreSourceUrls": [
+        "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+        "https://www.ndr.de/sport/ergebnisse/spielstatistik-8140.html"
+      ],
+      "scoreVerifiedAtKst": "2026-12-05T08:57:32+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19707,8 +19718,20 @@
       "awayTeam": "Paris Saint-Germain",
       "awayTeamLeague": "ligue1",
       "awayCrest": 524,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        0,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.sofascore.com/football/match/toulouse-paris-saint-germain/YMTc",
+      "scoreSourceUrls": [
+        "https://www.sofascore.com/football/match/toulouse-paris-saint-germain/YMTc",
+        "https://www.lefigaro.fr/sports/football/ligue-1/ligue-1-malgre-l-expulsion-de-mayulu-le-psg-recu-10-sur-10-a-toulouse-20261204",
+        "https://www.psg.fr/en/content/the-schedule-for-matchday-13-of-ligue-1-toulouse-fc-v-paris-saint-germain-20262027"
+      ],
+      "scoreVerifiedAtKst": "2026-12-05T08:57:32+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19722,8 +19745,20 @@
       "awayTeam": "Roma",
       "awayTeamLeague": "seriea",
       "awayCrest": 100,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.asroma.com/it/notizie/76333/la-gallery-di-bologna-roma",
+      "scoreSourceUrls": [
+        "https://www.asroma.com/it/notizie/76333/la-gallery-di-bologna-roma",
+        "https://www.sofascore.com/news/bologna-1-0-roma-skorupskis-penalty-save-makes-pobegas-goal-count",
+        "https://en.legaseriea.it/serie-a/match/839fd8be82ae470d8d25b46a98ccdd22/bologna-vs-roma"
+      ],
+      "scoreVerifiedAtKst": "2026-12-05T08:57:32+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19737,17 +19772,42 @@
       "awayTeam": "RCD Espanyol de Barcelona",
       "awayTeamLeague": "laliga",
       "awayCrest": 80,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://cadenaser.com/nacional/2026/12/04/alaves-2-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
+      "scoreSourceUrls": [
+        "https://cadenaser.com/nacional/2026/12/04/alaves-2-2-rcd-espanyol-resumen-resultado-y-goles-del-partido-la-jornada-15-de-laliga-ea-sports-cadena-ser/",
+        "https://elpais.com/deportes/futbol/2026-12-04/jornada-15-de-la-liga-horarios-resultados-de-los-partidos-y-resumen.html",
+        "https://www.laliga.com/es-EG/partido/temporada-2026-2027-laliga-ea-sports-deportivo-alaves-rcd-espanyol-de-barcelona-15"
+      ],
+      "scoreVerifiedAtKst": "2026-12-05T08:57:32+09:00"
     },
     {
       "date": "2026-12-05",
-      "time": "06:00",
+      "time": "05:00",
       "league": "championship",
       "home": "Sheffield United",
       "away": "West Ham United",
-      "status": "scheduled",
-      "round": "19"
+      "status": "finished",
+      "round": "19",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.skysports.com/football/sheff-utd-vs-west-ham/report/560722",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/sheff-utd-vs-west-ham/report/560722",
+        "https://scorebeeper.com/fixtures/sheffield-united-vs-west-ham-united/19728942",
+        "https://std-pre-prod.whufc.com/en",
+        "https://www.whufc.com/en/matches/mens-team/fixtures/english-football-league-championship"
+      ],
+      "scoreVerifiedAtKst": "2026-12-05T08:57:32+09:00"
     },
     {
       "date": "2026-12-05",
@@ -41450,7 +41510,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-04T09:04:16+09:00",
+  "verifiedAtKst": "2026-12-05T08:57:32+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
