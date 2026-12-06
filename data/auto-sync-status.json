@@ -1,10 +1,10 @@
 {
-  "lastCheckedAtKst": "2026-12-06T13:50:37+09:00",
+  "lastCheckedAtKst": "2026-12-06T16:35:10+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
   "completedUpdated": 0,
-  "previouslyFinished": 1081,
+  "previouslyFinished": 1116,
   "existingScoreConflicts": [],
   "ambiguous": [],
   "unmatchedSourceResults": 0,
