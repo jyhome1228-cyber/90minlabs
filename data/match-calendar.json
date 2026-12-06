@@ -19821,8 +19821,112 @@
       "awayTeam": "Liverpool",
       "awayTeamLeague": "epl",
       "awayCrest": 64,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        3,
+        0
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "21:30",
+      "league": "championship",
+      "home": "Bolton Wanderers",
+      "away": "Blackburn Rovers",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "22:30",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        3,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "21:30",
+      "league": "championship",
+      "home": "Bristol City",
+      "away": "Swansea City",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "22:30",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        2,
+        4
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "21:30",
+      "league": "championship",
+      "home": "Middlesbrough",
+      "away": "Derby County",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "22:30",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-05",
+      "time": "21:30",
+      "league": "championship",
+      "home": "Watford",
+      "away": "Millwall",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "22:30",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19834,44 +19938,21 @@
       "homeTeamLeague": "laliga",
       "awayTeam": "RC Deportivo",
       "awayTeamLeague": "laliga",
-      "status": "scheduled",
-      "round": "15"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "22:30",
-      "league": "championship",
-      "home": "Bolton Wanderers",
-      "away": "Blackburn Rovers",
-      "status": "scheduled",
-      "round": "19"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "22:30",
-      "league": "championship",
-      "home": "Bristol City",
-      "away": "Swansea City",
-      "status": "scheduled",
-      "round": "19"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "22:30",
-      "league": "championship",
-      "home": "Middlesbrough",
-      "away": "Derby County",
-      "status": "scheduled",
-      "round": "19"
-    },
-    {
-      "date": "2026-12-05",
-      "time": "22:30",
-      "league": "championship",
-      "home": "Watford",
-      "away": "Millwall",
-      "status": "scheduled",
-      "round": "19"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.laliga.com/laliga-easports/resultados",
+        "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19884,8 +19965,20 @@
       "awayTeam": "Como",
       "awayTeamLeague": "seriea",
       "awayCrest": 7397,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.legaseriea.it/serie-a/calendario-risultati"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19899,8 +19992,20 @@
       "awayTeam": "Hamburg",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 7,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19914,8 +20019,20 @@
       "awayTeam": "Mönchengladbach",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 18,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        3,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19929,8 +20046,20 @@
       "awayTeam": "Köln",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 1,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19944,8 +20073,20 @@
       "awayTeam": "Mainz",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 15,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        1,
+        3
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-05",
@@ -19959,8 +20100,20 @@
       "awayTeam": "Hoffenheim",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 2,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -19974,8 +20127,20 @@
       "awayTeam": "Crystal Palace",
       "awayTeamLeague": "epl",
       "awayCrest": 354,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        3,
+        3
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -19988,8 +20153,20 @@
       "homeCrest": 1044,
       "awayTeam": "Hull City",
       "awayTeamLeague": "epl",
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        0,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20003,22 +20180,158 @@
       "awayTeam": "Ipswich Town",
       "awayTeamLeague": "epl",
       "awayCrest": 349,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
       "time": "00:00",
-      "league": "epl",
-      "home": "Man Utd",
-      "away": "Coventry",
-      "homeTeam": "Manchester United",
-      "homeTeamLeague": "epl",
-      "homeCrest": 66,
-      "awayTeam": "Coventry City",
-      "awayTeamLeague": "epl",
-      "status": "scheduled",
-      "round": "14"
+      "league": "championship",
+      "home": "Cardiff City",
+      "away": "Lincoln City",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "01:00",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        3,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Charlton Athletic",
+      "away": "Birmingham City",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "01:00",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Norwich City",
+      "away": "Wrexham",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "01:00",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Portsmouth",
+      "away": "West Bromwich Albion",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "01:00",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        0,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Stoke City",
+      "away": "Queens Park Rangers",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "01:00",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "00:00",
+      "league": "championship",
+      "home": "Wolverhampton Wanderers",
+      "away": "Southampton",
+      "status": "finished",
+      "round": "19",
+      "originalScheduledTimeKst": "01:00",
+      "kickoffSourceUrl": "https://www.efl.com/competitions/efl-championship/",
+      "score": [
+        4,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.cbssports.com/soccer/efl-championship/schedule/",
+        "https://www.efl.com/competitions/efl-championship/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20032,62 +20345,21 @@
       "awayTeam": "Levante UD",
       "awayTeamLeague": "laliga",
       "awayCrest": 88,
-      "status": "scheduled",
-      "round": "15"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Cardiff City",
-      "away": "Lincoln City",
-      "status": "scheduled",
-      "round": "19"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Charlton Athletic",
-      "away": "Birmingham City",
-      "status": "scheduled",
-      "round": "19"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Norwich City",
-      "away": "Wrexham",
-      "status": "scheduled",
-      "round": "19"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Portsmouth",
-      "away": "West Bromwich Albion",
-      "status": "scheduled",
-      "round": "19"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Stoke City",
-      "away": "Queens Park Rangers",
-      "status": "scheduled",
-      "round": "19"
-    },
-    {
-      "date": "2026-12-06",
-      "time": "01:00",
-      "league": "championship",
-      "home": "Wolverhampton Wanderers",
-      "away": "Southampton",
-      "status": "scheduled",
-      "round": "19"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.laliga.com/laliga-easports/resultados",
+        "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20100,8 +20372,50 @@
       "homeCrest": 521,
       "awayTeam": "Auxerre",
       "awayTeamLeague": "ligue1",
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
+    },
+    {
+      "date": "2026-12-06",
+      "time": "01:35",
+      "league": "epl",
+      "home": "Man Utd",
+      "away": "Coventry",
+      "homeTeam": "Manchester United",
+      "homeTeamLeague": "epl",
+      "homeCrest": 66,
+      "awayTeam": "Coventry City",
+      "awayTeamLeague": "epl",
+      "status": "finished",
+      "round": "14",
+      "originalScheduledTimeKst": "00:00",
+      "kickoffSourceUrl": "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+      "score": [
+        3,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+        "https://talksport.com/football/4748691/man-united-protest-match-delay-postponement/",
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20114,8 +20428,20 @@
       "awayTeam": "Inter",
       "awayTeamLeague": "seriea",
       "awayCrest": 108,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        4,
+        4
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.legaseriea.it/serie-a/calendario-risultati"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20129,8 +20455,20 @@
       "awayTeam": "Werder Bremen",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 12,
-      "status": "scheduled",
-      "round": "12"
+      "status": "finished",
+      "round": "12",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20144,8 +20482,20 @@
       "awayTeam": "Brighton",
       "awayTeamLeague": "epl",
       "awayCrest": 397,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        0,
+        0
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20159,8 +20509,21 @@
       "awayTeam": "Real Sociedad",
       "awayTeamLeague": "laliga",
       "awayCrest": 92,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        3,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.laliga.com/laliga-easports/resultados",
+        "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20173,8 +20536,20 @@
       "homeCrest": 548,
       "awayTeam": "Angers",
       "awayTeamLeague": "ligue1",
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20186,8 +20561,20 @@
       "homeTeamLeague": "ligue1",
       "awayTeam": "Le Mans",
       "awayTeamLeague": "ligue1",
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        0,
+        0
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20200,8 +20587,20 @@
       "homeCrest": 546,
       "awayTeam": "Le Havre",
       "awayTeamLeague": "ligue1",
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20214,8 +20613,20 @@
       "awayTeam": "Lorient",
       "awayTeamLeague": "ligue1",
       "awayCrest": 525,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        0,
+        2
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
+      "scoreSourceUrls": [
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20229,8 +20640,22 @@
       "awayTeam": "Lecce",
       "awayTeamLeague": "seriea",
       "awayCrest": 5890,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://videoembed.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-a-napoli-il-lecce-vince-1-0-cronaca-e-foto_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html",
+      "scoreSourceUrls": [
+        "https://videoembed.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-a-napoli-il-lecce-vince-1-0-cronaca-e-foto_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html",
+        "https://sscnapoli.it/en/stagione/calendario/serie-a%3A%3AFootball_Match%3A%3A9c2aee7c04c8453e8afb932052384e36",
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.legaseriea.it/serie-a/calendario-risultati"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20244,8 +20669,21 @@
       "awayTeam": "Manchester City",
       "awayTeamLeague": "epl",
       "awayCrest": 65,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.skysports.com/football/video/13620619/brentford-1-1-manchester-city-premier-league-highlights",
+      "scoreSourceUrls": [
+        "https://www.skysports.com/football/video/13620619/brentford-1-1-manchester-city-premier-league-highlights",
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -20259,8 +20697,23 @@
       "awayTeam": "Celta",
       "awayTeamLeague": "laliga",
       "awayCrest": 558,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        4,
+        1
+      ],
+      "scoreSource": "official league/club or independent final match reports",
+      "scoreSourceUrl": "https://www.barcablaugranes.com/barcelona-la-liga/140006/barcelona-celta-vigo-la-liga-final-score-match-report-recap-reactions",
+      "scoreSourceUrls": [
+        "https://www.barcablaugranes.com/barcelona-la-liga/140006/barcelona-celta-vigo-la-liga-final-score-match-report-recap-reactions",
+        "https://m.dongqiudi.com/en/live/4565656",
+        "https://www.livescore.mobi/football/2026-12-05/",
+        "https://www.betexplorer.com/?day=05&month=12&year=2026",
+        "https://www.laliga.com/laliga-easports/resultados",
+        "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+      ],
+      "scoreVerifiedAtKst": "2026-12-06T09:03:08+09:00"
     },
     {
       "date": "2026-12-06",
@@ -41510,7 +41963,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-05T08:57:32+09:00",
+  "verifiedAtKst": "2026-12-06T09:03:08+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",

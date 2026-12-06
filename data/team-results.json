@@ -119,9 +119,25 @@
       "team": "Brighton",
       "league": "epl",
       "matchName": "Brighton",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Nott'm Forest",
+          "away": "Brighton",
+          "homeScore": 0,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Bournemouth",
@@ -214,15 +230,6 @@
           "awayScore": 2,
           "round": "6",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Brighton",
-          "away": "Arsenal",
-          "homeScore": 3,
-          "awayScore": 0,
-          "round": "5",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -230,9 +237,26 @@
       "team": "Manchester City",
       "league": "epl",
       "matchName": "Man City",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Brentford",
+          "away": "Man City",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/video/13620619/brentford-1-1-manchester-city-premier-league-highlights",
+          "verificationUrls": [
+            "https://www.skysports.com/football/video/13620619/brentford-1-1-manchester-city-premier-league-highlights",
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Man City",
@@ -325,15 +349,6 @@
           "awayScore": 3,
           "round": "6",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Man City",
-          "away": "Sunderland",
-          "homeScore": 5,
-          "awayScore": 3,
-          "round": "5",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -341,9 +356,25 @@
       "team": "Liverpool",
       "league": "epl",
       "matchName": "Liverpool",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Chelsea",
+          "away": "Liverpool",
+          "homeScore": 3,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Liverpool",
@@ -437,15 +468,6 @@
           "awayScore": 3,
           "round": "6",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Bournemouth",
-          "away": "Liverpool",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "5",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -455,9 +477,25 @@
       "team": "Bournemouth",
       "league": "epl",
       "matchName": "Bournemouth",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Bournemouth",
+          "away": "Hull",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Bournemouth",
@@ -550,15 +588,6 @@
           "awayScore": 1,
           "round": "6",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Bournemouth",
-          "away": "Liverpool",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "5",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -566,9 +595,25 @@
       "team": "Leeds United",
       "league": "epl",
       "matchName": "Leeds",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Leeds",
+          "away": "Ipswich",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Man City",
@@ -662,15 +707,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-14",
-          "home": "Leeds",
-          "away": "Newcastle",
-          "homeScore": 4,
-          "awayScore": 1,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -788,9 +824,25 @@
       "team": "Chelsea",
       "league": "epl",
       "matchName": "Chelsea",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Chelsea",
+          "away": "Liverpool",
+          "homeScore": 3,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Chelsea",
@@ -883,15 +935,6 @@
           "homeScore": 3,
           "awayScore": 0,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Chelsea",
-          "away": "Hull",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -1008,9 +1051,26 @@
       "team": "Brentford",
       "league": "epl",
       "matchName": "Brentford",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Brentford",
+          "away": "Man City",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/video/13620619/brentford-1-1-manchester-city-premier-league-highlights",
+          "verificationUrls": [
+            "https://www.skysports.com/football/video/13620619/brentford-1-1-manchester-city-premier-league-highlights",
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Brentford",
@@ -1106,15 +1166,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Bournemouth",
-          "away": "Brentford",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1122,9 +1173,25 @@
       "team": "Hull City",
       "league": "epl",
       "matchName": "Hull",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Bournemouth",
+          "away": "Hull",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Hull",
@@ -1214,15 +1281,6 @@
           "awayScore": 1,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Chelsea",
-          "away": "Hull",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1230,9 +1288,25 @@
       "team": "Aston Villa",
       "league": "epl",
       "matchName": "Aston Villa",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "homeScore": 3,
+          "awayScore": 3,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Aston Villa",
@@ -1329,15 +1403,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Spurs",
-          "away": "Aston Villa",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -1454,9 +1519,27 @@
       "team": "Coventry City",
       "league": "epl",
       "matchName": "Coventry",
-      "lastMatchDate": "2026-12-01",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Man Utd",
+          "away": "Coventry",
+          "homeScore": 3,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+          "verificationUrls": [
+            "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+            "https://talksport.com/football/4748691/man-united-protest-match-delay-postponement/",
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-01",
           "home": "Coventry",
@@ -1551,15 +1634,6 @@
           "homeScore": 0,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Coventry",
-          "away": "Brighton",
-          "homeScore": 0,
-          "awayScore": 5,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -1676,9 +1750,25 @@
       "team": "Ipswich Town",
       "league": "epl",
       "matchName": "Ipswich",
-      "lastMatchDate": "2026-12-01",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Leeds",
+          "away": "Ipswich",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-01",
           "home": "Coventry",
@@ -1774,15 +1864,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Crystal Palace",
-          "away": "Ipswich",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1790,9 +1871,25 @@
       "team": "Nottingham Forest",
       "league": "epl",
       "matchName": "Nott'm Forest",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Nott'm Forest",
+          "away": "Brighton",
+          "homeScore": 0,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Hull",
@@ -1885,15 +1982,6 @@
           "homeScore": 0,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Aston Villa",
-          "away": "Nott'm Forest",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -2013,9 +2101,27 @@
       "team": "Manchester United",
       "league": "epl",
       "matchName": "Man Utd",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Man Utd",
+          "away": "Coventry",
+          "homeScore": 3,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+          "verificationUrls": [
+            "https://www.skysports.com/football/news/13620240/man-utd-protesters-stop-team-bus-leaving-carrington-in-effort-to-see-coventry-game-called-off",
+            "https://talksport.com/football/4748691/man-united-protest-match-delay-postponement/",
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Newcastle",
@@ -2114,15 +2220,6 @@
           "awayScore": 1,
           "round": "6",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Fulham",
-          "away": "Man Utd",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "5",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -2132,9 +2229,25 @@
       "team": "Crystal Palace",
       "league": "epl",
       "matchName": "Crystal Palace",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Aston Villa",
+          "away": "Crystal Palace",
+          "homeScore": 3,
+          "awayScore": 3,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Chelsea",
@@ -2226,15 +2339,6 @@
           "homeScore": 3,
           "awayScore": 1,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Leeds",
-          "away": "Crystal Palace",
-          "homeScore": 0,
-          "awayScore": 0,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -2460,9 +2564,25 @@
       "team": "Inter",
       "league": "seriea",
       "matchName": "Internazionale",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Frosinone",
+          "away": "Internazionale",
+          "homeScore": 4,
+          "awayScore": 4,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.legaseriea.it/serie-a/calendario-risultati"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Internazionale",
@@ -2553,15 +2673,6 @@
           "homeScore": 3,
           "awayScore": 0,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Roma",
-          "away": "Internazionale",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "5",
           "provider": "fixturedl"
         }
       ],
@@ -2679,9 +2790,25 @@
       "team": "Como",
       "league": "seriea",
       "matchName": "Como",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Monza",
+          "away": "Como",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.legaseriea.it/serie-a/calendario-risultati"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Como",
@@ -2766,15 +2893,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Frosinone",
-          "away": "Como",
-          "homeScore": 2,
-          "awayScore": 0,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -2887,9 +3005,25 @@
       "team": "Frosinone",
       "league": "seriea",
       "matchName": "Frosinone",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Frosinone",
+          "away": "Internazionale",
+          "homeScore": 4,
+          "awayScore": 4,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.legaseriea.it/serie-a/calendario-risultati"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Frosinone",
@@ -2978,15 +3112,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Genoa",
-          "away": "Frosinone",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -2996,9 +3121,27 @@
       "team": "Napoli",
       "league": "seriea",
       "matchName": "Napoli",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Napoli",
+          "away": "Lecce",
+          "homeScore": 0,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://videoembed.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-a-napoli-il-lecce-vince-1-0-cronaca-e-foto_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html",
+          "verificationUrls": [
+            "https://videoembed.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-a-napoli-il-lecce-vince-1-0-cronaca-e-foto_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html",
+            "https://sscnapoli.it/en/stagione/calendario/serie-a%3A%3AFootball_Match%3A%3A9c2aee7c04c8453e8afb932052384e36",
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.legaseriea.it/serie-a/calendario-risultati"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Sassuolo",
@@ -3083,15 +3226,6 @@
           "homeScore": 3,
           "awayScore": 0,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Fiorentina",
-          "away": "Napoli",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -3635,9 +3769,27 @@
       "team": "Lecce",
       "league": "seriea",
       "matchName": "Lecce",
-      "lastMatchDate": "2026-11-30",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Napoli",
+          "away": "Lecce",
+          "homeScore": 0,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://videoembed.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-a-napoli-il-lecce-vince-1-0-cronaca-e-foto_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html",
+          "verificationUrls": [
+            "https://videoembed.ansa.it/sito/notizie/sport/calcio/2026/12/05/serie-a-a-napoli-il-lecce-vince-1-0-cronaca-e-foto_3d0300b2-24f1-40e8-b1d1-8dc82d65c307.html",
+            "https://sscnapoli.it/en/stagione/calendario/serie-a%3A%3AFootball_Match%3A%3A9c2aee7c04c8453e8afb932052384e36",
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.legaseriea.it/serie-a/calendario-risultati"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-30",
           "home": "Lecce",
@@ -3719,15 +3871,6 @@
           "homeScore": 3,
           "awayScore": 0,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Lecce",
-          "away": "Monza",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ],
@@ -4047,9 +4190,25 @@
       "team": "Monza",
       "league": "seriea",
       "matchName": "Monza",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Monza",
+          "away": "Como",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.legaseriea.it/serie-a/calendario-risultati"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Roma",
@@ -4132,15 +4291,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Lecce",
-          "away": "Monza",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -4575,9 +4725,25 @@
       "team": "Freiburg",
       "league": "bundesliga",
       "matchName": "SC Freiburg",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "SC Freiburg",
+          "away": "TSG Hoffenheim",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "SC Freiburg",
@@ -4663,15 +4829,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "SC Freiburg",
-          "away": "Borussia Mönchengladbach",
-          "homeScore": 5,
-          "awayScore": 0,
-          "round": "3",
-          "provider": "openligadb"
         }
       ]
     },
@@ -4679,9 +4836,25 @@
       "team": "RB Leipzig",
       "league": "bundesliga",
       "matchName": "RB Leipzig",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "RB Leipzig",
+          "away": "1. FSV Mainz 05",
+          "homeScore": 1,
+          "awayScore": 3,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "SC Freiburg",
@@ -4767,15 +4940,6 @@
           "awayScore": 0,
           "round": "4",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "RB Leipzig",
-          "away": "Hamburger SV",
-          "homeScore": 5,
-          "awayScore": 0,
-          "round": "3",
-          "provider": "openligadb"
         }
       ]
     },
@@ -4783,9 +4947,25 @@
       "team": "Bayer Leverkusen",
       "league": "bundesliga",
       "matchName": "Bayer 04 Leverkusen",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Bayer 04 Leverkusen",
+          "away": "Borussia Mönchengladbach",
+          "homeScore": 3,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Borussia Dortmund",
@@ -4871,15 +5051,6 @@
           "awayScore": 0,
           "round": "4",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "FC Augsburg",
-          "away": "Bayer 04 Leverkusen",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "3",
-          "provider": "openligadb"
         }
       ]
     },
@@ -4887,9 +5058,25 @@
       "team": "Werder Bremen",
       "league": "bundesliga",
       "matchName": "SV Werder Bremen",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Eintracht Frankfurt",
+          "away": "SV Werder Bremen",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-27",
           "home": "SV Werder Bremen",
@@ -4977,15 +5164,6 @@
           "awayScore": 1,
           "round": "3",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "SV Werder Bremen",
-          "away": "RB Leipzig",
-          "homeScore": 3,
-          "awayScore": 1,
-          "round": "2",
-          "provider": "openligadb"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -4995,9 +5173,25 @@
       "team": "Eintracht Frankfurt",
       "league": "bundesliga",
       "matchName": "Eintracht Frankfurt",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Eintracht Frankfurt",
+          "away": "SV Werder Bremen",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "VfB Stuttgart",
@@ -5084,15 +5278,6 @@
           "homeScore": 1,
           "awayScore": 3,
           "round": "3",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Eintracht Frankfurt",
-          "away": "FC Augsburg",
-          "homeScore": 1,
-          "awayScore": 4,
-          "round": "2",
           "provider": "openligadb"
         }
       ]
@@ -5316,9 +5501,25 @@
       "team": "Augsburg",
       "league": "bundesliga",
       "matchName": "FC Augsburg",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "FC Augsburg",
+          "away": "1. FC Köln",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "TSG Hoffenheim",
@@ -5401,15 +5602,6 @@
           "awayScore": 2,
           "round": "3",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Eintracht Frankfurt",
-          "away": "FC Augsburg",
-          "homeScore": 1,
-          "awayScore": 4,
-          "round": "2",
-          "provider": "openligadb"
         }
       ]
     },
@@ -5417,9 +5609,25 @@
       "team": "Hoffenheim",
       "league": "bundesliga",
       "matchName": "TSG Hoffenheim",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "SC Freiburg",
+          "away": "TSG Hoffenheim",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "TSG Hoffenheim",
@@ -5505,15 +5713,6 @@
           "awayScore": 1,
           "round": "4",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "TSG Hoffenheim",
-          "away": "VfB Stuttgart",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "openligadb"
         }
       ]
     },
@@ -5521,9 +5720,25 @@
       "team": "Hamburg",
       "league": "bundesliga",
       "matchName": "Hamburger SV",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "1. FC Union Berlin",
+          "away": "Hamburger SV",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Hamburger SV",
@@ -5612,15 +5827,6 @@
           "awayScore": 0,
           "round": "3",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Hamburger SV",
-          "away": "1. FSV Mainz 05",
-          "homeScore": 0,
-          "awayScore": 5,
-          "round": "2",
-          "provider": "openligadb"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -5630,9 +5836,25 @@
       "team": "Mainz",
       "league": "bundesliga",
       "matchName": "1. FSV Mainz 05",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "RB Leipzig",
+          "away": "1. FSV Mainz 05",
+          "homeScore": 1,
+          "awayScore": 3,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "1. FSV Mainz 05",
@@ -5720,15 +5942,6 @@
           "awayScore": 3,
           "round": "3",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Hamburger SV",
-          "away": "1. FSV Mainz 05",
-          "homeScore": 0,
-          "awayScore": 5,
-          "round": "2",
-          "provider": "openligadb"
         }
       ]
     },
@@ -5736,9 +5949,25 @@
       "team": "Köln",
       "league": "bundesliga",
       "matchName": "1. FC Köln",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "FC Augsburg",
+          "away": "1. FC Köln",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "1. FC Köln",
@@ -5825,15 +6054,6 @@
           "homeScore": 1,
           "awayScore": 1,
           "round": "3",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-04",
-          "home": "VfB Stuttgart",
-          "away": "1. FC Köln",
-          "homeScore": 4,
-          "awayScore": 1,
-          "round": "2",
           "provider": "openligadb"
         }
       ]
@@ -6060,9 +6280,25 @@
       "team": "Union Berlin",
       "league": "bundesliga",
       "matchName": "1. FC Union Berlin",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "1. FC Union Berlin",
+          "away": "Hamburger SV",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "1. FSV Mainz 05",
@@ -6150,15 +6386,6 @@
           "awayScore": 3,
           "round": "3",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Bayer 04 Leverkusen",
-          "away": "1. FC Union Berlin",
-          "homeScore": 4,
-          "awayScore": 0,
-          "round": "2",
-          "provider": "openligadb"
         }
       ]
     },
@@ -6166,9 +6393,25 @@
       "team": "Mönchengladbach",
       "league": "bundesliga",
       "matchName": "Borussia Mönchengladbach",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Bayer 04 Leverkusen",
+          "away": "Borussia Mönchengladbach",
+          "homeScore": 3,
+          "awayScore": 1,
+          "round": "12",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.bundesliga.com/de/bundesliga/liveticker-ergebnisse-tabelle",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-27",
           "home": "SV Werder Bremen",
@@ -6254,15 +6497,6 @@
           "homeScore": 5,
           "awayScore": 0,
           "round": "3",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Borussia Mönchengladbach",
-          "away": "SV 07 Elversberg",
-          "homeScore": 3,
-          "awayScore": 4,
-          "round": "2",
           "provider": "openligadb"
         }
       ]
@@ -6387,9 +6621,25 @@
       "team": "Paris FC",
       "league": "ligue1",
       "matchName": "Paris FC",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Paris FC",
+          "away": "Le Mans FC",
+          "homeScore": 0,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-27",
           "home": "Stade Brestois 29",
@@ -6476,15 +6726,6 @@
           "awayScore": 0,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Olympique de Marseille",
-          "away": "Paris FC",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -6492,9 +6733,25 @@
       "team": "Lille",
       "league": "ligue1",
       "matchName": "LOSC Lille",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "LOSC Lille",
+          "away": "AJ Auxerre",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Le Mans FC",
@@ -6584,15 +6841,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "LOSC Lille",
-          "away": "Estac Troyes",
-          "homeScore": 2,
-          "awayScore": 0,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -7023,9 +7271,25 @@
       "team": "Monaco",
       "league": "ligue1",
       "matchName": "AS Monaco",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "AS Monaco",
+          "away": "Angers SCO",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Olympique Lyonnais",
@@ -7110,15 +7374,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "RC Strasbourg Alsace",
-          "away": "AS Monaco",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -7234,9 +7489,25 @@
       "team": "Lorient",
       "league": "ligue1",
       "matchName": "FC Lorient",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "RC Strasbourg Alsace",
+          "away": "FC Lorient",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Paris Saint-Germain",
@@ -7325,15 +7596,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "RC Lens",
-          "away": "FC Lorient",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -7343,9 +7605,25 @@
       "team": "Lens",
       "league": "ligue1",
       "matchName": "RC Lens",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "RC Lens",
+          "away": "Havre Athletic Club",
+          "homeScore": 0,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Angers SCO",
@@ -7435,15 +7713,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Le Mans FC",
-          "away": "RC Lens",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -7560,9 +7829,25 @@
       "team": "Auxerre",
       "league": "ligue1",
       "matchName": "AJ Auxerre",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "LOSC Lille",
+          "away": "AJ Auxerre",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "AJ Auxerre",
@@ -7645,15 +7930,6 @@
           "awayScore": 0,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-04",
-          "home": "Olympique Lyonnais",
-          "away": "AJ Auxerre",
-          "homeScore": 3,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -7661,9 +7937,25 @@
       "team": "Angers",
       "league": "ligue1",
       "matchName": "Angers SCO",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "AS Monaco",
+          "away": "Angers SCO",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Angers SCO",
@@ -7750,15 +8042,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Angers SCO",
-          "away": "Stade Rennais FC",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -7873,9 +8156,25 @@
       "team": "Le Havre",
       "league": "ligue1",
       "matchName": "Havre Athletic Club",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "RC Lens",
+          "away": "Havre Athletic Club",
+          "homeScore": 0,
+          "awayScore": 1,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Havre Athletic Club",
@@ -7963,15 +8262,6 @@
           "awayScore": 0,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Havre Athletic Club",
-          "away": "Stade Brestois 29",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -7979,9 +8269,25 @@
       "team": "Le Mans",
       "league": "ligue1",
       "matchName": "Le Mans FC",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Paris FC",
+          "away": "Le Mans FC",
+          "homeScore": 0,
+          "awayScore": 0,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Le Mans FC",
@@ -8070,15 +8376,6 @@
           "awayScore": 2,
           "round": "4",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "OGC Nice",
-          "away": "Le Mans FC",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "3",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -8088,9 +8385,25 @@
       "team": "Strasbourg",
       "league": "ligue1",
       "matchName": "RC Strasbourg Alsace",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "RC Strasbourg Alsace",
+          "away": "FC Lorient",
+          "homeScore": 0,
+          "awayScore": 2,
+          "round": "13",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://ligue1.com/en/articles/l1_article_5979-programmation-tv-de-la-j13-a-la-j18"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Havre Athletic Club",
@@ -8177,15 +8490,6 @@
           "homeScore": 1,
           "awayScore": 1,
           "round": "4",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-06",
-          "home": "Estac Troyes",
-          "away": "RC Strasbourg Alsace",
-          "homeScore": 2,
-          "awayScore": 6,
-          "round": "3",
           "provider": "fixturedl"
         }
       ]
@@ -8522,9 +8826,28 @@
       "team": "Celta",
       "league": "laliga",
       "matchName": "Celta",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "FC Barcelona",
+          "away": "Celta",
+          "homeScore": 4,
+          "awayScore": 1,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.barcablaugranes.com/barcelona-la-liga/140006/barcelona-celta-vigo-la-liga-final-score-match-report-recap-reactions",
+          "verificationUrls": [
+            "https://www.barcablaugranes.com/barcelona-la-liga/140006/barcelona-celta-vigo-la-liga-final-score-match-report-recap-reactions",
+            "https://m.dongqiudi.com/en/live/4565656",
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.laliga.com/laliga-easports/resultados",
+            "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Celta",
@@ -8609,15 +8932,6 @@
           "homeScore": 5,
           "awayScore": 0,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Celta",
-          "away": "Málaga CF",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -8846,9 +9160,28 @@
       "team": "FC Barcelona",
       "league": "laliga",
       "matchName": "FC Barcelona",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "FC Barcelona",
+          "away": "Celta",
+          "homeScore": 4,
+          "awayScore": 1,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.barcablaugranes.com/barcelona-la-liga/140006/barcelona-celta-vigo-la-liga-final-score-match-report-recap-reactions",
+          "verificationUrls": [
+            "https://www.barcablaugranes.com/barcelona-la-liga/140006/barcelona-celta-vigo-la-liga-final-score-match-report-recap-reactions",
+            "https://m.dongqiudi.com/en/live/4565656",
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.laliga.com/laliga-easports/resultados",
+            "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "FC Barcelona",
@@ -8939,15 +9272,6 @@
           "homeScore": 3,
           "awayScore": 0,
           "round": "8",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Sevilla FC",
-          "away": "FC Barcelona",
-          "homeScore": 1,
-          "awayScore": 3,
-          "round": "7",
           "provider": "fixturedl"
         }
       ]
@@ -9063,9 +9387,26 @@
       "team": "Levante UD",
       "league": "laliga",
       "matchName": "Levante UD",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Rayo Vallecano",
+          "away": "Levante UD",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.laliga.com/laliga-easports/resultados",
+            "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-27",
           "home": "Levante UD",
@@ -9153,15 +9494,6 @@
           "homeScore": 3,
           "awayScore": 1,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Levante UD",
-          "away": "FC Barcelona",
-          "homeScore": 2,
-          "awayScore": 4,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -9279,9 +9611,26 @@
       "team": "R. Racing Club",
       "league": "laliga",
       "matchName": "R. Racing Club",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "R. Racing Club",
+          "away": "RC Deportivo",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.laliga.com/laliga-easports/resultados",
+            "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-27",
           "home": "Levante UD",
@@ -9370,15 +9719,6 @@
           "awayScore": 2,
           "round": "6",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "R. Racing Club",
-          "away": "Deportivo Alavés",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "5",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -9388,9 +9728,26 @@
       "team": "RC Deportivo",
       "league": "laliga",
       "matchName": "RC Deportivo",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "R. Racing Club",
+          "away": "RC Deportivo",
+          "homeScore": 1,
+          "awayScore": 2,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.laliga.com/laliga-easports/resultados",
+            "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "RC Deportivo",
@@ -9472,15 +9829,6 @@
           "homeScore": 0,
           "awayScore": 1,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Getafe CF",
-          "away": "RC Deportivo",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -9599,9 +9947,26 @@
       "team": "Rayo Vallecano",
       "league": "laliga",
       "matchName": "Rayo Vallecano",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Rayo Vallecano",
+          "away": "Levante UD",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.laliga.com/laliga-easports/resultados",
+            "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-28",
           "home": "Real Betis",
@@ -9688,15 +10053,6 @@
           "homeScore": 4,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-05",
-          "home": "Rayo Vallecano",
-          "away": "R. Racing Club",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -9923,9 +10279,26 @@
       "team": "Real Sociedad",
       "league": "laliga",
       "matchName": "Real Sociedad",
-      "lastMatchDate": "2026-12-02",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Villarreal CF",
+          "away": "Real Sociedad",
+          "homeScore": 3,
+          "awayScore": 1,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.laliga.com/laliga-easports/resultados",
+            "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-12-02",
           "home": "Real Sociedad",
@@ -10011,15 +10384,6 @@
           "homeScore": 3,
           "awayScore": 2,
           "round": "8",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Valencia CF",
-          "away": "Real Sociedad",
-          "homeScore": 2,
-          "awayScore": 3,
-          "round": "7",
           "provider": "fixturedl"
         }
       ],
@@ -10232,9 +10596,26 @@
       "team": "Villarreal CF",
       "league": "laliga",
       "matchName": "Villarreal CF",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-05",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-05",
+          "home": "Villarreal CF",
+          "away": "Real Sociedad",
+          "homeScore": 3,
+          "awayScore": 1,
+          "round": "15",
+          "provider": "verified-independent-sources",
+          "verificationUrl": "https://www.livescore.mobi/football/2026-12-05/",
+          "verificationUrls": [
+            "https://www.livescore.mobi/football/2026-12-05/",
+            "https://www.betexplorer.com/?day=05&month=12&year=2026",
+            "https://www.laliga.com/laliga-easports/resultados",
+            "https://as.com/resultados/futbol/primera/2026_2027/jornada/regular_a_15/"
+          ],
+          "verifiedAtKst": "2026-12-06T09:03:08+09:00"
+        },
         {
           "date": "2026-11-29",
           "home": "Celta",
@@ -10319,15 +10700,6 @@
           "homeScore": 3,
           "awayScore": 1,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-17",
-          "home": "Málaga CF",
-          "away": "Villarreal CF",
-          "homeScore": 1,
-          "awayScore": 3,
-          "round": "6",
           "provider": "fixturedl"
         }
       ]
@@ -17897,7 +18269,7 @@
     }
   },
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
-  "supplementalVerifiedAtKst": "2026-12-05T08:57:32+09:00",
-  "supplementalSourceUrl": "https://www.bundesliga.com/en/bundesliga/news/bayern-munich-paderborn-match-report-highlights-matchday-12-40281",
+  "supplementalVerifiedAtKst": "2026-12-06T09:03:08+09:00",
+  "supplementalSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
   "lastAutoSyncAtKst": "2026-12-03T06:35:00+09:00"
 }
