@@ -1,15 +1,192 @@
 {
-  "lastCheckedAtKst": "2026-12-07T14:11:29+09:00",
+  "lastCheckedAtKst": "2026-12-07T17:14:10+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 0,
+  "completedUpdated": 17,
   "previouslyFinished": 1116,
   "existingScoreConflicts": [],
   "ambiguous": [],
   "unmatchedSourceResults": 0,
-  "updatedLeagueStandings": [],
+  "updatedLeagueStandings": [
+    "epl",
+    "seriea",
+    "bundesliga",
+    "ligue1",
+    "laliga"
+  ],
   "skippedStandings": [],
-  "changedMatches": [],
+  "changedMatches": [
+    {
+      "league": "epl",
+      "date": "2026-12-06",
+      "home": "Everton",
+      "away": "Fulham",
+      "score": [
+        2,
+        2
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-06",
+      "home": "Newcastle",
+      "away": "Sunderland",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-07",
+      "home": "Spurs",
+      "away": "Arsenal",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-06",
+      "home": "Burnley",
+      "away": "Preston North End",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "laliga",
+      "date": "2026-12-06",
+      "home": "CA Osasuna",
+      "away": "Elche CF",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "league": "laliga",
+      "date": "2026-12-07",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "laliga",
+      "date": "2026-12-07",
+      "home": "Getafe CF",
+      "away": "Valencia CF",
+      "score": [
+        0,
+        3
+      ]
+    },
+    {
+      "league": "laliga",
+      "date": "2026-12-07",
+      "home": "Atlético de Madrid",
+      "away": "Real Betis",
+      "score": [
+        5,
+        6
+      ]
+    },
+    {
+      "league": "seriea",
+      "date": "2026-12-06",
+      "home": "Genoa",
+      "away": "Torino",
+      "score": [
+        2,
+        2
+      ]
+    },
+    {
+      "league": "seriea",
+      "date": "2026-12-06",
+      "home": "Lazio",
+      "away": "Atalanta",
+      "score": [
+        2,
+        2
+      ]
+    },
+    {
+      "league": "seriea",
+      "date": "2026-12-07",
+      "home": "Juventus",
+      "away": "Udinese",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "league": "seriea",
+      "date": "2026-12-07",
+      "home": "Milan",
+      "away": "Parma",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "league": "bundesliga",
+      "date": "2026-12-06",
+      "home": "FC Schalke 04",
+      "away": "Borussia Dortmund",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "league": "bundesliga",
+      "date": "2026-12-07",
+      "home": "SV 07 Elversberg",
+      "away": "VfB Stuttgart",
+      "score": [
+        5,
+        2
+      ]
+    },
+    {
+      "league": "ligue1",
+      "date": "2026-12-06",
+      "home": "Estac Troyes",
+      "away": "Olympique Lyonnais",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "league": "ligue1",
+      "date": "2026-12-07",
+      "home": "Stade Rennais FC",
+      "away": "Stade Brestois 29",
+      "score": [
+        4,
+        3
+      ]
+    },
+    {
+      "league": "ligue1",
+      "date": "2026-12-07",
+      "home": "Olympique de Marseille",
+      "away": "OGC Nice",
+      "score": [
+        1,
+        0
+      ]
+    }
+  ],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
