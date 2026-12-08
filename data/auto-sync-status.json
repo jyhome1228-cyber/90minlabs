@@ -1,52 +1,15 @@
 {
-  "lastCheckedAtKst": "2026-12-08T19:56:16+09:00",
+  "lastCheckedAtKst": "2026-12-08T20:18:23+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 3,
-  "previouslyFinished": 1133,
+  "completedUpdated": 0,
+  "previouslyFinished": 1136,
   "existingScoreConflicts": [],
   "ambiguous": [],
   "unmatchedSourceResults": 0,
-  "updatedLeagueStandings": [
-    "epl",
-    "seriea",
-    "bundesliga",
-    "ligue1",
-    "laliga"
-  ],
+  "updatedLeagueStandings": [],
   "skippedStandings": [],
-  "changedMatches": [
-    {
-      "league": "laliga",
-      "date": "2026-12-08",
-      "home": "Sevilla FC",
-      "away": "Málaga CF",
-      "score": [
-        6,
-        1
-      ]
-    },
-    {
-      "league": "seriea",
-      "date": "2026-12-08",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "score": [
-        2,
-        1
-      ]
-    },
-    {
-      "league": "seriea",
-      "date": "2026-12-08",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "score": [
-        3,
-        1
-      ]
-    }
-  ],
+  "changedMatches": [],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
