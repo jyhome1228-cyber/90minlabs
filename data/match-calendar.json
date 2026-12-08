@@ -21092,8 +21092,15 @@
       "awayTeam": "Sassuolo",
       "awayTeamLeague": "seriea",
       "awayCrest": 471,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-08T19:56:16+09:00"
     },
     {
       "date": "2026-12-08",
@@ -21107,8 +21114,15 @@
       "awayTeam": "Cagliari",
       "awayTeamLeague": "seriea",
       "awayCrest": 104,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        3,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-08T19:56:16+09:00"
     },
     {
       "date": "2026-12-08",
@@ -21121,8 +21135,15 @@
       "homeCrest": 559,
       "awayTeam": "Málaga CF",
       "awayTeamLeague": "laliga",
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        6,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ESP_1_la-liga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-08T19:56:16+09:00"
     },
     {
       "date": "2026-12-09",
@@ -42082,7 +42103,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-07T17:14:10+09:00",
+  "verifiedAtKst": "2026-12-08T19:56:16+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",

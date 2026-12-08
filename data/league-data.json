@@ -3,7 +3,7 @@
   "leagues": {
     "epl": {
       "standings": {
-        "updatedAt": "2026-12-07T17:14:10+09:00",
+        "updatedAt": "2026-12-08T19:56:16+09:00",
         "sourceUrl": "https://scoremondo.com/en/competition/england-premier-league-538/standings",
         "rows": [
           {
@@ -268,7 +268,7 @@
     },
     "seriea": {
       "standings": {
-        "updatedAt": "2026-12-07T17:14:10+09:00",
+        "updatedAt": "2026-12-08T19:56:16+09:00",
         "sourceUrl": "https://www.legaseriea.it/serie-a/classifica?lang=en",
         "rows": [
           {
@@ -384,11 +384,11 @@
           {
             "rank": 12,
             "team": "Cagliari",
-            "played": 13,
+            "played": 14,
             "won": 5,
             "drawn": 1,
-            "lost": 7,
-            "goalDifference": -8,
+            "lost": 8,
+            "goalDifference": -10,
             "points": 16
           },
           {
@@ -424,26 +424,26 @@
           {
             "rank": 16,
             "team": "Fiorentina",
-            "played": 13,
-            "won": 2,
+            "played": 14,
+            "won": 3,
             "drawn": 3,
             "lost": 8,
-            "goalDifference": -12,
-            "points": 9
+            "goalDifference": -10,
+            "points": 12
           },
           {
             "rank": 17,
-            "team": "Sassuolo",
-            "played": 13,
-            "won": 2,
-            "drawn": 3,
-            "lost": 8,
-            "goalDifference": -15,
-            "points": 9
+            "team": "Venezia",
+            "played": 14,
+            "won": 3,
+            "drawn": 1,
+            "lost": 10,
+            "goalDifference": -16,
+            "points": 10
           },
           {
             "rank": 18,
-            "team": "Udinese",
+            "team": "Sassuolo",
             "played": 14,
             "won": 2,
             "drawn": 3,
@@ -453,6 +453,16 @@
           },
           {
             "rank": 19,
+            "team": "Udinese",
+            "played": 14,
+            "won": 2,
+            "drawn": 3,
+            "lost": 9,
+            "goalDifference": -16,
+            "points": 9
+          },
+          {
+            "rank": 20,
             "team": "Parma",
             "played": 14,
             "won": 2,
@@ -460,16 +470,6 @@
             "lost": 10,
             "goalDifference": -16,
             "points": 8
-          },
-          {
-            "rank": 20,
-            "team": "Venezia",
-            "played": 13,
-            "won": 2,
-            "drawn": 1,
-            "lost": 10,
-            "goalDifference": -17,
-            "points": 7
           }
         ],
         "supplementalSourceUrl": "https://github.com/oladeeayo/open-matchday",
@@ -533,7 +533,7 @@
     },
     "bundesliga": {
       "standings": {
-        "updatedAt": "2026-12-07T17:14:10+09:00",
+        "updatedAt": "2026-12-08T19:56:16+09:00",
         "sourceUrl": "https://www.bundesliga.com/en/bundesliga/table/2026-2027",
         "rows": [
           {
@@ -766,7 +766,7 @@
     },
     "ligue1": {
       "standings": {
-        "updatedAt": "2026-12-07T17:14:10+09:00",
+        "updatedAt": "2026-12-08T19:56:16+09:00",
         "sourceUrl": "https://www.ninetyminutesplus.com/league/ligue-1/standings",
         "rows": [
           {
@@ -1005,7 +1005,7 @@
     },
     "laliga": {
       "standings": {
-        "updatedAt": "2026-12-07T17:14:10+09:00",
+        "updatedAt": "2026-12-08T19:56:16+09:00",
         "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing",
         "note": "2026/27 시즌 확정 경기 결과로 자동 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
         "rows": [
@@ -1052,12 +1052,12 @@
           {
             "rank": 5,
             "team": "Sevilla FC",
-            "played": 14,
-            "won": 6,
+            "played": 15,
+            "won": 7,
             "drawn": 4,
             "lost": 4,
-            "goalDifference": 0,
-            "points": 22
+            "goalDifference": 5,
+            "points": 25
           },
           {
             "rank": 6,
@@ -1202,11 +1202,11 @@
           {
             "rank": 20,
             "team": "Málaga CF",
-            "played": 14,
+            "played": 15,
             "won": 0,
             "drawn": 5,
-            "lost": 9,
-            "goalDifference": -16,
+            "lost": 10,
+            "goalDifference": -21,
             "points": 5
           }
         ],

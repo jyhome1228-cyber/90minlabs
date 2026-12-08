@@ -3453,9 +3453,18 @@
       "team": "Cagliari",
       "league": "seriea",
       "matchName": "Cagliari",
-      "lastMatchDate": "2026-11-30",
+      "lastMatchDate": "2026-12-07",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-07",
+          "home": "Fiorentina",
+          "away": "Cagliari",
+          "homeScore": 3,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-11-30",
           "home": "Cagliari",
@@ -3537,15 +3546,6 @@
           "homeScore": 0,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Atalanta",
-          "away": "Cagliari",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ],
@@ -3881,9 +3881,18 @@
       "team": "Fiorentina",
       "league": "seriea",
       "matchName": "Fiorentina",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-07",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-07",
+          "home": "Fiorentina",
+          "away": "Cagliari",
+          "homeScore": 3,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-11-29",
           "home": "Udinese",
@@ -3966,15 +3975,6 @@
           "homeScore": 1,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-11",
-          "home": "Venezia",
-          "away": "Fiorentina",
-          "homeScore": 2,
-          "awayScore": 4,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -4089,9 +4089,18 @@
       "team": "Sassuolo",
       "league": "seriea",
       "matchName": "Sassuolo",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-07",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-07",
+          "home": "Venezia",
+          "away": "Sassuolo",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-11-29",
           "home": "Sassuolo",
@@ -4173,15 +4182,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Sassuolo",
-          "away": "Juventus",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -4400,9 +4400,18 @@
       "team": "Venezia",
       "league": "seriea",
       "matchName": "Venezia",
-      "lastMatchDate": "2026-11-27",
+      "lastMatchDate": "2026-12-07",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-07",
+          "home": "Venezia",
+          "away": "Sassuolo",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-11-27",
           "home": "Venezia",
@@ -4489,15 +4498,6 @@
           "homeScore": 0,
           "awayScore": 2,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-11",
-          "home": "Venezia",
-          "away": "Fiorentina",
-          "homeScore": 2,
-          "awayScore": 4,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -9502,9 +9502,18 @@
       "team": "Málaga CF",
       "league": "laliga",
       "matchName": "Málaga CF",
-      "lastMatchDate": "2026-11-28",
+      "lastMatchDate": "2026-12-07",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-07",
+          "home": "Sevilla FC",
+          "away": "Málaga CF",
+          "homeScore": 6,
+          "awayScore": 1,
+          "round": "15",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-11-28",
           "home": "Málaga CF",
@@ -9592,15 +9601,6 @@
           "homeScore": 1,
           "awayScore": 3,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "Celta",
-          "away": "Málaga CF",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "5",
           "provider": "fixturedl"
         }
       ],
@@ -10394,9 +10394,18 @@
       "team": "Sevilla FC",
       "league": "laliga",
       "matchName": "Sevilla FC",
-      "lastMatchDate": "2026-11-29",
+      "lastMatchDate": "2026-12-07",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-07",
+          "home": "Sevilla FC",
+          "away": "Málaga CF",
+          "homeScore": 6,
+          "awayScore": 1,
+          "round": "15",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-11-29",
           "home": "Real Sociedad",
@@ -10478,15 +10487,6 @@
           "homeScore": 0,
           "awayScore": 1,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-11",
-          "home": "Sevilla FC",
-          "away": "Valencia CF",
-          "homeScore": 1,
-          "awayScore": 0,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -18271,5 +18271,5 @@
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
   "supplementalVerifiedAtKst": "2026-12-06T09:03:08+09:00",
   "supplementalSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
-  "lastAutoSyncAtKst": "2026-12-07T17:14:10+09:00"
+  "lastAutoSyncAtKst": "2026-12-08T19:56:16+09:00"
 }
