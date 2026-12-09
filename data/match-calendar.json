@@ -21151,12 +21151,19 @@
       "league": "ucl",
       "home": "Viking",
       "away": "Feyenoord",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "homeTeam": "Viking",
       "homeTeamLeague": "ucl",
       "awayTeam": "Feyenoord",
-      "awayTeamLeague": "ucl"
+      "awayTeamLeague": "ucl",
+      "score": [
+        3,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21164,13 +21171,20 @@
       "league": "ucl",
       "home": "Villarreal",
       "away": "Sabah",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "homeTeam": "Villarreal CF",
       "homeTeamLeague": "laliga",
       "homeCrest": 94,
       "awayTeam": "Sabah",
-      "awayTeamLeague": "ucl"
+      "awayTeamLeague": "ucl",
+      "score": [
+        4,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21178,12 +21192,19 @@
       "league": "ucl",
       "home": "AEK Athens",
       "away": "Galatasaray",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "homeTeam": "AEK Athens",
       "homeTeamLeague": "ucl",
       "awayTeam": "Galatasaray",
-      "awayTeamLeague": "ucl"
+      "awayTeamLeague": "ucl",
+      "score": [
+        3,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21194,11 +21215,18 @@
       "homeTeam": "Aston Villa",
       "homeTeamLeague": "epl",
       "homeCrest": 58,
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "awayTeam": "Paris Saint-Germain",
       "awayTeamLeague": "ligue1",
-      "awayCrest": 524
+      "awayCrest": 524,
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21209,11 +21237,18 @@
       "awayTeam": "Manchester City",
       "awayTeamLeague": "epl",
       "awayCrest": 65,
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "homeTeam": "FC Barcelona",
       "homeTeamLeague": "laliga",
-      "homeCrest": 81
+      "homeCrest": 81,
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21221,13 +21256,20 @@
       "league": "ucl",
       "home": "Bayern München",
       "away": "Slavia Praha",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "homeTeam": "Bayern München",
       "homeTeamLeague": "bundesliga",
       "homeCrest": 5,
       "awayTeam": "Slavia Praha",
-      "awayTeamLeague": "ucl"
+      "awayTeamLeague": "ucl",
+      "score": [
+        3,
+        5
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21241,8 +21283,15 @@
       "awayTeam": "RB Leipzig",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 721,
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21253,10 +21302,17 @@
       "homeTeam": "Napoli",
       "homeTeamLeague": "seriea",
       "homeCrest": 113,
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "awayTeam": "Club Brugge",
-      "awayTeamLeague": "ucl"
+      "awayTeamLeague": "ucl",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21267,10 +21323,17 @@
       "homeTeam": "Roma",
       "homeTeamLeague": "seriea",
       "homeCrest": 100,
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "awayTeam": "Sporting CP",
-      "awayTeamLeague": "ucl"
+      "awayTeamLeague": "ucl",
+      "score": [
+        0,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_champions-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21278,8 +21341,15 @@
       "league": "championship",
       "home": "Blackburn Rovers",
       "away": "Norwich City",
-      "status": "scheduled",
-      "round": "20"
+      "status": "finished",
+      "round": "20",
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21287,8 +21357,15 @@
       "league": "championship",
       "home": "Millwall",
       "away": "Sheffield United",
-      "status": "scheduled",
-      "round": "20"
+      "status": "finished",
+      "round": "20",
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21296,8 +21373,15 @@
       "league": "championship",
       "home": "Queens Park Rangers",
       "away": "Wolverhampton Wanderers",
-      "status": "scheduled",
-      "round": "20"
+      "status": "finished",
+      "round": "20",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21305,8 +21389,15 @@
       "league": "championship",
       "home": "Swansea City",
       "away": "Bolton Wanderers",
-      "status": "scheduled",
-      "round": "20"
+      "status": "finished",
+      "round": "20",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21314,8 +21405,15 @@
       "league": "championship",
       "home": "West Bromwich Albion",
       "away": "Cardiff City",
-      "status": "scheduled",
-      "round": "20"
+      "status": "finished",
+      "round": "20",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21323,8 +21421,15 @@
       "league": "championship",
       "home": "Wrexham",
       "away": "Charlton Athletic",
-      "status": "scheduled",
-      "round": "20"
+      "status": "finished",
+      "round": "20",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21332,8 +21437,15 @@
       "league": "championship",
       "home": "Birmingham City",
       "away": "Watford",
-      "status": "scheduled",
-      "round": "20"
+      "status": "finished",
+      "round": "20",
+      "score": [
+        3,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-09",
@@ -21341,8 +21453,15 @@
       "league": "championship",
       "home": "West Ham United",
       "away": "Middlesbrough",
-      "status": "scheduled",
-      "round": "20"
+      "status": "finished",
+      "round": "20",
+      "score": [
+        0,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-09T20:24:39+09:00"
     },
     {
       "date": "2026-12-10",
@@ -42103,7 +42222,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-08T19:56:16+09:00",
+  "verifiedAtKst": "2026-12-09T20:24:39+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
