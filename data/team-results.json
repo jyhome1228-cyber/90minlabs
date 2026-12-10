@@ -8498,9 +8498,18 @@
       "team": "Athletic Club",
       "league": "laliga",
       "matchName": "Athletic Club",
-      "lastMatchDate": "2026-12-06",
+      "lastMatchDate": "2026-12-09",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-09",
+          "home": "Rayo Vallecano",
+          "away": "Athletic Club",
+          "homeScore": 0,
+          "awayScore": 5,
+          "round": "8",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-06",
           "home": "Athletic Club",
@@ -8587,15 +8596,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Athletic Club",
-          "away": "Elche CF",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -9947,9 +9947,18 @@
       "team": "Rayo Vallecano",
       "league": "laliga",
       "matchName": "Rayo Vallecano",
-      "lastMatchDate": "2026-12-05",
+      "lastMatchDate": "2026-12-09",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ESP_1_la-liga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-09",
+          "home": "Rayo Vallecano",
+          "away": "Athletic Club",
+          "homeScore": 0,
+          "awayScore": 5,
+          "round": "8",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-05",
           "home": "Rayo Vallecano",
@@ -10044,15 +10053,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "Real Madrid",
-          "away": "Rayo Vallecano",
-          "homeScore": 4,
-          "awayScore": 1,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -18271,5 +18271,5 @@
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
   "supplementalVerifiedAtKst": "2026-12-06T09:03:08+09:00",
   "supplementalSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
-  "lastAutoSyncAtKst": "2026-12-09T20:24:39+09:00"
+  "lastAutoSyncAtKst": "2026-12-10T23:29:51+09:00"
 }

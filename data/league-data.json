@@ -3,7 +3,7 @@
   "leagues": {
     "epl": {
       "standings": {
-        "updatedAt": "2026-12-09T20:24:39+09:00",
+        "updatedAt": "2026-12-10T23:29:51+09:00",
         "sourceUrl": "https://scoremondo.com/en/competition/england-premier-league-538/standings",
         "rows": [
           {
@@ -268,7 +268,7 @@
     },
     "seriea": {
       "standings": {
-        "updatedAt": "2026-12-09T20:24:39+09:00",
+        "updatedAt": "2026-12-10T23:29:51+09:00",
         "sourceUrl": "https://www.legaseriea.it/serie-a/classifica?lang=en",
         "rows": [
           {
@@ -533,7 +533,7 @@
     },
     "bundesliga": {
       "standings": {
-        "updatedAt": "2026-12-09T20:24:39+09:00",
+        "updatedAt": "2026-12-10T23:29:51+09:00",
         "sourceUrl": "https://www.bundesliga.com/en/bundesliga/table/2026-2027",
         "rows": [
           {
@@ -766,7 +766,7 @@
     },
     "ligue1": {
       "standings": {
-        "updatedAt": "2026-12-09T20:24:39+09:00",
+        "updatedAt": "2026-12-10T23:29:51+09:00",
         "sourceUrl": "https://www.ninetyminutesplus.com/league/ligue-1/standings",
         "rows": [
           {
@@ -1005,7 +1005,7 @@
     },
     "laliga": {
       "standings": {
-        "updatedAt": "2026-12-09T20:24:39+09:00",
+        "updatedAt": "2026-12-10T23:29:51+09:00",
         "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing",
         "note": "2026/27 시즌 확정 경기 결과로 자동 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
         "rows": [
@@ -1061,6 +1061,16 @@
           },
           {
             "rank": 6,
+            "team": "Athletic Club",
+            "played": 15,
+            "won": 6,
+            "drawn": 5,
+            "lost": 4,
+            "goalDifference": 9,
+            "points": 23
+          },
+          {
+            "rank": 7,
             "team": "Real Sociedad",
             "played": 16,
             "won": 7,
@@ -1070,7 +1080,7 @@
             "points": 22
           },
           {
-            "rank": 7,
+            "rank": 8,
             "team": "Villarreal CF",
             "played": 15,
             "won": 6,
@@ -1078,16 +1088,6 @@
             "lost": 6,
             "goalDifference": 4,
             "points": 21
-          },
-          {
-            "rank": 8,
-            "team": "Athletic Club",
-            "played": 14,
-            "won": 5,
-            "drawn": 5,
-            "lost": 4,
-            "goalDifference": 4,
-            "points": 20
           },
           {
             "rank": 9,
@@ -1132,11 +1132,11 @@
           {
             "rank": 13,
             "team": "Rayo Vallecano",
-            "played": 14,
+            "played": 15,
             "won": 5,
             "drawn": 3,
-            "lost": 6,
-            "goalDifference": -5,
+            "lost": 7,
+            "goalDifference": -10,
             "points": 18
           },
           {
