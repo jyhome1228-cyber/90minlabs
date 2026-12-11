@@ -21750,8 +21750,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Univ. Craiova",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        0,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21763,8 +21770,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Braga",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21776,8 +21790,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Lugano",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21789,9 +21810,16 @@
       "homeTeamLeague": "bundesliga",
       "awayTeam": "Panathinaikos",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
+      "status": "finished",
       "round": "5",
-      "homeCrest": 17
+      "homeCrest": 17,
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21803,9 +21831,16 @@
       "homeTeamLeague": "laliga",
       "awayTeam": "Inter Escaldes",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
+      "status": "finished",
       "round": "5",
-      "homeCrest": 82
+      "homeCrest": 82,
+      "score": [
+        4,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21817,8 +21852,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Crvena Zvezda",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21830,8 +21872,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "CSKA Sofia",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21843,8 +21892,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Midtjylland",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        0,
+        4
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21856,9 +21912,16 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Atalanta",
       "awayTeamLeague": "seriea",
-      "status": "scheduled",
+      "status": "finished",
       "round": "5",
-      "awayCrest": 102
+      "awayCrest": 102,
+      "score": [
+        1,
+        6
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21870,8 +21933,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Jablonec",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21883,8 +21953,15 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Sturm Graz",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21896,9 +21973,16 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Hoffenheim",
       "awayTeamLeague": "bundesliga",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
-      "awayCrest": 2
+      "awayCrest": 2,
+      "score": [
+        1,
+        4
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21910,8 +21994,15 @@
       "homeTeamLeague": "uel",
       "awayTeam": "N.E.C.",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        2,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21923,8 +22014,15 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Olympiacos",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21936,9 +22034,16 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Juventus",
       "awayTeamLeague": "seriea",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
-      "awayCrest": 109
+      "awayCrest": 109,
+      "score": [
+        1,
+        5
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21950,9 +22055,16 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Crystal Palace",
       "awayTeamLeague": "epl",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
-      "awayCrest": 354
+      "awayCrest": 354,
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21964,10 +22076,17 @@
       "homeTeamLeague": "ligue1",
       "awayTeam": "Celta",
       "awayTeamLeague": "laliga",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "homeCrest": 516,
-      "awayCrest": 558
+      "awayCrest": 558,
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21979,8 +22098,15 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Celtic",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        2,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -21992,9 +22118,16 @@
       "homeTeamLeague": "ligue1",
       "awayTeam": "GNK Dinamo",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
-      "homeCrest": 529
+      "homeCrest": 529,
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22006,8 +22139,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Twente",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22019,10 +22159,17 @@
       "homeTeamLeague": "epl",
       "awayTeam": "Monaco",
       "awayTeamLeague": "ligue1",
-      "status": "scheduled",
+      "status": "finished",
       "round": "5",
       "homeCrest": 397,
-      "awayCrest": 548
+      "awayCrest": 548,
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22034,8 +22181,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Kauno Žalgiris",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        3,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22047,8 +22201,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Nordsjælland",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        0,
+        4
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22060,8 +22221,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Borac",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22073,8 +22241,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Pafos",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        0,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22086,8 +22261,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Ajax",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22099,8 +22281,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Gent",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "5"
+      "status": "finished",
+      "round": "5",
+      "score": [
+        2,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22112,8 +22301,15 @@
       "homeTeamLeague": "uel",
       "awayTeam": "OFI Crete",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        6,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22125,9 +22321,16 @@
       "homeTeamLeague": "epl",
       "awayTeam": "Viktoria Plzeň",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
-      "homeCrest": 1044
+      "homeCrest": 1044,
+      "score": [
+        2,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22139,8 +22342,15 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Ferencváros",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22152,9 +22362,16 @@
       "homeTeamLeague": "bundesliga",
       "awayTeam": "Beşiktaş",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
-      "homeCrest": 3
+      "homeCrest": 3,
+      "score": [
+        4,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22166,8 +22383,15 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Lillestrøm",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        3,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22179,9 +22403,16 @@
       "homeTeamLeague": "ligue1",
       "awayTeam": "Union SG",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
-      "homeCrest": 523
+      "homeCrest": 523,
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22193,10 +22424,17 @@
       "homeTeamLeague": "seriea",
       "awayTeam": "Sunderland",
       "awayTeamLeague": "epl",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
       "homeCrest": 98,
-      "awayCrest": 71
+      "awayCrest": 71,
+      "score": [
+        3,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22208,9 +22446,16 @@
       "homeTeamLeague": "laliga",
       "awayTeam": "Torreense",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
+      "status": "finished",
       "round": "6",
-      "homeCrest": 92
+      "homeCrest": 92,
+      "score": [
+        3,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-11",
@@ -22222,8 +22467,15 @@
       "homeTeamLeague": "uel",
       "awayTeam": "Sparta Praha",
       "awayTeamLeague": "uel",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_europa-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T00:08:28+09:00"
     },
     {
       "date": "2026-12-12",
@@ -42320,7 +42572,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-10T23:29:51+09:00",
+  "verifiedAtKst": "2026-12-12T00:08:28+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
