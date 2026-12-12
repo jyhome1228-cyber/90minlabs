@@ -1,15 +1,62 @@
 {
-  "lastCheckedAtKst": "2026-12-12T00:50:33+09:00",
+  "lastCheckedAtKst": "2026-12-12T21:57:33+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 0,
+  "completedUpdated": 4,
   "previouslyFinished": 1203,
   "existingScoreConflicts": [],
   "ambiguous": [],
-  "unmatchedSourceResults": 0,
-  "updatedLeagueStandings": [],
+  "unmatchedSourceResults": 1,
+  "updatedLeagueStandings": [
+    "epl",
+    "seriea",
+    "bundesliga",
+    "ligue1",
+    "laliga"
+  ],
   "skippedStandings": [],
-  "changedMatches": [],
+  "changedMatches": [
+    {
+      "league": "championship",
+      "date": "2026-12-12",
+      "home": "Bolton Wanderers",
+      "away": "Wrexham",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "league": "seriea",
+      "date": "2026-12-12",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "score": [
+        2,
+        3
+      ]
+    },
+    {
+      "league": "bundesliga",
+      "date": "2026-12-12",
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04",
+      "score": [
+        1,
+        3
+      ]
+    },
+    {
+      "league": "ligue1",
+      "date": "2026-12-12",
+      "home": "AJ Auxerre",
+      "away": "Toulouse FC",
+      "score": [
+        1,
+        1
+      ]
+    }
+  ],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }

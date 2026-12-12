@@ -3005,9 +3005,18 @@
       "team": "Frosinone",
       "league": "seriea",
       "matchName": "Frosinone",
-      "lastMatchDate": "2026-12-05",
+      "lastMatchDate": "2026-12-11",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-11",
+          "home": "Udinese",
+          "away": "Frosinone",
+          "homeScore": 2,
+          "awayScore": 3,
+          "round": "15",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-05",
           "home": "Frosinone",
@@ -3102,15 +3111,6 @@
           "homeScore": 3,
           "awayScore": 0,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "Frosinone",
-          "away": "Como",
-          "homeScore": 2,
-          "awayScore": 0,
-          "round": "5",
           "provider": "fixturedl"
         }
       ],
@@ -4299,9 +4299,18 @@
       "team": "Udinese",
       "league": "seriea",
       "matchName": "Udinese",
-      "lastMatchDate": "2026-12-06",
+      "lastMatchDate": "2026-12-11",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-11",
+          "home": "Udinese",
+          "away": "Frosinone",
+          "homeScore": 2,
+          "awayScore": 3,
+          "round": "15",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-06",
           "home": "Juventus",
@@ -4383,15 +4392,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "6",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Udinese",
-          "away": "Cagliari",
-          "homeScore": 0,
-          "awayScore": 1,
-          "round": "5",
           "provider": "fixturedl"
         }
       ]
@@ -5720,9 +5720,18 @@
       "team": "Hamburg",
       "league": "bundesliga",
       "matchName": "Hamburger SV",
-      "lastMatchDate": "2026-12-05",
+      "lastMatchDate": "2026-12-11",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-11",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "homeScore": 1,
+          "awayScore": 3,
+          "round": "13",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-05",
           "home": "1. FC Union Berlin",
@@ -5817,15 +5826,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "4",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-13",
-          "home": "RB Leipzig",
-          "away": "Hamburger SV",
-          "homeScore": 5,
-          "awayScore": 0,
-          "round": "3",
           "provider": "openligadb"
         }
       ],
@@ -6174,9 +6174,18 @@
       "team": "Schalke",
       "league": "bundesliga",
       "matchName": "FC Schalke 04",
-      "lastMatchDate": "2026-12-06",
+      "lastMatchDate": "2026-12-11",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-11",
+          "home": "Hamburger SV",
+          "away": "FC Schalke 04",
+          "homeScore": 1,
+          "awayScore": 3,
+          "round": "13",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-06",
           "home": "FC Schalke 04",
@@ -6263,15 +6272,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "4",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-11",
-          "home": "1. FC Union Berlin",
-          "away": "FC Schalke 04",
-          "homeScore": 1,
-          "awayScore": 3,
-          "round": "3",
           "provider": "openligadb"
         }
       ]
@@ -7721,9 +7721,18 @@
       "team": "Toulouse",
       "league": "ligue1",
       "matchName": "Toulouse FC",
-      "lastMatchDate": "2026-12-04",
+      "lastMatchDate": "2026-12-11",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-11",
+          "home": "AJ Auxerre",
+          "away": "Toulouse FC",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-04",
           "home": "Toulouse FC",
@@ -7813,15 +7822,6 @@
           "awayScore": 2,
           "round": "5",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "FC Lorient",
-          "away": "Toulouse FC",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "4",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -7829,9 +7829,18 @@
       "team": "Auxerre",
       "league": "ligue1",
       "matchName": "AJ Auxerre",
-      "lastMatchDate": "2026-12-05",
+      "lastMatchDate": "2026-12-11",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/FRA_1_ligue-1/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-11",
+          "home": "AJ Auxerre",
+          "away": "Toulouse FC",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-05",
           "home": "LOSC Lille",
@@ -7920,15 +7929,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "5",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-09-12",
-          "home": "AJ Auxerre",
-          "away": "OGC Nice",
-          "homeScore": 1,
-          "awayScore": 0,
-          "round": "4",
           "provider": "fixturedl"
         }
       ]
@@ -18271,5 +18271,5 @@
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
   "supplementalVerifiedAtKst": "2026-12-06T09:03:08+09:00",
   "supplementalSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
-  "lastAutoSyncAtKst": "2026-12-12T00:08:28+09:00"
+  "lastAutoSyncAtKst": "2026-12-12T21:57:33+09:00"
 }

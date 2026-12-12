@@ -22489,8 +22489,15 @@
       "awayTeam": "Schalke",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 6,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        1,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T21:57:33+09:00"
     },
     {
       "date": "2026-12-12",
@@ -22503,8 +22510,15 @@
       "awayTeam": "Toulouse",
       "awayTeamLeague": "ligue1",
       "awayCrest": 511,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/FRA_1_ligue-1/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T21:57:33+09:00"
     },
     {
       "date": "2026-12-12",
@@ -22517,8 +22531,15 @@
       "homeCrest": 115,
       "awayTeam": "Frosinone",
       "awayTeamLeague": "seriea",
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        2,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T21:57:33+09:00"
     },
     {
       "date": "2026-12-12",
@@ -22526,8 +22547,15 @@
       "league": "championship",
       "home": "Bolton Wanderers",
       "away": "Wrexham",
-      "status": "scheduled",
-      "round": "21"
+      "status": "finished",
+      "round": "21",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-12T21:57:33+09:00"
     },
     {
       "date": "2026-12-12",
@@ -42572,7 +42600,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-12T00:08:28+09:00",
+  "verifiedAtKst": "2026-12-12T21:57:33+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
