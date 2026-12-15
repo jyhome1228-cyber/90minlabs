@@ -23411,8 +23411,15 @@
       "awayTeam": "Monaco",
       "awayTeamLeague": "ligue1",
       "awayCrest": 548,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        4,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/FRA_1_ligue-1/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-14",
@@ -23447,8 +23454,15 @@
       "awayTeam": "Aston Villa",
       "awayTeamLeague": "epl",
       "awayCrest": 58,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        0,
+        6
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-14",
@@ -23462,8 +23476,15 @@
       "awayTeam": "Fiorentina",
       "awayTeamLeague": "seriea",
       "awayCrest": 99,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-14",
@@ -23477,8 +23498,15 @@
       "awayTeam": "Bayer Leverkusen",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 3,
-      "status": "scheduled",
-      "round": "13"
+      "status": "finished",
+      "round": "13",
+      "score": [
+        0,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-14",
@@ -23492,8 +23520,15 @@
       "awayTeam": "Manchester United",
       "awayTeamLeague": "epl",
       "awayCrest": 66,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-14",
@@ -23507,8 +23542,15 @@
       "awayTeam": "Marseille",
       "awayTeamLeague": "ligue1",
       "awayCrest": 516,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/FRA_1_ligue-1/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-14",
@@ -23522,8 +23564,15 @@
       "awayTeam": "Milan",
       "awayTeamLeague": "seriea",
       "awayCrest": 98,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-15",
@@ -23537,8 +23586,15 @@
       "awayTeam": "Genoa",
       "awayTeamLeague": "seriea",
       "awayCrest": 107,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        3,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-15",
@@ -23551,8 +23607,15 @@
       "homeCrest": 109,
       "awayTeam": "Monza",
       "awayTeamLeague": "seriea",
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        1,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-15",
@@ -23565,8 +23628,15 @@
       "awayTeam": "Tottenham",
       "awayTeamLeague": "epl",
       "awayCrest": 73,
-      "status": "scheduled",
-      "round": "15"
+      "status": "finished",
+      "round": "15",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-16T04:32:47+09:00"
     },
     {
       "date": "2026-12-18",
@@ -42852,7 +42922,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-14T20:33:51+09:00",
+  "verifiedAtKst": "2026-12-16T04:32:47+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
