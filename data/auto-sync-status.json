@@ -1,10 +1,10 @@
 {
-  "lastCheckedAtKst": "2026-12-16T04:32:47+09:00",
+  "lastCheckedAtKst": "2026-12-16T04:51:59+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 10,
-  "previouslyFinished": 1242,
+  "completedUpdated": 0,
+  "previouslyFinished": 1252,
   "existingScoreConflicts": [
     {
       "league": "bundesliga",
@@ -44,115 +44,8 @@
     }
   ],
   "unmatchedSourceResults": 22,
-  "updatedLeagueStandings": [
-    "epl",
-    "seriea",
-    "bundesliga",
-    "ligue1",
-    "laliga"
-  ],
+  "updatedLeagueStandings": [],
   "skippedStandings": [],
-  "changedMatches": [
-    {
-      "league": "epl",
-      "date": "2026-12-14",
-      "home": "Coventry",
-      "away": "Aston Villa",
-      "score": [
-        0,
-        6
-      ]
-    },
-    {
-      "league": "epl",
-      "date": "2026-12-14",
-      "home": "Crystal Palace",
-      "away": "Man Utd",
-      "score": [
-        2,
-        1
-      ]
-    },
-    {
-      "league": "epl",
-      "date": "2026-12-15",
-      "home": "Hull",
-      "away": "Spurs",
-      "score": [
-        2,
-        0
-      ]
-    },
-    {
-      "league": "seriea",
-      "date": "2026-12-14",
-      "home": "Parma",
-      "away": "Fiorentina",
-      "score": [
-        1,
-        0
-      ]
-    },
-    {
-      "league": "seriea",
-      "date": "2026-12-14",
-      "home": "Napoli",
-      "away": "Milan",
-      "score": [
-        1,
-        1
-      ]
-    },
-    {
-      "league": "seriea",
-      "date": "2026-12-15",
-      "home": "Atalanta",
-      "away": "Genoa",
-      "score": [
-        3,
-        0
-      ]
-    },
-    {
-      "league": "seriea",
-      "date": "2026-12-15",
-      "home": "Juventus",
-      "away": "Monza",
-      "score": [
-        1,
-        2
-      ]
-    },
-    {
-      "league": "bundesliga",
-      "date": "2026-12-14",
-      "home": "SV Werder Bremen",
-      "away": "Bayer 04 Leverkusen",
-      "score": [
-        0,
-        3
-      ]
-    },
-    {
-      "league": "ligue1",
-      "date": "2026-12-14",
-      "home": "Stade Rennais FC",
-      "away": "AS Monaco",
-      "score": [
-        4,
-        2
-      ]
-    },
-    {
-      "league": "ligue1",
-      "date": "2026-12-14",
-      "home": "Olympique Lyonnais",
-      "away": "Olympique de Marseille",
-      "score": [
-        1,
-        2
-      ]
-    }
-  ],
+  "changedMatches": [],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
