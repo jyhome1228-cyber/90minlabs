@@ -76,7 +76,7 @@ test('club icon module is enabled on the map, team, league, match and my teams p
  }
  assert.match(read('team.html'),/window\.ClubLogos\?\.fastUrl\?\.\(local\.name\)/);
  assert.match(script,/if\(local\)\{begin\(\);return;\}/);
- assert.match(script,/img\.loading=opts\.eager\|\|near\?"eager":"lazy"/);
+ assert.match(script,/img\.loading=fast\?"eager":\(opts\.eager\|\|near\?"eager":"lazy"\)/);
 });
 
 test('all 162 optimized WebP logos exist, decode as WebP and total less than 1.5MB',()=>{
