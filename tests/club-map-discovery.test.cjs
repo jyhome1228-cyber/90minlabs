@@ -68,7 +68,7 @@ test('homepage and map share keyboard search, dynamic counts, fit controls and l
   'document.createElement("span")'
  ]) assert.ok(code.includes(phrase),phrase);
  assert.match(code,/\$\("clubMapFit"\)\.addEventListener\("click",\(\)=>focusDefault\(\)\)/);
- assert.match(code,/const first=filtered\.filter\(c=>c\.division===1\)\.length/);
+ assert.match(code,/const first=visible\.filter\(c=>c\.division===1\)\.length/);
  assert.match(code,/FAVORITES_KEY="90minlabs\.myteams\.v1"/);
  assert.match(code,/className="map-favorite-indicator"/);
  const css=read('assets/club-map.css');
