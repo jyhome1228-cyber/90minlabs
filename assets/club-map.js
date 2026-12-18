@@ -207,7 +207,15 @@ function closeDetail(){
 }
 function selectClub(club,focus){
  state.selectedId=club.id;showDetail(club);updateUrl();
- root.document.querySelectorAll(".map-club-row").forEach(row=>row.classList.toggle("is-selected",row.dataset.clubId===club.id));
+ root.document.querySelectorAll(".map-club-row").forEach(row=>{
+  const selected=row.dataset.clubId===club.id;
+  row.classList.toggle("is-selected",selected);
+  // Keep the selected row in the sidebar without scrolling the whole page.
+  if(selected&&!focus){
+   const list=$("clubMapList"),item=row.getBoundingClientRect(),frame=list.getBoundingClientRect();
+   if(item.top<frame.top||item.bottom>frame.bottom)list.scrollTop+=item.top-frame.top-24;
+  }
+ });
  for(const [id,marker] of state.markers){const current=state.clubs.find(c=>c.id===id);if(current)marker.setIcon(markerIcon(current));}
  if(focus){
   focusClub(club);
