@@ -2,8 +2,8 @@
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
-<meta name="description" content="90MIN LABS — 축구 경기 전망과 데이터 연구, 누구나 참여할 수 있는 축구 칼럼.">
-<title>경기 일정과 분석 | 90MIN LABS</title>
+<meta name="description" content="90MIN LABS에서 유럽 4대 리그 1·2부 162개 구단의 연고지를 지도로 탐색하고 축구 경기 일정과 분석을 확인하세요.">
+<title>구단 지도와 오늘의 경기 | 90MIN LABS</title>
 <style>
 :root{--ink:#242424;--muted:#7F7F7F;--navy:#3A3A3A;--line:#EAEAEA;--soft:#F9F9F9;--white:#FFFFFF}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#FFFFFF;color:var(--ink);font:15.333px/1.7 "DM Sans","Noto Sans KR",sans-serif;word-break:keep-all}a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{width:min(100% - 64px,1360px);margin:auto}
@@ -99,6 +99,12 @@ section.block{padding:89px 0}
 <link rel="preconnect" href="https://assets.footylogos.com" crossorigin>
 <script src="assets/data-cache.js?v=20261124-cache1"></script>
 <link rel="stylesheet" href="assets/phase4-ui.css?v=20261124-4">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<link rel="stylesheet" href="assets/club-map.css?v=20261219-maprefine1">
+<link rel="stylesheet" href="assets/home-map.css?v=20261219-home1">
+
 </head><body>
 <div class="kickoff-intro" id="kickoffIntro" aria-label="경기 시작 카운트" aria-hidden="true">
   <button class="kickoff-skip" type="button" id="kickoffSkip" aria-label="인트로 건너뛰기">건너뛰기</button>
@@ -132,17 +138,55 @@ section.block{padding:89px 0}
 <noscript><style>@media(max-width:900px){.site-header[data-site-header]{height:auto;position:relative}.site-header[data-site-header] .shell-inner{flex-wrap:wrap;padding-top:22px}.site-header[data-site-header] .shell-menu-button{display:none}.site-header[data-site-header] .shell-navigation{position:static;display:flex;width:100%;max-height:none;padding:10px 0 20px}}</style></noscript>
 <main class="wrap">
 <section id="home" class="view home-view" aria-label="90MIN LABS 메인">
-  <section class="home-hero" aria-label="90MIN LABS 축구 메인 비주얼">
-    <img class="home-hero-photo" src="https://nineworksdatabase.planus253.workers.dev/cdn/uncategorized/20261123-084548-image-336-e1d96f23.webp" alt="하늘색과 흰색 스트라이프 축구 유니폼 전신 이미지" fetchpriority="high" decoding="async">
-    <div class="home-hero-shade" aria-hidden="true"></div>
-    <div class="home-copy home-hero-dual">
-      <div class="home-copy-main home-copy-left">
-        <h1 class="home-brandline">축구의 모든 순간을,<br>더 깊이 읽다.</h1>
+  <section class="home-map-section" id="clubAtlas" aria-labelledby="clubAtlasHeading">
+    <section class="map-intro home-atlas-intro">
+      <div>
+        <p class="map-overline">90MIN LABS · CLUB ATLAS · 2026/27</p>
+        <h1 id="clubAtlasHeading">유럽 축구의 도시를 지도에서</h1>
+        <p class="map-description">잉글랜드·스페인·이탈리아·독일 1·2부 구단을 탐색하고, 연고지와 역사·경기 정보를 살펴보세요.</p>
       </div>
-      <div class="home-copy-main home-copy-right">
-        <p class="home-lead">오늘의 경기를 기록하고,<br>다음 경기를 예측합니다.</p>
+      <div class="home-atlas-intro-actions">
+        <div class="map-intro-count"><strong id="clubMapTotal">162</strong><span>CLUBS · 8 LEAGUES</span></div>
+        <a class="home-atlas-expand" href="club-map.html">전체 화면으로 보기</a>
       </div>
-    </div>
+    </section>
+    <section class="map-controls" aria-label="구단 지도 검색과 필터">
+     <div class="map-country-tabs" role="group" aria-label="국가별 필터">
+      <button type="button" class="is-active" data-map-country="all" aria-pressed="true">전체</button>
+      <button type="button" data-map-country="GB" aria-pressed="false">잉글랜드</button>
+      <button type="button" data-map-country="ES" aria-pressed="false">스페인</button>
+      <button type="button" data-map-country="IT" aria-pressed="false">이탈리아</button>
+      <button type="button" data-map-country="DE" aria-pressed="false">독일</button>
+     </div>
+     <div class="map-filter-row">
+      <div class="map-division" role="group" aria-label="부별 필터">
+       <button type="button" class="is-active" data-map-division="all" aria-pressed="true">전체</button>
+       <button type="button" data-map-division="1" aria-pressed="false">1부</button>
+       <button type="button" data-map-division="2" aria-pressed="false">2부</button>
+      </div>
+      <label class="map-search"><span class="sr-only">구단 검색</span><input type="search" id="clubMapSearch" autocomplete="off" placeholder="구단명, 연고지, 홈구장 검색" aria-label="구단명, 연고지, 홈구장 검색"></label>
+      <label class="map-only-favorites"><input type="checkbox" id="clubMapFavoritesOnly"><span>MY CLUB만 보기</span></label>
+     </div>
+    </section>
+    <section class="map-workspace" aria-label="구단 위치 및 목록">
+     <aside class="map-sidebar" aria-label="구단 목록">
+      <div class="map-sidebar-top"><div><h2>구단 목록</h2><p id="clubMapListCount">구단을 불러오는 중</p></div><button type="button" id="clubMapReset" class="map-reset">초기화</button></div>
+      <div id="clubMapList" class="map-club-list" aria-live="polite"><p class="map-empty">구단 데이터를 확인하고 있습니다.</p></div>
+     </aside>
+     <div class="map-stage">
+      <div id="clubMapCanvas" class="map-canvas" role="region" aria-label="구단 연고지 지도"></div>
+      <div class="map-legend" aria-label="지도 범례"><span><i class="map-legend-dot first"></i>1부</span><span><i class="map-legend-dot second"></i>2부</span></div>
+      <div id="clubMapStatus" class="map-status" role="status" aria-live="polite">지도 데이터 로딩 중</div>
+      <article id="clubMapDetail" class="map-detail" hidden aria-label="선택한 구단">
+       <button type="button" id="clubMapClose" class="map-detail-close" aria-label="구단 카드 닫기">×</button>
+       <div class="map-detail-heading"><div class="map-detail-crest" id="clubMapDetailCrest"></div><div><p id="clubMapDetailLeague"></p><h3 id="clubMapDetailName"></h3><p id="clubMapDetailEn"></p></div></div>
+       <dl class="map-detail-meta"><div><dt>연고지</dt><dd id="clubMapDetailCity">—</dd></div><div><dt>홈구장</dt><dd id="clubMapDetailStadium">—</dd></div><div><dt>좌표 기준</dt><dd id="clubMapDetailPrecision">—</dd></div></dl>
+       <div class="map-detail-actions"><a id="clubMapProfile" class="map-detail-primary" href="leagues.html">구단 상세 보기</a><button id="clubMapFollow" type="button" class="map-detail-secondary" aria-pressed="false">MY CLUB에 저장</button></div>
+       <p id="clubMapDetailNote" class="map-detail-note">지도에서 표시한 위치는 구단 연고지입니다.</p>
+      </article>
+     </div>
+    </section>
+    <p class="map-footnote" id="clubMapDisclaimer">좌표 안내: 대부분의 마커는 도시 대표 지점을 표시하며 실제 홈구장 좌표가 아닙니다. 잉글랜드 1부 일부만 외부 자료 기반 경기장 근사 좌표입니다. 경기장 방문 시 구단 공식 안내를 확인하세요. 지도 © OpenStreetMap 기여자.</p>
   </section>
   <section class="home-daily" id="today" aria-labelledby="homeFixturesTitle">
     <div class="home-daily-top">
@@ -317,7 +361,9 @@ function route(){
  
  document.querySelectorAll(".view").forEach(el=>el.classList.toggle("hidden",el.id!==page));
  if(window.SiteShell)window.SiteShell.refresh();
- if(id==="today"&&page==="home"){requestAnimationFrame(()=>document.getElementById("today")?.scrollIntoView({behavior:"smooth",block:"start"}));}else window.scrollTo(0,0);document.title=({home:"오늘의 경기",predictions:"경기 전망",matches:"경기 일정과 분석",columns:"칼럼",write:"칼럼 작성"})[page]+" | 90MIN LABS";
+ if(id==="clubAtlas"&&page==="home"){requestAnimationFrame(()=>document.getElementById("clubAtlas")?.scrollIntoView({behavior:"auto",block:"start"}));}else if(id==="today"&&page==="home"){requestAnimationFrame(()=>document.getElementById("today")?.scrollIntoView({behavior:"smooth",block:"start"}));}else window.scrollTo(0,0);
+ if(page==="home")document.dispatchEvent(new Event("ninetymin:home:visible"));
+ document.title=({home:"구단 지도와 오늘의 경기",predictions:"경기 전망",matches:"경기 일정과 분석",columns:"칼럼",write:"칼럼 작성"})[page]+" | 90MIN LABS";
 }
 window.addEventListener("hashchange",route);route();
 </script>
@@ -328,4 +374,8 @@ window.addEventListener("hashchange",route);route();
 <script src="assets/match-prefetch.js?v=20261124-pack1" defer></script>
 <script src="./assets/columns.js?v=20261124-editorial5" defer></script>
 <script src="./assets/column-editor.js?v=20261124-editorial1" defer></script>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
+<script src="assets/club-map.js?v=20261219-home1" defer></script>
 </body></html>
