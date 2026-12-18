@@ -5,12 +5,12 @@ const fs=require('node:fs');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const read=file=>fs.readFileSync(path.join(root,file),'utf8');
-const pages=['index.html','match.html','leagues.html','team.html','mypage.html','column.html'];
+const pages=['index.html','match.html','leagues.html','club-map.html','team.html','mypage.html','column.html'];
 test('site header and footer maintain canonical menu, account links and language switcher',()=>{
   for(const page of pages){
     const html=read(page);
     assert.deepEqual([...html.matchAll(/data-nav-key="([^"]+)"/g)].map(m=>m[1]),
-      ['predictions','matches','leagues','myclub','columns'],page+' navigation');
+      ['predictions','matches','leagues','map','myclub','columns'],page+' navigation');
     assert.match(html,/class="shell-utility"[^>]*aria-label="계정 메뉴"/,page+' account menu');
     assert.match(html,/href="mypage\.html\?login=1#accountPanel"/,page+' login link');
     assert.match(html,/data-footer-language/,page+' footer language control');
