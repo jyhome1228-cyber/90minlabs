@@ -71,7 +71,7 @@ function badge(container,opts){
    const img=new Image();img.alt="";img.decoding="async";
    const rect=container.getBoundingClientRect();
    const near=rect.bottom>=-80&&rect.top<window.innerHeight+900;
-   img.loading=opts.eager||near?"eager":"lazy";
+   img.loading=fast?"eager":(opts.eager||near?"eager":"lazy");
    img.fetchPriority=opts.eager||near?"high":"low";
    img.onload=()=>{if(container.isConnected){container.replaceChildren(img);}else{container.replaceChildren(img);}};
    img.onerror=()=>{img.remove();next()};
