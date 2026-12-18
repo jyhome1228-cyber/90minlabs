@@ -57,5 +57,5 @@ test('MY CLUB offers a four-league chooser and links to persistent club profiles
  assert.match(team,/data\/club-heritage\.json/);
  for(const id of ['clubFollow','clubArchive','clubArchiveBody','clubArchiveSources'])assert.ok(team.includes('id="'+id+'"'));
  assert.match(css,/\.myteam-browse\{/);
- assert.match(html,/20261218-club1/);
+ assert.match(html,/assets\/my-teams\.js\?v=20261218-map1/);
 });
