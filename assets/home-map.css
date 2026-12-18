@@ -17,7 +17,7 @@
 .home-map-section .map-country-tabs{gap:25px}
 .home-map-section .map-country-tabs button{padding:10px 1px 12px;font-size:12.5px}
 .home-map-section .map-filter-row{margin-top:12px}
-.home-map-section .map-workspace{grid-template-columns:minmax(250px,293px) minmax(0,1fr);height:clamp(590px,68vh,750px);min-height:590px}
+.home-map-section .map-workspace{grid-template-columns:minmax(280px,315px) minmax(0,1fr);height:clamp(660px,70vh,790px);min-height:660px}
 .home-map-section .map-sidebar-top{padding:16px 18px 15px}
 .home-map-section .map-club-list{padding:0 10px 12px 18px}
 .home-map-section .map-club-row{min-height:68px;padding:11px 3px 11px 0;gap:10px}
@@ -28,7 +28,7 @@
 .home-map-section .map-footnote{margin-top:10px;font-size:10.5px;line-height:1.65;color:#888}
 .home-map-section .map-legend{bottom:18px}
 .home-map-section .map-stage{isolation:isolate}
-.home-map-section .map-detail{max-height:calc(100% - 34px);overflow-y:auto}
+.home-map-section .map-sidebar .map-detail{max-height:none;overflow:visible}
 .home-map-section .map-workspace:focus-within{scroll-margin-top:calc(var(--site-header-height,80px) + 14px)}
 .home-map-section .map-footnote a{color:#555;text-decoration:underline}
 .home-map-section .map-search{max-width:410px}
@@ -37,7 +37,7 @@
 .home-map-section .map-stage .leaflet-control-zoom{margin-top:14px;margin-left:14px}
 .home-map-section .map-detail-actions a,.home-map-section .map-detail-actions button{min-height:40px}
 @media(max-width:1100px){
- .home-map-section .map-workspace{grid-template-columns:minmax(235px,270px) minmax(0,1fr);height:clamp(570px,65vh,720px)}
+ .home-map-section .map-workspace{grid-template-columns:minmax(260px,292px) minmax(0,1fr);height:clamp(640px,68vh,760px);min-height:640px}
  .home-atlas-intro-actions{gap:15px}
  .home-map-section .map-country-tabs{gap:20px}
 }
@@ -66,4 +66,31 @@
  .home-map-section .map-country-tabs button{font-size:11.5px}
  .home-map-section .map-legend{left:9px;bottom:11px}
  .home-map-section .map-status{top:10px;right:10px}
+}
+
+
+/* Selected club details are docked on the left; keep the geographic canvas fully visible. */
+.home-map-section .map-workspace{border-color:#e4e4e4}
+.home-map-section .map-sidebar-top{background:#fff;padding:17px 19px 16px}
+.home-map-section .map-sidebar .map-detail{position:relative;top:auto;bottom:auto;right:auto;left:auto;width:100%;padding:18px;border:0;border-bottom:1px solid #e2e2e2;box-shadow:none}
+.home-map-section .map-sidebar .map-detail-crest{height:49px;width:49px;flex-basis:49px}
+.home-map-section .map-club-list{padding:0 9px 12px 16px}
+.home-map-section .map-club-row{min-height:60px;padding:10px 4px 10px 2px}
+.home-map-section .map-club-row.is-selected{padding-left:9px}
+.home-map-section .map-legend{bottom:15px;left:15px}
+.home-map-section .map-intro{padding-bottom:18px}
+.home-map-section .map-controls{padding-bottom:15px}
+.home-map-section .map-filter-row{margin-top:10px}
+.home-map-section .map-footnote{margin-top:13px}
+@media(max-width:790px){
+ .home-map-section .map-workspace{min-height:0;height:auto}
+ .home-map-section .map-stage{height:500px;min-height:500px}
+ .home-map-section .map-sidebar{height:320px}
+ .home-map-section .map-sidebar.has-selection{height:535px}
+}
+@media(max-width:580px){
+ .home-map-section .map-stage{height:435px;min-height:435px}
+ .home-map-section .map-sidebar{height:295px}
+ .home-map-section .map-sidebar.has-selection{height:520px}
+ .home-map-section .map-sidebar .map-detail{padding:16px}
 }
