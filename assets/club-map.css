@@ -262,3 +262,13 @@ body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pr
 .map-club-crest,.map-detail-crest{background:#fff}
 .map-club-crest img{max-width:29px;max-height:29px;object-fit:contain}
 .map-detail-crest img{object-fit:contain}
+
+/* 2026-12-19: crisp high-density logos instead of low-resolution letter boxes. */
+.map-club-crest{width:40px;height:40px;flex:0 0 40px;border:0;background:transparent}
+.map-club-crest img{max-width:37px;max-height:37px;object-fit:contain}
+.map-club-label strong{font-size:12.7px}
+.map-club-row{min-height:68px;gap:12px}
+.map-detail-crest{background:#fff}
+.map-sidebar .map-detail-crest{width:58px;height:58px;flex-basis:58px}
+.map-sidebar .map-detail-crest img{max-width:49px;max-height:49px}
+.map-pin.has-crest img{image-rendering:auto}
