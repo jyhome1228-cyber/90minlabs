@@ -111,7 +111,21 @@ function renderList(filtered){
   const p=root.document.createElement("p");p.className="map-empty";p.textContent="검색 조건에 맞는 구단이 없습니다. 필터를 변경해 보세요.";list.append(p);return;
  }
  const fragment=root.document.createDocumentFragment();
- filtered.forEach(c=>fragment.append(clubRow(c)));list.append(fragment);
+ // Separate leagues in the sidebar without changing the underlying team order
+ // or breaking exact names, legacy favorite keys, or map marker selection.
+ const grouped=new Map();
+ for(const club of filtered){
+  if(!grouped.has(club.league))grouped.set(club.league,[]);
+  grouped.get(club.league).push(club);
+ }
+ for(const [league,teams] of grouped){
+  const heading=root.document.createElement("div");heading.className="map-list-group";
+  const text=root.document.createElement("span");text.textContent=state.leagues.get(league)?.nameKo||league;
+  const count=root.document.createElement("em");count.textContent=teams.length+"개";
+  heading.append(text,count);fragment.append(heading);
+  for(const club of teams)fragment.append(clubRow(club));
+ }
+ list.append(fragment);
 }
 function markerIcon(club){
  const classes=["map-pin",club.division===2?"is-second":"",isFav(club)?"is-favorite":"",state.selectedId===club.id?"is-current":""].filter(Boolean).join(" ");
@@ -119,7 +133,7 @@ function markerIcon(club){
 }
 function clusterIcon(group){
  const n=group.getChildCount();
- return root.L.divIcon({className:"club-cluster-shell",html:'<span class="map-cluster">'+Math.min(n,999)+'</span>',iconSize:[38,38],iconAnchor:[19,19]});
+ return root.L.divIcon({className:"club-cluster-shell",html:'<span class="map-cluster">'+Math.min(n,999)+'</span>',iconSize:[34,34],iconAnchor:[17,17]});
 }
 function createMap(){
  if(!root.L){$("clubMapStatus").textContent="지도 라이브러리를 불러오지 못했습니다. 왼쪽 구단 목록을 이용할 수 있습니다.";return;}
@@ -179,6 +193,7 @@ function focusClub(club){
 }
 function showDetail(club){
  const panel=$("clubMapDetail");panel.hidden=false;
+ const sidebar=panel.closest(".map-sidebar");if(sidebar)sidebar.classList.add("has-selection");
  $("clubMapDetailName").textContent=clubName(club);
  $("clubMapDetailEn").textContent=club.name;
  $("clubMapDetailLeague").textContent=(countries[scopeCountry(club)]||"해외")+' · '+leagueName(club)+' · '+club.division+'부';
@@ -201,7 +216,9 @@ function showDetail(club){
  follow.onclick=()=>updateFavorite(club);
 }
 function closeDetail(){
- state.selectedId=null;$("clubMapDetail").hidden=true;updateUrl();
+ state.selectedId=null;$("clubMapDetail").hidden=true;
+ $("clubMapDetail").closest(".map-sidebar")?.classList.remove("has-selection");
+ updateUrl();
  root.document.querySelectorAll(".map-club-row.is-selected").forEach(row=>row.classList.remove("is-selected"));
  for(const [id,marker] of state.markers){const club=state.clubs.find(c=>c.id===id);if(club)marker.setIcon(markerIcon(club));}
 }
@@ -217,12 +234,11 @@ function selectClub(club,focus){
   }
  });
  for(const [id,marker] of state.markers){const current=state.clubs.find(c=>c.id===id);if(current)marker.setIcon(markerIcon(current));}
- if(focus){
-  focusClub(club);
-  if(root.matchMedia?.("(max-width: 790px)").matches){
-   const reduced=root.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-   $("clubMapCanvas").scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"});
-  }
+ if(focus)focusClub(club);
+ if(root.matchMedia?.("(max-width: 790px)").matches){
+  const reduced=Boolean(root.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
+  const target=focus?$("clubMapCanvas"):$("clubMapDetail");
+  root.requestAnimationFrame?.(()=>target.scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"}));
  }
  $("clubMapStatus").textContent=clubName(club)+" · "+(club.precision==="stadium-approx"?"경기장 근사 위치":"연고 도시 기준 위치");
 }
@@ -240,7 +256,10 @@ function renderFiltered({keepView=false}={}){
  $("clubMapTotal").textContent=state.clubs.length.toLocaleString("ko-KR");
  const chosen=state.clubs.find(c=>c.id===state.selectedId);
  if(chosen&&filtered.some(c=>c.id===chosen.id))showDetail(chosen);
- else{state.selectedId=null;$("clubMapDetail").hidden=true;}
+ else{
+  state.selectedId=null;$("clubMapDetail").hidden=true;
+  $("clubMapDetail").closest(".map-sidebar")?.classList.remove("has-selection");
+ }
  if(!keepView)focusDefault();
  updateUrl();
  if(!state.storageInvalid){
