@@ -404,7 +404,7 @@ async function start(){
   }
   state.ready=true;appendCountryCounts();createMap();renderFiltered();
   if(chosen)selectClub(chosen,true);
-  $("clubMapDisclaimer").textContent=data.accuracyNoteKo+" 지도 © OpenStreetMap 기여자.";
+  $("clubMapDisclaimer").textContent=data.accuracyNoteKo+" 지도 © OpenStreetMap 기여자 · 국가 경계: Natural Earth (Public Domain).";
  }catch(e){
   $("clubMapStatus").textContent="지도 데이터를 가져오지 못했습니다. 새로고침 후 다시 확인해 주세요.";
   $("clubMapList").replaceChildren();
