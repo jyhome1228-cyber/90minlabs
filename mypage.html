@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="assets/mypage.css?v=20261123-loadingfix">
   <link rel="stylesheet" href="assets/site-shell.css?v=20261124-authmenu1">
   <link rel="stylesheet" href="assets/mypage-layout.css?v=20261123-minimal2">
-  <link rel="stylesheet" href="assets/my-teams.css?v=20261218-club1">
+  <link rel="stylesheet" href="assets/my-teams.css?v=20261218-map1">
   <link rel="stylesheet" href="assets/saved-matches.css?v=20261124-save2">
   <script src="assets/site-shell.js?v=20261124-stability1" defer></script>
 <script src="assets/kickoff-countdown.js?v=20261123-countdown2" defer></script>
@@ -19,7 +19,7 @@
   <script src="assets/match-analysis.js?v=20261123-analysis" defer></script>
   <script src="assets/prediction-store.js?v=20261123-folder" defer></script>
   <script src="assets/mypage.js?v=20261124-cache1" defer></script>
-  <script src="assets/my-teams.js?v=20261218-club1" defer></script>
+  <script src="assets/my-teams.js?v=20261218-map1" defer></script>
   <script src="assets/saved-matches.js?v=20261124-save1" defer></script>
   <script type="module" src="assets/account.js?v=20261124-stability1"></script>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=90">
@@ -84,6 +84,7 @@
         <button type="button" role="tab" aria-selected="false" data-myteam-league="seriea">세리에 A</button>
         <button type="button" role="tab" aria-selected="false" data-myteam-league="bundesliga">분데스리가</button>
       </div>
+      <div class="myteam-browse-tools"><div role="group" class="myteam-browse-division" aria-label="리그 부 구분"><button type="button" data-myteam-division="1" aria-pressed="true">1부</button><button type="button" data-myteam-division="2" aria-pressed="false">2부</button></div><a href="club-map.html" class="myteam-map-link">구단 지도에서 보기</a></div>
       <div class="myteam-browse-heading"><strong id="myTeamBrowseTitle">프리미어리그</strong><span id="myTeamBrowseCount">구단 정보를 불러오는 중</span></div>
       <div id="myTeamBrowse" class="myteam-browse" aria-live="polite"></div>
       <div class="myteam-search">
