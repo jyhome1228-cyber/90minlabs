@@ -325,10 +325,33 @@ function updateVisibleMarkerIcons(){
   if(club)marker.setIcon(markerIcon(club));
  }
 }
+function cityIcon(city){
+ const clean=String(city.name).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+ return root.L.divIcon({
+  className:"atlas-city-shell",
+  html:'<span class="atlas-city-marker"><strong>'+clean+'</strong><em>'+city.clubs.length+'</em></span>',
+  iconSize:[116,38],iconAnchor:[58,19]
+ });
+}
 function updateMarkers(filtered){
  if(!state.map||!state.markerLayer)return;
  state.markerLayer.clearLayers();state.markers.clear();
- for(const club of filtered){
+ const step=currentStep();
+ if(step==="country")return;
+ if(step==="city"){
+  for(const city of cityGroups(filtered)){
+   const marker=root.L.marker([city.lat,city.lng],{icon:cityIcon(city),title:city.name+" · "+city.clubs.length+"개 구단",alt:city.name+" 연고지"});
+   marker.on("click",()=>selectCity(city.key));
+   marker.on("mouseover",()=>{marker.setZIndexOffset(500);});
+   marker.on("mouseout",()=>{marker.setZIndexOffset(0);});
+   state.markers.set("city:"+city.key,marker);
+   state.markerLayer.addLayer(marker);
+  }
+  return;
+ }
+ const visible=state.cityKey&&!state.query&&!state.favoritesOnly
+  ?filtered.filter(club=>cityKeyFor(club)===state.cityKey):filtered;
+ for(const club of visible){
   if(!usableCoord(club))continue;
   const marker=root.L.marker([club.lat,club.lng],{icon:markerIcon(club),title:clubName(club),alt:clubName(club)+" 지도 마커"});
   marker.on("click",()=>selectClub(club,false));
@@ -339,6 +362,10 @@ function updateMarkers(filtered){
 function focusDefault(){
  if(!state.map)return;
  const filtered=filterClubs().filter(usableCoord);
+ if(state.cityKey){
+  const city=cityGroups(filtered).find(x=>x.key===state.cityKey);
+  if(city){state.map.setView([city.lat,city.lng],10,{animate:false});return;}
+ }
  // Canarias are plotted at their real latitude, but excluding those two outliers
  // from the initial overview makes the four mainland leagues legible. Selecting
  // a club in the list always pans to its actual recorded point.
@@ -424,15 +451,19 @@ function appendCountryCounts(){
  }
 }
 function renderFiltered({keepView=false}={}){
- const filtered=filterClubs();refreshControls();renderList(filtered);updateMarkers(filtered);
+ const filtered=filterClubs();
+ if(state.cityKey&&!filtered.some(c=>cityKeyFor(c)===state.cityKey))state.cityKey=null;
+ refreshControls();renderList(filtered);updateMarkers(filtered);
  $("clubMapTotal").textContent=state.clubs.length.toLocaleString("ko-KR");
- const first=filtered.filter(c=>c.division===1).length;
- const second=filtered.length-first;
- $("clubMapVisibleCount").textContent=filtered.length.toLocaleString("ko-KR");
+ const stage=currentStep();
+ const visible=stage==="club"&&state.cityKey&&!state.query&&!state.favoritesOnly?filtered.filter(c=>cityKeyFor(c)===state.cityKey):filtered;
+ const first=visible.filter(c=>c.division===1).length;
+ const second=visible.length-first;
+ $("clubMapVisibleCount").textContent=visible.length.toLocaleString("ko-KR");
  $("clubMapDivisionSummary").textContent="1부 "+first+" · 2부 "+second;
  $("clubMapFit").disabled=!state.map||!filtered.length;
  const chosen=state.clubs.find(c=>c.id===state.selectedId);
- if(chosen&&filtered.some(c=>c.id===chosen.id))showDetail(chosen);
+ if(chosen&&visible.some(c=>c.id===chosen.id))showDetail(chosen);
  else{
   state.selectedId=null;$("clubMapDetail").hidden=true;
   $("clubMapDetail").closest(".map-sidebar")?.classList.remove("has-selection");
@@ -441,8 +472,8 @@ function renderFiltered({keepView=false}={}){
  updateUrl();
  if(!state.storageInvalid){
   $("clubMapStatus").textContent=state.map
-   ?"좌표 기준 · 연고 도시 "+filtered.filter(c=>c.precision==="city-approx").length+" / 경기장 근사 "+filtered.filter(c=>c.precision==="stadium-approx").length
-   :"지도 연결이 제한되어 있습니다. 구단 목록과 검색은 이용할 수 있습니다.";
+   ?stage==="country"?"국가에 마우스를 올리거나 선택하세요.":stage==="city"?"지도 또는 목록에서 연고 도시를 선택하세요.":"구단을 선택하면 역사와 홈구장을 볼 수 있습니다."
+   :"지도 연결이 제한되어 있습니다. 왼쪽 국가·도시 목록으로 탐색할 수 있습니다.";
  }
 }
 function bindControls(){
