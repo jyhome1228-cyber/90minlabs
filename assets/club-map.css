@@ -140,3 +140,6 @@ body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pr
 .map-division button{transition:background .16s ease,color .16s ease}
 .map-legend{pointer-events:none}
 .map-stage .leaflet-marker-icon{background:transparent;border:0}
+
+.map-country-tabs .map-tab-count{display:inline-block;margin-left:7px;color:#a3a3a3;font-size:10px;font-weight:580;line-height:1.4;font-variant-numeric:tabular-nums}
+.map-country-tabs button.is-active .map-tab-count{color:#6c6c6c}
