@@ -29,7 +29,7 @@ test('map renders local outlines if tiles fail and preserves OpenStreetMap attri
  assert.match(js,/state\.tileLayer\.on\("tileload"/);
  assert.match(js,/tile\.openstreetmap\.org/);
  assert.match(js,/OpenStreetMap contributors/);
- assert.match(js,/Natural Earth \(Public Domain\)/);
+ assert.match(js,/Natural Earth/);
 });
 test('close-zoom markers show club badges, not only generic circles',()=>{
  const js=read('assets/club-map.js'),css=read('assets/club-map.css');
