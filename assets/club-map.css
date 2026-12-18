@@ -481,3 +481,18 @@ body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pr
  .map-sidebar .atlas-country-grid button{min-height:68px!important}
  .map-sidebar .atlas-country-chooser{padding-top:14px!important}
 }
+
+/* Keep all four nation choices reachable on narrower devices, without a clipped inner scroller. */
+@media(max-width:790px){
+ .map-sidebar[data-stage="country"]{height:auto;min-height:355px}
+ .map-sidebar[data-stage="city"]{height:370px}
+ .map-sidebar[data-stage="club"]{height:355px}
+ .map-sidebar.has-selection[data-stage="club"]{height:565px}
+ .map-sidebar .atlas-country-chooser{flex:1 1 auto;overflow:visible}
+}
+@media(max-width:520px){
+ .map-sidebar[data-stage="country"]{height:auto;min-height:490px}
+ .map-sidebar[data-stage="city"]{height:390px}
+ .map-sidebar[data-stage="club"]{height:360px}
+ .map-sidebar.has-selection[data-stage="club"]{height:560px}
+}
