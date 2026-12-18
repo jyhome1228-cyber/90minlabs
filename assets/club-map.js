@@ -314,7 +314,7 @@ function createCountryHotspots(data){
    });
    geo.on("mouseout",()=>{cancelCountryHover();geo.setStyle(layerStyle());});
    geo.on("click",event=>{
-    root.L.DomEvent?.stopPropagation?.(event);
+    root.L.DomEvent?.stopPropagation?.(event.originalEvent||event);
     selectCountry(code);
    });
    geo.bindTooltip(countries[code]+" · "+state.clubs.filter(c=>scopeCountry(c)===code).length+"개 구단",{
@@ -476,6 +476,10 @@ function closeDetail(){
  for(const [id,marker] of state.markers){const club=state.clubs.find(c=>c.id===id);if(club)marker.setIcon(markerIcon(club));}
 }
 function selectClub(club,focus){
+ if(state.country==="all"||scopeCountry(club)!==state.country){
+  state.country=scopeCountry(club);state.cityKey=cityKeyFor(club);
+  renderFiltered({keepView:true});
+ }
  state.selectedId=club.id;showDetail(club);updateUrl();
  root.document.querySelectorAll(".map-club-row").forEach(row=>{
   const selected=row.dataset.clubId===club.id;
@@ -531,18 +535,35 @@ function renderFiltered({keepView=false}={}){
  }
 }
 function bindControls(){
- root.document.querySelectorAll("[data-map-country]").forEach(btn=>btn.addEventListener("click",()=>{
-  state.country=btn.dataset.mapCountry;state.selectedId=null;renderFiltered();
- }));
+ root.document.querySelectorAll("[data-map-country]").forEach(btn=>{
+  const country=btn.dataset.mapCountry;
+  btn.addEventListener("click",()=>{
+   if(country==="all"){
+    state.country="all";state.cityKey=null;state.query="";state.favoritesOnly=false;
+    $("clubMapSearch").value="";clearSelection();renderFiltered();
+   }else selectCountry(country);
+  });
+  if(country!=="all"){
+   btn.addEventListener("mouseenter",()=>scheduleCountryHover(country));
+   btn.addEventListener("mouseleave",cancelCountryHover);
+  }
+ });
+ root.document.querySelectorAll("[data-map-entry-country]").forEach(btn=>{
+  const country=btn.dataset.mapEntryCountry;
+  btn.addEventListener("mouseenter",()=>scheduleCountryHover(country));
+  btn.addEventListener("mouseleave",cancelCountryHover);
+  btn.addEventListener("click",()=>selectCountry(country));
+ });
+ $("clubMapBack").addEventListener("click",backExplore);
  root.document.querySelectorAll("[data-map-division]").forEach(btn=>btn.addEventListener("click",()=>{
-  state.division=btn.dataset.mapDivision==="all"?"all":Number(btn.dataset.mapDivision);state.selectedId=null;renderFiltered();
+  state.division=btn.dataset.mapDivision==="all"?"all":Number(btn.dataset.mapDivision);clearSelection();renderFiltered();
  }));
  const search=$("clubMapSearch");
  const applySearch=()=>{
   clearTimeout(searchTimer);
   const next=search.value.trim();
   if(next===state.query)return;
-  state.query=next;state.selectedId=null;
+  state.query=next;state.cityKey=null;clearSelection();
   renderFiltered();
  };
  search.addEventListener("input",event=>{
@@ -558,19 +579,22 @@ function bindControls(){
   if(event.isComposing)return;
   if(event.key==="Escape"&&search.value){
    event.preventDefault();clearTimeout(searchTimer);
-   search.value="";state.query="";state.selectedId=null;renderFiltered();
+   search.value="";state.query="";clearSelection();renderFiltered();
   }else if(event.key==="Enter"){
    event.preventDefault();applySearch();
    const first=filterClubs()[0];
-   if(first)selectClub(first,true);
+   if(first){
+    state.country=scopeCountry(first);state.cityKey=cityKeyFor(first);
+    renderFiltered({keepView:true});selectClub(first,true);
+   }
   }
  });
  $("clubMapFavoritesOnly").addEventListener("change",event=>{
-  state.favoritesOnly=Boolean(event.target.checked);state.selectedId=null;renderFiltered();
+  state.favoritesOnly=Boolean(event.target.checked);clearSelection();renderFiltered();
  });
  $("clubMapReset").addEventListener("click",()=>{
   clearTimeout(searchTimer);
-  state.country="all";state.division="all";state.query="";state.favoritesOnly=false;state.selectedId=null;
+  state.country="all";state.cityKey=null;state.division="all";state.query="";state.favoritesOnly=false;clearSelection();
   $("clubMapSearch").value="";renderFiltered();
  });
  $("clubMapFit").addEventListener("click",()=>focusDefault());
@@ -596,9 +620,12 @@ async function start(){
   const chosen=state.clubs.find(c=>c.id===state.selectedId);
   if(chosen){
    state.country=scopeCountry(chosen);
+   state.cityKey=cityKeyFor(chosen);
    state.division="all";
    state.favoritesOnly=false;
-  }
+  }else if(state.cityKey&&state.country!=="all"){
+   if(!state.clubs.some(c=>scopeCountry(c)===state.country&&cityKeyFor(c)===state.cityKey))state.cityKey=null;
+  }else if(state.country==="all")state.cityKey=null;
   state.ready=true;appendCountryCounts();createMap();renderFiltered();
   if(chosen)selectClub(chosen,true);
   $("clubMapDisclaimer").textContent=data.accuracyNoteKo+" 지도 © OpenStreetMap 기여자 · 국가 경계: Natural Earth (Public Domain).";
