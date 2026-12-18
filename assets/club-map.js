@@ -172,8 +172,59 @@ function clubRow(club){
  button.addEventListener("click",()=>selectClub(club,true));
  return button;
 }
+function renderCityList(filtered){
+ const list=$("clubMapCityList");list.replaceChildren();
+ const cities=cityGroups(filtered);
+ $("clubMapListCount").textContent=cities.length+"개 도시 · "+filtered.length+"개 구단";
+ if(!cities.length){
+  const empty=root.document.createElement("p");empty.className="map-empty";
+  empty.textContent="선택한 조건에 해당하는 도시가 없습니다.";list.append(empty);return;
+ }
+ const frag=root.document.createDocumentFragment();
+ for(const city of cities){
+  const button=root.document.createElement("button");button.type="button";button.className="atlas-city-row";
+  button.dataset.mapCity=city.key;
+  button.setAttribute("aria-label",city.name+" 연고 구단 "+city.clubs.length+"개 보기");
+  const label=root.document.createElement("span");label.className="atlas-city-label";
+  const title=root.document.createElement("strong");title.textContent=city.name;
+  const english=root.document.createElement("small");english.textContent=city.nameEn;
+  label.append(title,english);
+  const meta=root.document.createElement("span");meta.className="atlas-city-total";meta.textContent=city.clubs.length+"팀";
+  button.append(label,meta);
+  button.addEventListener("click",()=>selectCity(city.key));
+  frag.append(button);
+ }
+ list.append(frag);
+}
+function updateExploreUI(filtered){
+ const step=currentStep(),city=state.cityKey?cityGroups(filterClubs()).find(x=>x.key===state.cityKey):null;
+ const chooser=$("clubMapCountryChooser");
+ chooser.hidden=step!=="country";
+ const filters=root.document.querySelector(".map-controls .map-filter-row");
+ if(filters)filters.hidden=step==="country";
+ $("clubMapGuide").hidden=step!=="country";
+ $("clubMapCityList").hidden=step!=="city";
+ $("clubMapList").hidden=step!=="club";
+ const breadcrumb=$("clubMapBreadcrumb");
+ breadcrumb.hidden=step==="country";
+ $("clubMapBack").textContent=step==="city"?"‹ 4대 리그":"‹ "+(city?countries[state.country]+" 도시":"탐색 단계");
+ $("clubMapBreadcrumbTitle").textContent=step==="city"?countries[state.country]+" · 연고 도시":city?.name||"구단 검색";
+ for(const el of root.document.querySelectorAll("[data-map-step]")){
+  const stages=["country","city","club"];
+  el.classList.toggle("is-active",el.dataset.mapStep===step);
+  el.classList.toggle("is-complete",stages.indexOf(el.dataset.mapStep)<stages.indexOf(step));
+ }
+ if(step==="country")$("clubMapListCount").textContent="4개 국가 · 8개 리그";
+ const stageLabel=$("clubMapStageName");
+ if(stageLabel)stageLabel.textContent=step==="country"?"4대 리그 선택":step==="city"?"연고 도시 선택":"구단 선택";
+ const bar=root.document.querySelector(".map-results-bar");if(bar)bar.hidden=step==="country";
+ if(step==="city")renderCityList(filtered);
+ updateCountryHotspots();
+}
 function renderList(filtered){
+ updateExploreUI(filtered);
  const list=$("clubMapList");list.replaceChildren();
+ if(currentStep()!=="club")return;
  $("clubMapListCount").textContent=filtered.length+"개 구단 · 2026/27 시즌";
  if(!filtered.length){
   const p=root.document.createElement("p");p.className="map-empty";p.textContent="검색 조건에 맞는 구단이 없습니다. 필터를 변경해 보세요.";list.append(p);return;
