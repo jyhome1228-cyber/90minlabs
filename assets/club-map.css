@@ -358,3 +358,15 @@ body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pr
 .map-country-tabs[hidden]{display:none!important}
 .map-controls[data-step="country"]{padding-top:0;padding-bottom:12px}
 .map-controls[data-step="country"] .map-filter-row,.map-controls[data-step="country"] .map-results-bar{display:none!important}
+
+/* Wide maps: keep the four-country chooser above the geography, not over Germany. */
+@media(min-width:791px){
+ .atlas-country-chooser{top:16px;left:20px;right:20px;width:auto;max-width:none;padding:12px 16px 10px}
+ .atlas-chooser-kicker{display:inline-block;margin:0 11px 0 0;font-size:9.5px}
+ .atlas-country-chooser h3{display:inline;font-size:12px;font-weight:680;letter-spacing:-.018em}
+ .atlas-country-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}
+ .atlas-country-grid button{min-height:57px;padding:8px 12px}
+ .atlas-country-grid button strong{font-size:12.5px;margin:1px 0}
+ .atlas-country-grid button span,.atlas-country-grid button em{font-size:9px}
+ .atlas-chooser-hint{font-size:10px;margin:7px 0 0}
+}
