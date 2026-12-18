@@ -104,7 +104,7 @@ function clubRow(club){
  if(isFav(club)){
   const star=root.document.createElement("span");star.className="map-favorite-indicator";
   star.textContent="★";star.setAttribute("aria-label","MY CLUB에 등록한 구단");
-  label.append(star);
+  title.append(star);
  }
  const tier=root.document.createElement("span");tier.className="map-row-division"+(club.division===2?" is-second":"");tier.textContent=club.division+"부";
  button.append(crest,label,tier);
