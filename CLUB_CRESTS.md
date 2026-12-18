@@ -24,3 +24,9 @@ The `tests/local-club-crests.test.cjs` suite verifies every catalog entry and lo
 Do not rename local files or change the 162-name lookup silently. When a club changes its official crest or promotion changes season rosters, update the manifest, the local source file and the exact-name index together. Re-run `node --test tests/*.test.cjs` and validate on GitHub Pages.
 
 For commercial production, review club crest trademark rights, upstream asset rights and attribution requirements separately.
+
+## Lightweight UI versions (2026-12-19)
+
+The original 162 SVG files are retained for archival quality. The user interface now prefers the separately generated 128px WebP images under `assets/club-crests-96/`, produced deterministically by `scripts/build-small-crests.py` and the workflow `.github/workflows/optimize-crests.yml`. The entire WebP set is ~1.03 MB versus ~5.98 MB for the SVG originals. The browser only requests thumbnails visible in/near the viewport; high-resolution source SVG remains the fallback on image decode or network failure. The map also shows a club badge in its pin for sufficiently close zooms.
+
+The SVG conversion workflow runs when the source manifest/SVGs or conversion script changes, then commits the generated thumbnails. Verify the status of that workflow if a new team logo has not appeared on the published site.
