@@ -200,6 +200,8 @@ function updateExploreUI(filtered){
  const step=currentStep(),city=state.cityKey?cityGroups(filterClubs()).find(x=>x.key===state.cityKey):null;
  const chooser=$("clubMapCountryChooser");
  chooser.hidden=step!=="country";
+ const tabs=root.document.querySelector(".map-country-tabs");if(tabs)tabs.hidden=step==="country";
+ const controls=root.document.querySelector(".map-controls");if(controls)controls.dataset.step=step;
  const legend=root.document.querySelector(".map-legend");
  if(legend)legend.hidden=step!=="club";
  const filters=root.document.querySelector(".map-controls .map-filter-row");
