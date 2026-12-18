@@ -94,3 +94,8 @@
  .home-map-section .map-sidebar.has-selection{height:520px}
  .home-map-section .map-sidebar .map-detail{padding:16px}
 }
+
+/* Keep discovery metadata quiet under the existing filters on the homepage. */
+.home-map-section .map-results-bar{padding-top:9px;min-height:36px}
+.home-map-section .map-results-count{font-size:11px}
+.home-map-section .map-fit-button{min-height:30px}
