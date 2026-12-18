@@ -50,7 +50,7 @@ body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pr
 .map-row-division.is-second{background:#fff;color:#888}
 .map-stage{position:relative;min-width:0;min-height:0;background:#f1f2f0}
 .map-canvas{width:100%;height:100%;z-index:0;outline:0}
-.map-stage .leaflet-tile-pane{filter:grayscale(.86) saturate(.42) contrast(.98)}
+.map-stage .leaflet-tile-pane{filter:grayscale(1) saturate(.25) contrast(.95) brightness(1.045)}
 .map-stage .leaflet-container{background:#f0f1ef;font-family:inherit}
 .map-stage .leaflet-control-zoom{border:1px solid #ddd!important;border-radius:0;box-shadow:0 1px 6px #0000000d}
 .map-stage .leaflet-control-zoom a{border-radius:0!important;color:#444;font-size:20px;background:white}
