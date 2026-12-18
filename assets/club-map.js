@@ -228,7 +228,7 @@ function selectClub(club,focus){
   const selected=row.dataset.clubId===club.id;
   row.classList.toggle("is-selected",selected);
   // Keep the selected row in the sidebar without scrolling the whole page.
-  if(selected&&!focus){
+  if(selected){
    const list=$("clubMapList"),item=row.getBoundingClientRect(),frame=list.getBoundingClientRect();
    if(item.top<frame.top||item.bottom>frame.bottom)list.scrollTop+=item.top-frame.top-24;
   }
