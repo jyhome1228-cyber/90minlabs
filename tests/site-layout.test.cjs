@@ -10,7 +10,7 @@ test('site header and footer maintain canonical menu, account links and language
   for(const page of pages){
     const html=read(page);
     assert.deepEqual([...html.matchAll(/data-nav-key="([^"]+)"/g)].map(m=>m[1]),
-      ['predictions','matches','leagues','columns'],page+' navigation');
+      ['predictions','matches','leagues','myclub','columns'],page+' navigation');
     assert.match(html,/class="shell-utility"[^>]*aria-label="계정 메뉴"/,page+' account menu');
     assert.match(html,/href="mypage\.html\?login=1#accountPanel"/,page+' login link');
     assert.match(html,/data-footer-language/,page+' footer language control');
