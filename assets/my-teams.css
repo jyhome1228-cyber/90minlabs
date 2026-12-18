@@ -82,3 +82,11 @@
  .myteam-browse-crest{flex-basis:35px;width:35px;height:35px}
  .myteam-browse-link{font-size:13px}
 }
+
+/* Division controls and direct atlas link */
+.myteam-browse-tools{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:3px 0 21px}
+.myteam-browse-division{display:flex;background:#f5f5f5;padding:3px}
+.myteam-browse-division button{background:transparent;border:0;color:#858585;font-size:12px;min-width:64px;min-height:32px;cursor:pointer}
+.myteam-browse-division button[aria-pressed="true"]{background:#fff;color:#252525;box-shadow:0 1px 3px #00000011;font-weight:650}
+.myteam-map-link{font-size:12px;color:#555;text-decoration:underline;text-underline-offset:3px}
+.myteam-map-link:hover{color:#111}
