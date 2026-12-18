@@ -249,3 +249,16 @@ body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pr
  .map-results-divider{margin:0 5px}
  .map-fit-button{font-size:10px;padding:7px 9px}
 }
+
+/* Genuine geography is visible while raster tiles load; no blown-out white canvas. */
+.map-stage,.map-stage .leaflet-container{background:#e9eef1}
+.map-stage .leaflet-tile-pane{filter:grayscale(.85) saturate(.52) contrast(1.07) brightness(.995)}
+.map-stage .leaflet-overlay-pane path{vector-effect:non-scaling-stroke}
+.map-pin.has-crest{display:flex;align-items:center;justify-content:center;width:30px;height:30px;padding:2px;background:#fff;border:2px solid #30343a;border-radius:50%;box-shadow:0 2px 8px #00000029}
+.map-pin.has-crest.is-second{border-color:#aab2bc;background:#fff}
+.map-pin.has-crest.is-current{box-shadow:0 0 0 4px #30343a42,0 2px 8px #00000029}
+.map-pin.has-crest::after{display:none}
+.map-pin.has-crest img{display:block;width:23px;height:23px;object-fit:contain;pointer-events:none}
+.map-club-crest,.map-detail-crest{background:#fff}
+.map-club-crest img{max-width:29px;max-height:29px;object-fit:contain}
+.map-detail-crest img{object-fit:contain}
