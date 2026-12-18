@@ -1,8 +1,11 @@
 /* 90MIN LABS · Club Atlas / 2026-12-18
    White-first editorial layout, coordinates kept separate from stadium claims. */
 :root{--map-ink:#202020;--map-muted:#787878;--map-border:#e7e7e7;--map-soft:#f7f7f7}
-html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--map-ink);font-family:Pretendard,"Noto Sans KR","DM Sans",sans-serif;word-break:keep-all}
-button,input{font:inherit}
+html{scroll-behavior:smooth}
+body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pretendard,"Noto Sans KR","DM Sans",sans-serif;word-break:keep-all}
+.map-page button,.map-page input,.home-map-section button,.home-map-section input{font:inherit}
+/* Keep the accessibility label readable by assistive technology, not visible as an overlapping search heading. */
+.map-search .sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
 .map-page{width:min(1440px,100%);margin:0 auto;padding:58px 42px 104px;min-width:0}
 .map-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:35px;padding:0 0 32px;border-bottom:1px solid var(--map-border)}
 .map-overline{font-size:11px;font-weight:650;letter-spacing:.025em;color:#858585;margin:0 0 9px}
@@ -130,3 +133,10 @@ button,input{font:inherit}
  .map-status{max-width:72%;font-size:10px}
  .map-legend{padding:7px 9px;gap:9px}
 }
+
+/* Tactile filter controls and clearer list keyboard focus. */
+.map-country-tabs button:active,.map-division button:active,.map-reset:active{transform:translateY(1px)}
+.map-club-row:focus-visible{outline:2px solid #333;outline-offset:-3px}
+.map-division button{transition:background .16s ease,color .16s ease}
+.map-legend{pointer-events:none}
+.map-stage .leaflet-marker-icon{background:transparent;border:0}
