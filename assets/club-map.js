@@ -14,7 +14,7 @@ const params=new URLSearchParams(root.location.search);
 const state={country:countryCenters[params.get("country")]?params.get("country"):"all",
  division:["1","2"].includes(params.get("division"))?Number(params.get("division")):"all",
  query:"",favoritesOnly:params.get("favorites")==="1",clubs:[],leagues:new Map(),selectedId:params.get("club")||null,
- map:null,markerLayer:null,markers:new Map(),followers:[],storageInvalid:false,ready:false,loading:false};
+ map:null,markerLayer:null,tileLayer:null,geoLayer:null,markers:new Map(),followers:[],storageInvalid:false,ready:false,loading:false};
 const simplify=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
 const usableCoord=club=>Number.isFinite(club.lat)&&Number.isFinite(club.lng)&&Math.abs(club.lat)<=90&&Math.abs(club.lng)<=180;
 const clubName=club=>club?.nameKo||club?.name||"";
@@ -135,30 +135,83 @@ function renderList(filtered){
  list.append(fragment);
 }
 function markerIcon(club){
- const classes=["map-pin",club.division===2?"is-second":"",isFav(club)?"is-favorite":"",state.selectedId===club.id?"is-current":""].filter(Boolean).join(" ");
- return root.L.divIcon({className:"club-pin-shell",html:'<span class="'+classes+'"></span>',iconSize:[22,22],iconAnchor:[11,11]});
+ const classes=["map-pin",club.division===2?"is-second":"",isFav(club)?"is-favorite":"",state.selectedId===club.id?"is-current":""].filter(Boolean);
+ const zoom=state.map?.getZoom?.()||5;
+ const crestUrl=root.ClubLogos?.fastUrl?.(club.name)||root.ClubLogos?.localUrl?.(club.name);
+ const withCrest=zoom>=9&&typeof crestUrl==="string"&&/^assets\/club-crests(?:-96)?\/[a-z0-9-]+\.(?:svg|webp)$/.test(crestUrl);
+ if(withCrest){
+  classes.push("has-crest");
+  return root.L.divIcon({className:"club-pin-shell",html:'<span class="'+classes.join(" ")+'"><img src="'+crestUrl+'" loading="lazy" decoding="async" alt=""></span>',iconSize:[30,30],iconAnchor:[15,15]});
+ }
+ return root.L.divIcon({className:"club-pin-shell",html:'<span class="'+classes.join(" ")+'"></span>',iconSize:[22,22],iconAnchor:[11,11]});
 }
 function clusterIcon(group){
  const n=group.getChildCount();
  return root.L.divIcon({className:"club-cluster-shell",html:'<span class="map-cluster">'+Math.min(n,999)+'</span>',iconSize:[34,34],iconAnchor:[17,17]});
+}
+function setGeoDetail(tilesReady){
+ if(!state.geoLayer)return;
+ state.geoLayer.setStyle({
+  color:tilesReady?"#aeb9c2":"#a6b4bf",
+  weight:tilesReady?.65:1.15,opacity:tilesReady?.27:.85,
+  fillColor:"#e6eaec",fillOpacity:tilesReady?.035:.83
+ });
+}
+function loadLocalGeoOutline(){
+ if(!state.map||!root.L?.geoJSON)return;
+ fetch("./data/europe-base.geojson",{cache:"force-cache"}).then(r=>{
+  if(!r.ok)throw Error("Europe outline "+r.status);
+  return r.json();
+ }).then(data=>{
+  if(!state.map||data.type!=="FeatureCollection"||!Array.isArray(data.features))return;
+  state.map.createPane("atlas-geography");
+  const pane=state.map.getPane("atlas-geography");pane.style.zIndex="245";pane.style.pointerEvents="none";
+  state.geoLayer=root.L.geoJSON(data,{
+   pane:"atlas-geography",interactive:false,
+   style:()=>({color:"#a6b4bf",weight:1.15,opacity:.85,fillColor:"#e6eaec",fillOpacity:.83})
+  }).addTo(state.map);
+  setGeoDetail(Boolean(state.tileLayer?._loadedCount));
+ }).catch(()=>{});
 }
 function createMap(){
  if(!root.L){$("clubMapStatus").textContent="지도 라이브러리를 불러오지 못했습니다. 왼쪽 구단 목록을 이용할 수 있습니다.";return;}
  try{
   state.map=root.L.map("clubMapCanvas",{scrollWheelZoom:false,zoomControl:false,preferCanvas:true,minZoom:3,maxZoom:18}).setView(countryCenters[state.country].center,countryCenters[state.country].zoom);
   root.L.control.zoom({position:"topleft"}).addTo(state.map);
-  root.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
+  loadLocalGeoOutline();
+  state.tileLayer=root.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{
    attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a>',
-   maxZoom:18, minZoom:3, updateWhenIdle:true, keepBuffer:2
-  }).addTo(state.map);
+   maxZoom:18, minZoom:3, updateWhenIdle:true, keepBuffer:2,crossOrigin:"anonymous"
+  });
+  state.tileLayer._loadedCount=0;
+  let tileErrors=0;
+  state.tileLayer.on("tileload",()=>{
+   if(!state.tileLayer)return;
+   state.tileLayer._loadedCount++;
+   if(state.tileLayer._loadedCount===1)setGeoDetail(true);
+  });
+  state.tileLayer.on("tileerror",()=>{
+   if(++tileErrors>=4){
+    setGeoDetail(false);
+    $("clubMapStatus").textContent="배경 지도가 지연되어 국가 경계 지도로 표시 중입니다.";
+   }
+  });
+  state.tileLayer.addTo(state.map);
   state.map.on("click",()=>{closeDetail();});
   state.markerLayer=root.L.markerClusterGroup?root.L.markerClusterGroup({
    showCoverageOnHover:false,spiderfyOnMaxZoom:true,maxClusterRadius:42,disableClusteringAtZoom:12,
    iconCreateFunction:clusterIcon,removeOutsideVisibleBounds:true,chunkedLoading:true
   }):root.L.layerGroup();
   state.map.addLayer(state.markerLayer);
+  state.map.on("zoomend",()=>updateVisibleMarkerIcons());
   state.map.whenReady(()=>{root.requestAnimationFrame?.(()=>state.map.invalidateSize());});
  }catch(e){$("clubMapStatus").textContent="지도 표시를 완료하지 못했습니다. 구단 목록은 이용할 수 있습니다.";state.map=null;}
+}
+function updateVisibleMarkerIcons(){
+ for(const [id,marker] of state.markers){
+  const club=state.clubs.find(c=>c.id===id);
+  if(club)marker.setIcon(markerIcon(club));
+ }
 }
 function updateMarkers(filtered){
  if(!state.map||!state.markerLayer)return;
