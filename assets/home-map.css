@@ -103,3 +103,32 @@
 .home-map-section .map-club-crest{width:39px;height:39px;flex:0 0 39px}
 .home-map-section .map-club-crest img{max-width:36px;max-height:36px}
 .home-map-section .map-club-row{min-height:66px;gap:11px}
+
+/* Main screen: the atlas is geography-first, with readable navigation on the left. */
+.home-map-section .map-description{font-size:14px;line-height:1.75}
+.home-map-section .map-sidebar .atlas-country-chooser{padding-top:19px!important}
+.home-map-section .map-club-row{min-height:75px;gap:12px;padding:13px 5px 13px 2px}
+.home-map-section .map-club-label strong{font-size:14px!important}
+.home-map-section .map-club-label small{font-size:12px!important}
+.home-map-section .map-sidebar-top{padding:20px 20px 19px}
+.home-map-section .map-footnote{font-size:12px;line-height:1.65}
+@media(min-width:1101px){
+ .home-map-section .map-workspace{grid-template-columns:minmax(340px,365px) minmax(0,1fr)}
+}
+@media(min-width:791px) and (max-width:1100px){
+ .home-map-section .map-workspace{grid-template-columns:minmax(300px,320px) minmax(0,1fr)}
+}
+@media(max-width:790px){
+ .home-map-section .map-sidebar[data-stage="country"]{height:auto;min-height:360px}
+ .home-map-section .map-sidebar[data-stage="city"]{height:370px}
+ .home-map-section .map-sidebar[data-stage="club"]{height:345px}
+ .home-map-section .map-sidebar.has-selection[data-stage="club"]{height:565px}
+ .home-map-section .map-description{font-size:13px}
+}
+@media(max-width:520px){
+ .home-map-section .map-sidebar[data-stage="country"]{height:auto;min-height:490px}
+ .home-map-section .map-sidebar .atlas-country-chooser{padding:13px 17px!important}
+ .home-map-section .map-sidebar[data-stage="city"]{height:390px}
+ .home-map-section .map-sidebar[data-stage="club"]{height:340px}
+ .home-map-section .map-sidebar.has-selection[data-stage="club"]{height:560px}
+}
