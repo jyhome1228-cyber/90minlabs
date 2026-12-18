@@ -200,6 +200,7 @@ function updateExploreUI(filtered){
  const step=currentStep(),city=state.cityKey?cityGroups(filterClubs()).find(x=>x.key===state.cityKey):null;
  const chooser=$("clubMapCountryChooser");
  chooser.hidden=step!=="country";
+ const sidebar=$("clubMapSidebar");if(sidebar)sidebar.dataset.stage=step;
  const tabs=root.document.querySelector(".map-country-tabs");if(tabs)tabs.hidden=step==="country";
  const controls=root.document.querySelector(".map-controls");if(controls)controls.dataset.step=step;
  const legend=root.document.querySelector(".map-legend");
@@ -331,10 +332,12 @@ function createCountryHotspots(data){
  state.countryLabels=root.L.layerGroup();
  for(const [code,latlng] of Object.entries(markerLocations)){
   const count=state.clubs.filter(c=>scopeCountry(c)===code).length;
+  const compact=Boolean(root.matchMedia?.("(max-width: 790px)").matches);
+  const size=compact?[106,58]:[148,72];
   const icon=root.L.divIcon({
    className:"atlas-nation-shell",
-   html:'<span class="atlas-nation-label"><strong>'+countries[code]+'</strong><small>'+count+' CLUBS</small></span>',
-   iconSize:[116,58],iconAnchor:[58,29]
+   html:'<span class="atlas-nation-label"><strong>'+countries[code]+'</strong><small>'+count+' 구단</small></span>',
+   iconSize:size,iconAnchor:[size[0]/2,size[1]/2]
   });
   const marker=root.L.marker(latlng,{icon,keyboard:true,title:countries[code]+" 도시 선택"});
   marker.on("mouseover",()=>scheduleCountryHover(code));
@@ -370,7 +373,7 @@ function createMap(){
   state.tileLayer.addTo(state.map);
   state.map.on("click",()=>{closeDetail();});
   state.markerLayer=root.L.markerClusterGroup?root.L.markerClusterGroup({
-   showCoverageOnHover:false,spiderfyOnMaxZoom:true,maxClusterRadius:42,disableClusteringAtZoom:12,
+   showCoverageOnHover:false,spiderfyOnMaxZoom:true,maxClusterRadius:zoom=>currentStep()==="city"?(zoom<8?80:62):42,disableClusteringAtZoom:12,
    iconCreateFunction:clusterIcon,removeOutsideVisibleBounds:true,chunkedLoading:true
   }):root.L.layerGroup();
   state.map.addLayer(state.markerLayer);
@@ -389,7 +392,7 @@ function cityIcon(city){
  return root.L.divIcon({
   className:"atlas-city-shell",
   html:'<span class="atlas-city-marker"><strong>'+clean+'</strong><em>'+city.clubs.length+'</em></span>',
-  iconSize:[116,38],iconAnchor:[58,19]
+  iconSize:[136,44],iconAnchor:[68,22]
  });
 }
 function updateMarkers(filtered){
@@ -633,7 +636,7 @@ async function start(){
   }else if(state.country==="all")state.cityKey=null;
   state.ready=true;appendCountryCounts();createMap();renderFiltered();
   if(chosen)selectClub(chosen,true);
-  $("clubMapDisclaimer").textContent=data.accuracyNoteKo+" 지도 © OpenStreetMap 기여자 · 국가 경계: Natural Earth (Public Domain).";
+  $("clubMapDisclaimer").textContent="구단 위치는 대부분 연고 도시의 대표 지점으로 표시되며, 실제 홈구장 입구와 다를 수 있습니다. 일부 잉글랜드 구단은 경기장 근사 좌표를 사용합니다. 지도 © OpenStreetMap · 국가 경계 © Natural Earth.";
  }catch(e){
   $("clubMapStatus").textContent="지도 데이터를 가져오지 못했습니다. 새로고침 후 다시 확인해 주세요.";
   $("clubMapList").replaceChildren();
