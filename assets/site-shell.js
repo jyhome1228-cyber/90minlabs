@@ -5,6 +5,7 @@
     { key: "predictions", label: "경기 전망", href: "index.html#predictions" },
     { key: "matches", label: "경기 일정", href: "index.html#matches" },
     { key: "leagues", label: "리그", href: "leagues.html" },
+    { key: "myclub", label: "MY CLUB", href: "mypage.html#myTeams" },
     { key: "columns", label: "칼럼", href: "index.html#columns" }
   ]);
   const header = document.querySelector("[data-site-header]");
@@ -165,6 +166,7 @@
   function refresh() {
     let active = header.dataset.active;
     if (isIndex) { const page = location.hash.slice(1); active = page === "write" ? "columns" : (hashPages.includes(page) ? page : ""); }
+    if (location.pathname.endsWith("/mypage.html") && location.hash === "#myTeams") active = "myclub";
     links.forEach(link => {
       const current = link.dataset.navKey === active;
       link.classList.toggle("is-active", current);
