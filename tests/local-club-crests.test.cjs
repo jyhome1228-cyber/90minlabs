@@ -50,8 +50,10 @@ test('synchronous local source resolution starts 162 logo URLs without a remote 
  assert.ok(logo);
  assert.equal(logo.localCount,162);
  for(const club of catalog.clubs){
-  const expected=manifest.clubs.find(c=>c.clubId===club.id).localPath;
-  assert.equal(logo.localUrl(club.name),expected,club.name);
+  const original=manifest.clubs.find(c=>c.clubId===club.id).localPath;
+  const expected=original.replace('assets/club-crests/','assets/club-crests-96/').replace('.svg','.webp');
+  assert.equal(logo.localUrl(club.name),original,club.name);
+  assert.equal(logo.fastUrl(club.name),expected,club.name);
   let node=null;
   const box={
    dataset:{},textContent:'FC',isConnected:true,
@@ -65,13 +67,28 @@ test('synchronous local source resolution starts 162 logo URLs without a remote 
   assert.equal(node?.src,expected);
  }
  assert.equal(logo.localUrl('unregistered imaginary football club'),null);
+ assert.equal(logo.fastUrl('unregistered imaginary football club'),null);
 });
 test('club icon module is enabled on the map, team, league, match and my teams pages',()=>{
  for(const page of ['index.html','club-map.html','team.html','leagues.html','match.html','mypage.html']){
   const html=read(page);
-  assert.match(html,/assets\/club-logos\.js\?v=20261219-local162/,page);
+  assert.match(html,/assets\/club-logos\.js\?v=20261219-webp162/,page);
  }
- assert.match(read('team.html'),/window\.ClubLogos\?\.localUrl\?\.\(local\.name\)/);
+ assert.match(read('team.html'),/window\.ClubLogos\?\.fastUrl\?\.\(local\.name\)/);
  assert.match(script,/if\(local\)\{begin\(\);return;\}/);
  assert.match(script,/img\.loading=opts\.eager\|\|near\?"eager":"lazy"/);
+});
+
+test('all 162 optimized WebP logos exist, decode as WebP and total less than 1.5MB',()=>{
+ const seen=new Set();let total=0;
+ for(const club of manifest.clubs){
+  const name=club.localPath.replace('assets/club-crests/','assets/club-crests-96/').replace('.svg','.webp');
+  assert.ok(!seen.has(name));seen.add(name);
+  const bytes=fs.readFileSync(path.join(root,name));total+=bytes.length;
+  assert.equal(bytes.toString('ascii',0,4),'RIFF',club.clubId);
+  assert.equal(bytes.toString('ascii',8,12),'WEBP',club.clubId);
+  assert.ok(bytes.length>100&&bytes.length<30_000,'optimized WebP size '+club.clubId);
+ }
+ assert.equal(seen.size,162);
+ assert.ok(total<1_500_000,'fast logos total bytes: '+total);
 });
