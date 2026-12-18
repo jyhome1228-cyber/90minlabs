@@ -1,0 +1,69 @@
+/* 90MIN LABS · homepage integrated club atlas
+   The full club map stays available as a focused, larger view. */
+#clubAtlas{scroll-margin-top:calc(var(--site-header-height,80px) + 18px)}
+.home-map-section{padding:34px 0 49px;border-bottom:1px solid #e7e7e7}
+.home-map-section .map-intro{padding:0 0 17px;align-items:center;gap:18px;border-bottom:0}
+.home-map-section .map-intro h1{font-size:clamp(24px,2.4vw,32px);font-weight:690;letter-spacing:-.045em;line-height:1.4;margin:3px 0 8px}
+.home-map-section .map-overline{margin:0 0 7px;font-size:11px;font-weight:620;letter-spacing:.02em}
+.home-map-section .map-description{font-size:13px;line-height:1.75;max-width:680px;color:#707070}
+.home-atlas-intro-actions{display:flex;align-items:center;gap:25px;justify-content:flex-end;flex-shrink:0}
+.home-map-section .map-intro-count{align-items:flex-end;padding:0}
+.home-map-section .map-intro-count strong{font-size:26px;font-weight:700}
+.home-map-section .map-intro-count span{font-size:10.5px;white-space:nowrap}
+.home-atlas-expand{display:inline-flex;align-items:center;justify-content:center;min-height:39px;padding:9px 14px;font-size:12px;font-weight:620;white-space:nowrap;color:#242424;border:1px solid #d9d9d9;background:#fff;transition:background .15s,border-color .15s}
+.home-atlas-expand:hover{border-color:#777;background:#f7f7f7}
+.home-atlas-expand:active{transform:translateY(1px)}
+.home-map-section .map-controls{padding:0 0 18px}
+.home-map-section .map-country-tabs{gap:25px}
+.home-map-section .map-country-tabs button{padding:10px 1px 12px;font-size:12.5px}
+.home-map-section .map-filter-row{margin-top:12px}
+.home-map-section .map-workspace{grid-template-columns:minmax(250px,293px) minmax(0,1fr);height:clamp(590px,68vh,750px);min-height:590px}
+.home-map-section .map-sidebar-top{padding:16px 18px 15px}
+.home-map-section .map-club-list{padding:0 10px 12px 18px}
+.home-map-section .map-club-row{min-height:68px;padding:11px 3px 11px 0;gap:10px}
+.home-map-section .map-club-crest{width:35px;height:35px;flex-basis:35px}
+.home-map-section .map-club-row .map-club-label strong{font-size:12px}
+.home-map-section .map-club-row .map-club-label small{font-size:10.5px}
+.home-map-section .map-intro-count{display:flex}
+.home-map-section .map-footnote{margin-top:10px;font-size:10.5px;line-height:1.65;color:#888}
+.home-map-section .map-legend{bottom:18px}
+.home-map-section .map-stage{isolation:isolate}
+.home-map-section .map-detail{max-height:calc(100% - 34px);overflow-y:auto}
+.home-map-section .map-workspace:focus-within{scroll-margin-top:calc(var(--site-header-height,80px) + 14px)}
+.home-map-section .map-footnote a{color:#555;text-decoration:underline}
+.home-map-section .map-search{max-width:410px}
+.home-map-section .map-only-favorites{font-size:11.5px}
+.home-map-section .map-reset{font-size:11px}
+.home-map-section .map-stage .leaflet-control-zoom{margin-top:14px;margin-left:14px}
+.home-map-section .map-detail-actions a,.home-map-section .map-detail-actions button{min-height:40px}
+@media(max-width:1100px){
+ .home-map-section .map-workspace{grid-template-columns:minmax(235px,270px) minmax(0,1fr);height:clamp(570px,65vh,720px)}
+ .home-atlas-intro-actions{gap:15px}
+ .home-map-section .map-country-tabs{gap:20px}
+}
+@media(max-width:790px){
+ .home-map-section{padding:27px 0 35px}
+ .home-map-section .map-intro{align-items:flex-start}
+ .home-map-section .map-workspace{display:flex;flex-direction:column;min-height:0;height:auto;overflow:visible}
+ .home-map-section .map-stage{order:0;height:500px;min-height:500px}
+ .home-map-section .map-sidebar{order:1;height:310px;border-right:0;border-top:1px solid #e7e7e7}
+ .home-map-section .map-search{max-width:none}
+ .home-atlas-expand{min-height:37px}
+}
+@media(max-width:580px){
+ .home-map-section{padding-top:22px}
+ .home-map-section .map-intro{flex-wrap:wrap;gap:12px}
+ .home-map-section .map-intro h1{font-size:24px}
+ .home-map-section .map-description{font-size:12px}
+ .home-atlas-intro-actions{width:100%;justify-content:space-between;flex-direction:row-reverse}
+ .home-map-section .map-intro-count{align-items:flex-end}
+ .home-map-section .map-intro-count strong{font-size:22px}
+ .home-atlas-expand{font-size:11px;padding:7px 12px}
+ .home-map-section .map-stage{height:435px;min-height:435px}
+ .home-map-section .map-sidebar{height:295px}
+ .home-map-section .map-club-row{min-height:61px}
+ .home-map-section .map-country-tabs{gap:17px}
+ .home-map-section .map-country-tabs button{font-size:11.5px}
+ .home-map-section .map-legend{left:9px;bottom:11px}
+ .home-map-section .map-status{top:10px;right:10px}
+}
