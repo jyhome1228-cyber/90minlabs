@@ -7,14 +7,16 @@
 const $=id=>document.getElementById(id);
 const FAVORITES_KEY="90minlabs.myteams.v1",FAVORITE_LIMIT=18;
 const teamCollator=new Intl.Collator("ko",{numeric:true,sensitivity:"base"});
-let searchTimer=0;
+let searchTimer=0,countryHoverTimer=0;
+const nationNames={GB:"United Kingdom",ES:"Spain",IT:"Italy",DE:"Germany"};
 const countryCenters={all:{center:[46.2,3.4],zoom:5},GB:{center:[53.0,-1.8],zoom:6},ES:{center:[40.5,-3.3],zoom:6},IT:{center:[42.5,12.6],zoom:6},DE:{center:[51.0,10.2],zoom:6}};
 const countries={GB:"잉글랜드",ES:"스페인",IT:"이탈리아",DE:"독일"};
 const params=new URLSearchParams(root.location.search);
 const state={country:countryCenters[params.get("country")]?params.get("country"):"all",
  division:["1","2"].includes(params.get("division"))?Number(params.get("division")):"all",
+ cityKey:params.get("city")||null,
  query:"",favoritesOnly:params.get("favorites")==="1",clubs:[],leagues:new Map(),selectedId:params.get("club")||null,
- map:null,markerLayer:null,tileLayer:null,geoLayer:null,markers:new Map(),followers:[],storageInvalid:false,ready:false,loading:false};
+ map:null,markerLayer:null,tileLayer:null,geoLayer:null,countryLayer:null,markers:new Map(),followers:[],storageInvalid:false,ready:false,loading:false};
 const simplify=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
 const usableCoord=club=>Number.isFinite(club.lat)&&Number.isFinite(club.lng)&&Math.abs(club.lat)<=90&&Math.abs(club.lng)<=180;
 const clubName=club=>club?.nameKo||club?.name||"";
@@ -59,10 +61,11 @@ function profileUrl(club){
 function updateUrl(){
  try{
   const url=new URL(root.location.href);
-  for(const name of ["country","division","favorites","club"])url.searchParams.delete(name);
+  for(const name of ["country","division","favorites","club","city"])url.searchParams.delete(name);
   if(state.country!=="all")url.searchParams.set("country",state.country);
   if(state.division!=="all")url.searchParams.set("division",String(state.division));
   if(state.favoritesOnly)url.searchParams.set("favorites","1");
+  if(state.cityKey&&state.country!=="all")url.searchParams.set("city",state.cityKey);
   if(state.selectedId)url.searchParams.set("club",state.selectedId);
   root.history.replaceState(null,"",url.pathname+url.search+url.hash);
  }catch(e){}
@@ -85,6 +88,64 @@ function filterClubs(){
   if(!q)return true;
   return [c.name,c.nameKo,c.city,c.cityKo,c.stadium,leagueName(c)].some(v=>simplify(v).includes(q));
  }).sort((a,b)=>(order.get(a.league)??99)-(order.get(b.league)??99)||teamCollator.compare(clubName(a),clubName(b)));
+}
+function cityKeyFor(club){return scopeCountry(club)+":"+simplify(club.city||club.cityKo);}
+function currentStep(){
+ if(state.query||state.favoritesOnly)return "club";
+ if(state.country==="all")return "country";
+ return state.cityKey?"club":"city";
+}
+function cityGroups(clubs){
+ const groups=new Map();
+ for(const club of clubs){
+  const key=cityKeyFor(club);
+  if(!groups.has(key))groups.set(key,{key,name:club.cityKo||club.city,nameEn:club.city||"",clubs:[],lat:0,lng:0});
+  const item=groups.get(key);item.clubs.push(club);item.lat+=club.lat;item.lng+=club.lng;
+ }
+ for(const item of groups.values()){
+  item.lat/=item.clubs.length;item.lng/=item.clubs.length;
+ }
+ return [...groups.values()].sort((a,b)=>b.clubs.length-a.clubs.length||teamCollator.compare(a.name,b.name));
+}
+function clearSelection(){
+ state.selectedId=null;
+ $("clubMapDetail").hidden=true;
+ $("clubMapDetail").closest(".map-sidebar")?.classList.remove("has-selection");
+}
+function selectCountry(country){
+ if(!countries[country])return;
+ clearTimeout(countryHoverTimer);
+ state.country=country;state.cityKey=null;state.query="";state.favoritesOnly=false;
+ $("clubMapSearch").value="";
+ clearSelection();renderFiltered();
+}
+function selectCity(key){
+ if(state.country==="all")return;
+ const found=cityGroups(filterClubs()).find(c=>c.key===key);
+ if(!found)return;
+ state.cityKey=key;clearSelection();renderFiltered({keepView:true});
+ if(state.map){
+  const target=[found.lat,found.lng],current=state.map.getZoom();
+  state.map.setView(target,Math.max(current,10),{animate:true});
+ }
+ if(root.matchMedia?.("(max-width: 790px)").matches){
+  root.requestAnimationFrame?.(()=>$("clubMapSidebar")?.scrollIntoView?.({behavior:"smooth",block:"nearest"}));
+ }
+}
+function scheduleCountryHover(country){
+ if(!countries[country]||state.country===country)return;
+ if(state.country!=="all")return;
+ clearTimeout(countryHoverTimer);
+ countryHoverTimer=setTimeout(()=>selectCountry(country),170);
+}
+function cancelCountryHover(){clearTimeout(countryHoverTimer);}
+function backExplore(){
+ clearTimeout(countryHoverTimer);
+ if(state.query){state.query="";$("clubMapSearch").value="";clearSelection();}
+ else if(state.favoritesOnly){state.favoritesOnly=false;clearSelection();}
+ else if(state.cityKey){state.cityKey=null;clearSelection();}
+ else{state.country="all";clearSelection();}
+ renderFiltered();
 }
 function staticCrest(container,club,eager){
  container.replaceChildren();
