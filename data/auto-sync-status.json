@@ -1,9 +1,9 @@
 {
-  "lastCheckedAtKst": "2026-12-18T12:11:20+09:00",
+  "lastCheckedAtKst": "2026-12-18T14:24:35+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 0,
+  "completedUpdated": 17,
   "previouslyFinished": 1252,
   "existingScoreConflicts": [
     {
@@ -43,9 +43,186 @@
       "reason": "duplicate provider matches"
     }
   ],
-  "unmatchedSourceResults": 22,
-  "updatedLeagueStandings": [],
+  "unmatchedSourceResults": 23,
+  "updatedLeagueStandings": [
+    "epl",
+    "seriea",
+    "bundesliga",
+    "ligue1",
+    "laliga"
+  ],
   "skippedStandings": [],
-  "changedMatches": [],
+  "changedMatches": [
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Ajax",
+      "away": "Getafe",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Atalanta",
+      "away": "Mjällby",
+      "score": [
+        4,
+        0
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Borac",
+      "away": "Riga",
+      "score": [
+        0,
+        6
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Braga",
+      "away": "Egnatia",
+      "score": [
+        4,
+        2
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "CSKA Sofia",
+      "away": "Thun",
+      "score": [
+        4,
+        1
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Crvena Zvezda",
+      "away": "Trabzonspor",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Gent",
+      "away": "Brann",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Inter Escaldes",
+      "away": "Aarhus",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Kauno Žalgiris",
+      "away": "Freiburg",
+      "score": [
+        0,
+        3
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Lugano",
+      "away": "Sint-Truidense",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Midtjylland",
+      "away": "Hajduk Split",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Monaco",
+      "away": "L. Red Imps",
+      "score": [
+        6,
+        0
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Nordsjælland",
+      "away": "KuPS Kuopio",
+      "score": [
+        5,
+        1
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Pafos",
+      "away": "Hearts",
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Panathinaikos",
+      "away": "Brighton",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "Twente",
+      "away": "Kairat Almaty",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "league": "uecl",
+      "date": "2026-12-18",
+      "home": "U. Craiova",
+      "away": "Copenhagen",
+      "score": [
+        0,
+        3
+      ]
+    }
+  ],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
