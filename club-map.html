@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="90MIN LABS 유럽 축구 구단 지도. 2026/27 시즌 잉글랜드·스페인·이탈리아·독일 1·2부 162개 구단의 연고지를 둘러보세요.">
+<title>구단 지도 | 90MIN LABS</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=90">
+<link rel="stylesheet" href="assets/site-shell.css?v=20261124-authmenu1">
+<link rel="stylesheet" href="assets/club-map.css?v=20261218-map1">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+<script src="assets/site-shell.js?v=20261218-map1" defer></script>
+<script src="assets/club-logos.js?v=20261124-crest-eager3" defer></script>
+<script src="assets/team-names-ko.js?v=20261123-i18n" defer></script>
+<script src="assets/site-language.js?v=20261124-layout2" defer></script>
+<script src="assets/data-cache.js?v=20261124-cache1" defer></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
+<script src="assets/club-map.js?v=20261218-map1" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#clubMapMain">본문으로 이동</a>
+<header class="site-header" data-site-header data-active="map" data-menu-open="false">
+  <div class="shell-inner">
+    <a class="shell-brand" href="index.html">90MIN LABS.</a>
+    <button class="shell-menu-button" id="siteMenuButton" type="button" aria-controls="siteNavigation" aria-expanded="false" aria-label="메뉴 열기"><span></span><span></span></button>
+    <nav class="shell-navigation" id="siteNavigation" aria-label="사이트 메뉴">
+      <a class="shell-nav-link" data-nav-key="predictions" href="index.html#predictions">경기 전망</a>
+      <a class="shell-nav-link" data-nav-key="matches" href="index.html#matches">경기 일정</a>
+      <a class="shell-nav-link" data-nav-key="leagues" href="leagues.html">리그</a>
+      <a class="shell-nav-link" data-nav-key="map" href="club-map.html">구단 지도</a>
+      <a class="shell-nav-link" data-nav-key="myclub" href="mypage.html#myTeams">MY CLUB</a>
+      <a class="shell-nav-link" data-nav-key="columns" href="index.html#columns">칼럼</a>
+      <div class="shell-mobile-utility" aria-label="계정 메뉴">
+        <a class="shell-mobile-utility-link" data-utility-key="login" href="mypage.html?login=1#accountPanel">로그인</a>
+        <a class="shell-mobile-utility-link" data-utility-key="mypage" href="mypage.html" hidden>마이페이지</a>
+        <button class="shell-mobile-utility-link" data-utility-key="logout" type="button" hidden>로그아웃</button>
+      </div>
+    </nav>
+    <div class="shell-utility" aria-label="계정 메뉴">
+      <a class="shell-utility-link" data-utility-key="login" href="mypage.html?login=1#accountPanel">로그인</a>
+      <a class="shell-utility-link" data-utility-key="mypage" href="mypage.html" hidden>마이페이지</a>
+      <button class="shell-utility-link" data-utility-key="logout" type="button" hidden>로그아웃</button>
+    </div>
+  </div>
+</header>
+<noscript><style>@media(max-width:900px){.site-header[data-site-header]{height:auto;position:relative}.site-header[data-site-header] .shell-inner{flex-wrap:wrap;padding-top:22px}.site-header[data-site-header] .shell-menu-button{display:none}.site-header[data-site-header] .shell-navigation{position:static;display:flex;width:100%;max-height:none;padding:10px 0 20px}}</style></noscript>
+<main id="clubMapMain" class="map-page">
+<section class="map-intro">
+ <div><p class="map-overline">2026/27 SEASON · CLUB ATLAS</p><h1>구단 지도</h1><p class="map-description">유럽 4대 리그 1·2부 구단의 연고지를 지도로 살펴보세요. 팀을 선택하면 홈구장, 참가 리그, 구단 상세 정보로 연결됩니다.</p></div>
+ <div class="map-intro-count"><strong id="clubMapTotal">162</strong><span>개 구단 · 8개 리그</span></div>
+</section>
+<section class="map-controls" aria-label="구단 지도 검색과 필터">
+ <div class="map-country-tabs" role="group" aria-label="국가별 필터">
+  <button type="button" class="is-active" data-map-country="all" aria-pressed="true">전체</button>
+  <button type="button" data-map-country="GB" aria-pressed="false">잉글랜드</button>
+  <button type="button" data-map-country="ES" aria-pressed="false">스페인</button>
+  <button type="button" data-map-country="IT" aria-pressed="false">이탈리아</button>
+  <button type="button" data-map-country="DE" aria-pressed="false">독일</button>
+ </div>
+ <div class="map-filter-row">
+  <div class="map-division" role="group" aria-label="부별 필터">
+   <button type="button" class="is-active" data-map-division="all" aria-pressed="true">전체</button>
+   <button type="button" data-map-division="1" aria-pressed="false">1부</button>
+   <button type="button" data-map-division="2" aria-pressed="false">2부</button>
+  </div>
+  <label class="map-search"><span class="sr-only">구단 검색</span><input type="search" id="clubMapSearch" autocomplete="off" placeholder="구단명, 연고지, 홈구장 검색" aria-label="구단명, 연고지, 홈구장 검색"></label>
+  <label class="map-only-favorites"><input type="checkbox" id="clubMapFavoritesOnly"><span>MY CLUB만 보기</span></label>
+ </div>
+</section>
+<section class="map-workspace" aria-label="구단 위치 및 목록">
+ <aside class="map-sidebar" aria-label="구단 목록">
+  <div class="map-sidebar-top"><div><h2>구단 목록</h2><p id="clubMapListCount">구단을 불러오는 중</p></div><button type="button" id="clubMapReset" class="map-reset">초기화</button></div>
+  <div id="clubMapList" class="map-club-list" aria-live="polite"><p class="map-empty">구단 데이터를 확인하고 있습니다.</p></div>
+ </aside>
+ <div class="map-stage">
+  <div id="clubMapCanvas" class="map-canvas" role="region" aria-label="구단 연고지 지도"></div>
+  <div class="map-legend" aria-label="지도 범례"><span><i class="map-legend-dot first"></i>1부</span><span><i class="map-legend-dot second"></i>2부</span></div>
+  <div id="clubMapStatus" class="map-status" role="status" aria-live="polite">지도 데이터 로딩 중</div>
+  <article id="clubMapDetail" class="map-detail" hidden aria-label="선택한 구단">
+   <button type="button" id="clubMapClose" class="map-detail-close" aria-label="구단 카드 닫기">×</button>
+   <div class="map-detail-heading"><div class="map-detail-crest" id="clubMapDetailCrest"></div><div><p id="clubMapDetailLeague"></p><h3 id="clubMapDetailName"></h3><p id="clubMapDetailEn"></p></div></div>
+   <dl class="map-detail-meta"><div><dt>연고지</dt><dd id="clubMapDetailCity">—</dd></div><div><dt>홈구장</dt><dd id="clubMapDetailStadium">—</dd></div><div><dt>좌표 기준</dt><dd id="clubMapDetailPrecision">—</dd></div></dl>
+   <div class="map-detail-actions"><a id="clubMapProfile" class="map-detail-primary" href="leagues.html">구단 상세 보기</a><button id="clubMapFollow" type="button" class="map-detail-secondary" aria-pressed="false">MY CLUB에 저장</button></div>
+   <p id="clubMapDetailNote" class="map-detail-note">지도에서 표시한 위치는 구단 연고지입니다.</p>
+  </article>
+ </div>
+</section>
+<p class="map-footnote" id="clubMapDisclaimer">좌표 안내: 대부분의 마커는 도시 대표 지점을 표시하며 실제 홈구장 좌표가 아닙니다. 잉글랜드 1부 일부만 외부 자료 기반 경기장 근사 좌표입니다. 경기장 방문 시 구단 공식 안내를 확인하세요. 지도 © OpenStreetMap 기여자.</p>
+</main>
+<footer class="global-footer">
+  <div class="global-footer-inner">
+    <div class="global-footer-main">
+      <div class="global-footer-about">
+        <a class="global-footer-logo" href="index.html">90MIN LABS.</a>
+        <p>축구의 기록을 읽고,<br>다음 경기를 예측합니다.</p>
+      </div>
+      <div class="global-footer-group">
+        <h2>사이트 메뉴</h2>
+        <a href="index.html#matches">경기 일정</a>
+        <a href="index.html#predictions">경기 전망</a>
+        <a href="leagues.html">리그</a>
+        <a href="club-map.html">구단 지도</a>
+        <a href="index.html#columns">칼럼</a>
+        <a href="mypage.html">마이페이지</a>
+      </div>
+      <div class="global-footer-group">
+        <h2>이용 안내</h2>
+        <a href="mypage.html">주간 예측 기록</a>
+        <a href="mypage.html#myTeams">마이팀 픽</a>
+        <a href="index.html#write">칼럼 작성</a>
+        <p>경기 일정과 기록은 제공처의 갱신 시점에 따라 반영이 지연될 수 있습니다.</p>
+      </div>
+      <div class="global-footer-group">
+        <h2>언어 선택</h2>
+        <div class="global-footer-language" data-footer-language role="group" aria-label="언어 선택">
+          <button type="button" data-lang-button="ko" aria-pressed="true">국문</button>
+          <button type="button" data-lang-button="en" aria-pressed="false">영문</button>
+        </div>
+      </div>
+    </div>
+    <div class="global-footer-bottom">
+      <span>© 2026 90MIN LABS.</span>
+      <span>독립 축구 데이터 사이트 · 분석과 예측은 참고용이며 결과를 보장하지 않습니다.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
