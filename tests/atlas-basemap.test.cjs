@@ -38,5 +38,6 @@ test('close-zoom markers show club badges, not only generic circles',()=>{
  assert.match(js,/classes\.push\("has-crest"\)/);
  assert.match(css,/\.map-pin\.has-crest img\{/);
  assert.match(css,/brightness\(\.995\)/);
- assert.doesNotMatch(css,/grayscale\(1\) saturate\(0\) contrast\(\.78\) brightness\(1\.17\)[^}]*(?:$|})[\s\S]*$/);
+ const finalTileRule=css.slice(css.lastIndexOf(".map-stage .leaflet-tile-pane{"));
+ assert.match(finalTileRule,/contrast\(1\.07\) brightness\(\.995\)/);
 });
