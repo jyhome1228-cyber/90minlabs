@@ -225,15 +225,16 @@ function renderList(filtered){
  updateExploreUI(filtered);
  const list=$("clubMapList");list.replaceChildren();
  if(currentStep()!=="club")return;
- $("clubMapListCount").textContent=filtered.length+"개 구단 · 2026/27 시즌";
- if(!filtered.length){
+ const teams=state.cityKey&&!state.query&&!state.favoritesOnly?filtered.filter(c=>cityKeyFor(c)===state.cityKey):filtered;
+ $("clubMapListCount").textContent=teams.length+"개 구단 · 2026/27 시즌";
+ if(!teams.length){
   const p=root.document.createElement("p");p.className="map-empty";p.textContent="검색 조건에 맞는 구단이 없습니다. 필터를 변경해 보세요.";list.append(p);return;
  }
  const fragment=root.document.createDocumentFragment();
  // Separate leagues in the sidebar without changing the underlying team order
  // or breaking exact names, legacy favorite keys, or map marker selection.
  const grouped=new Map();
- for(const club of filtered){
+ for(const club of teams){
   if(!grouped.has(club.league))grouped.set(club.league,[]);
   grouped.get(club.league).push(club);
  }
