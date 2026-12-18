@@ -352,3 +352,9 @@ body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pr
 .atlas-country-chooser[hidden],.map-legend[hidden]{display:none!important}
 .atlas-city-shell,.atlas-nation-shell{width:auto;height:auto}
 .atlas-country-chooser button:focus-visible,.atlas-city-row:focus-visible,.atlas-breadcrumb button:focus-visible{outline:2px solid #25292d;outline-offset:2px}
+
+
+/* The map itself is the first visual decision, not an initial filter toolbar. */
+.map-country-tabs[hidden]{display:none!important}
+.map-controls[data-step="country"]{padding-top:0;padding-bottom:12px}
+.map-controls[data-step="country"] .map-filter-row,.map-controls[data-step="country"] .map-results-bar{display:none!important}
