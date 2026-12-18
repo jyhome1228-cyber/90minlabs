@@ -1,0 +1,2723 @@
+{
+  "version": 1,
+  "season": "2026/27",
+  "scope": [
+    "epl",
+    "laliga",
+    "seriea",
+    "bundesliga"
+  ],
+  "note": "Club names and existing metadata are synced from team-profiles.json. Timelines, rivalries, notable honours and legends are editorial starter data, not exhaustive lists. Check official club and competition sources before claiming verified or complete coverage. Dates and records may require correction.",
+  "clubs": {
+    "epl:Arsenal": {
+      "id": "epl:Arsenal",
+      "league": "epl",
+      "name": "Arsenal",
+      "displayNameKo": "아스널 FC",
+      "cityKo": "런던",
+      "stadium": "Emirates Stadium",
+      "foundedYear": 1886,
+      "overviewKo": "1886년 런던의 군수공장 노동자들이 창단한 구단으로, 북런던에 기반을 두고 있다. 하이버리를 거쳐 에미레이츠 스타디움으로 홈구장을 이전했으며, 2003–04시즌에는 잉글랜드 최상위 리그를 무패로 마쳤다.",
+      "timeline": [
+        {
+          "year": "1886",
+          "title": "울위치에서 시작",
+          "detail": "런던의 군수공장 노동자들이 창단한 구단에서 출발했다."
+        },
+        {
+          "year": "2003/04",
+          "title": "무패 리그 우승",
+          "detail": "프리미어리그 한 시즌을 패배 없이 마친 '인빈서블스'로 기억된다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "잉글랜드 최상위 리그",
+          "season": "2003/04",
+          "detail": "무패 우승"
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "epl:Tottenham",
+          "derby": "북런던 더비",
+          "description": "토트넘과의 지역 라이벌전"
+        }
+      ],
+      "legends": [
+        "티에리 앙리",
+        "데니스 베르캄프",
+        "토니 아담스"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%8A%A4%EB%84%90_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Brighton": {
+      "id": "epl:Brighton",
+      "league": "epl",
+      "name": "Brighton",
+      "displayNameKo": "브라이턴 & 호브 앨비언 FC",
+      "cityKo": "브라이턴 앤드 호브",
+      "stadium": "Amex Stadium",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4_%26_%ED%98%B8%EB%B8%8C_%EC%95%A8%EB%B9%84%EC%96%B8_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Manchester City": {
+      "id": "epl:Manchester City",
+      "league": "epl",
+      "name": "Manchester City",
+      "displayNameKo": "맨체스터 시티 FC",
+      "cityKo": "맨체스터",
+      "stadium": "Etihad Stadium",
+      "foundedYear": 1894,
+      "overviewKo": "맨체스터 시티는 1894년 현재의 이름을 갖게 된 맨체스터의 축구 구단이다. 에티하드 스타디움을 홈으로 사용하며 2010년대 이후 잉글랜드와 유럽 대회에서 두각을 나타냈다.",
+      "timeline": [
+        {
+          "year": "1894",
+          "title": "현재 명칭 정립",
+          "detail": "맨체스터 시티라는 구단명을 사용하기 시작했다."
+        },
+        {
+          "year": "2011/12",
+          "title": "극적인 프리미어리그 우승",
+          "detail": "리그 마지막 경기에서 우승을 확정했다."
+        },
+        {
+          "year": "2022/23",
+          "title": "트레블 달성",
+          "detail": "프리미어리그·FA컵·UEFA 챔피언스리그를 모두 제패했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2022/23",
+          "detail": ""
+        },
+        {
+          "competition": "프리미어리그",
+          "season": "2022/23",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "epl:Manchester United",
+          "derby": "맨체스터 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "세르히오 아궤로",
+        "뱅상 콩파니",
+        "다비드 실바"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%A8%EC%B2%B4%EC%8A%A4%ED%84%B0_%EC%8B%9C%ED%8B%B0_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Liverpool": {
+      "id": "epl:Liverpool",
+      "league": "epl",
+      "name": "Liverpool",
+      "displayNameKo": "리버풀 FC",
+      "cityKo": "리버풀",
+      "stadium": "Anfield",
+      "foundedYear": 1892,
+      "overviewKo": "1892년 창단된 리버풀은 잉글랜드 머지사이드 지역을 대표하는 구단이다. 안필드를 홈구장으로 사용하며, 잉글랜드 리그와 유럽 무대에서 여러 차례 정상에 올랐다.",
+      "timeline": [
+        {
+          "year": "1892",
+          "title": "구단 창단",
+          "detail": "안필드를 중심으로 리버풀 FC가 출범했다."
+        },
+        {
+          "year": "2005",
+          "title": "이스탄불의 밤",
+          "detail": "챔피언스리그 결승전에서 극적인 역전으로 유럽 정상에 올랐다."
+        },
+        {
+          "year": "2019/20",
+          "title": "프리미어리그 우승",
+          "detail": "프리미어리그 출범 이후 첫 리그 우승을 달성했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2004/05",
+          "detail": ""
+        },
+        {
+          "competition": "프리미어리그",
+          "season": "2019/20",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "epl:Everton",
+          "derby": "머지사이드 더비",
+          "description": ""
+        },
+        {
+          "clubKey": "epl:Manchester United",
+          "derby": "잉글랜드 북서부 라이벌전",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "스티븐 제라드",
+        "케니 달글리시",
+        "이언 러시"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EB%B2%84%ED%92%80_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Bournemouth": {
+      "id": "epl:Bournemouth",
+      "league": "epl",
+      "name": "Bournemouth",
+      "displayNameKo": "AFC 본머스",
+      "cityKo": "본머스",
+      "stadium": "Dean Court",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/AFC_%EB%B3%B8%EB%A8%B8%EC%8A%A4"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Leeds United": {
+      "id": "epl:Leeds United",
+      "league": "epl",
+      "name": "Leeds United",
+      "displayNameKo": "리즈 유나이티드 FC",
+      "cityKo": "리즈",
+      "stadium": "Elland Road",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A6%AC%EC%A6%88_%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Everton": {
+      "id": "epl:Everton",
+      "league": "epl",
+      "name": "Everton",
+      "displayNameKo": "에버턴 FC",
+      "cityKo": "리버풀",
+      "stadium": "Hill Dickinson Stadium",
+      "foundedYear": 1878,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1878",
+          "title": "창단",
+          "detail": "리버풀의 오래된 축구 구단으로 성장했다."
+        },
+        {
+          "year": "1984/85",
+          "title": "잉글랜드·유럽 무대 정상",
+          "detail": "잉글랜드 리그와 유러피언 컵위너스컵에서 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "잉글랜드 최상위 리그",
+          "season": "1984/85",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA 컵위너스컵",
+          "season": "1984/85",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "epl:Liverpool",
+          "derby": "머지사이드 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "딕시 딘",
+        "팀 케이힐",
+        "레이턴 베인스"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%97%90%EB%B2%84%ED%84%B4_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Chelsea": {
+      "id": "epl:Chelsea",
+      "league": "epl",
+      "name": "Chelsea",
+      "displayNameKo": "첼시 FC",
+      "cityKo": "런던",
+      "stadium": "Stamford Bridge",
+      "foundedYear": 1905,
+      "overviewKo": "첼시는 1905년 창단된 서런던의 구단이다. 스탬퍼드 브리지를 홈구장으로 사용하며 프리미어리그와 유럽 챔피언스리그 우승 경력을 보유하고 있다.",
+      "timeline": [
+        {
+          "year": "1905",
+          "title": "첼시 창단",
+          "detail": "런던 스탬퍼드 브리지를 기반으로 출범했다."
+        },
+        {
+          "year": "2011/12",
+          "title": "첫 챔피언스리그 우승",
+          "detail": "뮌헨에서 열린 결승전 승부차기로 유럽 정상에 올랐다."
+        },
+        {
+          "year": "2020/21",
+          "title": "두 번째 챔피언스리그 우승",
+          "detail": "유럽 클럽대항전 정상에 다시 올랐다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2011/12",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2020/21",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "epl:Tottenham",
+          "derby": "런던 라이벌전",
+          "description": ""
+        },
+        {
+          "clubKey": "epl:Arsenal",
+          "derby": "런던 라이벌전",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "프랭크 램퍼드",
+        "존 테리",
+        "디디에 드로그바"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B2%BC%EC%8B%9C_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Tottenham": {
+      "id": "epl:Tottenham",
+      "league": "epl",
+      "name": "Tottenham",
+      "displayNameKo": "토트넘 홋스퍼 FC",
+      "cityKo": "런던",
+      "stadium": "Tottenham Hotspur Stadium",
+      "foundedYear": 1882,
+      "overviewKo": "토트넘 홋스퍼는 1882년 창단된 북런던의 구단이다. 아스널과의 북런던 더비로 잘 알려져 있으며, 토트넘 홋스퍼 스타디움에서 홈경기를 치른다.",
+      "timeline": [
+        {
+          "year": "1882",
+          "title": "구단 창단",
+          "detail": "북런던을 대표하는 축구 클럽으로 발전했다."
+        },
+        {
+          "year": "1960/61",
+          "title": "리그·FA컵 더블",
+          "detail": "잉글랜드 최상위 리그와 FA컵을 한 시즌에 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "잉글랜드 최상위 리그",
+          "season": "1960/61",
+          "detail": ""
+        },
+        {
+          "competition": "FA컵",
+          "season": "1960/61",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "epl:Arsenal",
+          "derby": "북런던 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "지미 그리브스",
+        "해리 케인",
+        "손흥민"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%ED%8A%B8%EB%84%98_%ED%99%8B%EC%8A%A4%ED%8D%BC_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Brentford": {
+      "id": "epl:Brentford",
+      "league": "epl",
+      "name": "Brentford",
+      "displayNameKo": "브렌트퍼드 FC",
+      "cityKo": "런던",
+      "stadium": "Brentford Community Stadium",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Hull City": {
+      "id": "epl:Hull City",
+      "league": "epl",
+      "name": "Hull City",
+      "displayNameKo": "헐 시티 AFC",
+      "cityKo": "킹스턴어폰헐",
+      "stadium": "MKM Stadium",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%97%90_%EC%8B%9C%ED%8B%B0_AFC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Aston Villa": {
+      "id": "epl:Aston Villa",
+      "league": "epl",
+      "name": "Aston Villa",
+      "displayNameKo": "애스턴 빌라 FC",
+      "cityKo": "버밍엄",
+      "stadium": "Villa Park",
+      "foundedYear": 1874,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1874",
+          "title": "구단 창단",
+          "detail": "버밍엄을 연고로 하는 유서 깊은 구단의 역사가 시작됐다."
+        },
+        {
+          "year": "1981/82",
+          "title": "유러피언컵 정상",
+          "detail": "바이에른 뮌헨을 꺾고 유럽 챔피언이 됐다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1981/82",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "고든 코완스",
+        "폴 맥그래스",
+        "잭 그릴리시"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%A0%EC%8A%A4%ED%84%B4_%EB%B9%8C%EB%9D%BC_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Newcastle": {
+      "id": "epl:Newcastle",
+      "league": "epl",
+      "name": "Newcastle",
+      "displayNameKo": "뉴캐슬 유나이티드 FC",
+      "cityKo": "뉴캐슬어폰타인",
+      "stadium": "St James’ Park",
+      "foundedYear": 1892,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%89%B4%EC%BA%90%EC%8A%AC_%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Coventry City": {
+      "id": "epl:Coventry City",
+      "league": "epl",
+      "name": "Coventry City",
+      "displayNameKo": "코번트리 시티 FC",
+      "cityKo": "코번트리",
+      "stadium": "Coventry Building Society Arena",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%B2%88%ED%8A%B8%EB%A6%AC_%EC%8B%9C%ED%8B%B0_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Fulham": {
+      "id": "epl:Fulham",
+      "league": "epl",
+      "name": "Fulham",
+      "displayNameKo": "풀럼 FC",
+      "cityKo": "런던",
+      "stadium": "Craven Cottage",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%92%80%EB%9F%BC_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Ipswich Town": {
+      "id": "epl:Ipswich Town",
+      "league": "epl",
+      "name": "Ipswich Town",
+      "displayNameKo": "입스위치 타운 FC",
+      "cityKo": "입스위치",
+      "stadium": "Portman Road",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98_%ED%83%80%EC%9A%B4_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Nottingham Forest": {
+      "id": "epl:Nottingham Forest",
+      "league": "epl",
+      "name": "Nottingham Forest",
+      "displayNameKo": "노팅엄 포리스트 FC",
+      "cityKo": "노팅엄",
+      "stadium": "City Ground",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1865",
+          "title": "구단 창단",
+          "detail": "노팅엄의 전통 있는 축구 구단으로 출발했다."
+        },
+        {
+          "year": "1979",
+          "title": "유러피언컵 우승",
+          "detail": "브라이언 클러프 감독 체제에서 유럽 정상에 올랐다."
+        },
+        {
+          "year": "1980",
+          "title": "유러피언컵 2연패",
+          "detail": "유럽 최정상 타이틀을 연이어 지켰다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1978/79",
+          "detail": ""
+        },
+        {
+          "competition": "유러피언컵",
+          "season": "1979/80",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "존 로버트슨",
+        "피터 실턴",
+        "스튜어트 피어스"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%85%B8%ED%8C%85%EC%97%84_%ED%8F%AC%EB%A6%AC%EC%8A%A4%ED%8A%B8_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Sunderland": {
+      "id": "epl:Sunderland",
+      "league": "epl",
+      "name": "Sunderland",
+      "displayNameKo": "선덜랜드 AFC",
+      "cityKo": "선덜랜드",
+      "stadium": "Stadium of Light",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C_AFC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "epl:Manchester United": {
+      "id": "epl:Manchester United",
+      "league": "epl",
+      "name": "Manchester United",
+      "displayNameKo": "맨체스터 유나이티드 FC",
+      "cityKo": "맨체스터",
+      "stadium": "Old Trafford",
+      "foundedYear": 1878,
+      "overviewKo": "맨체스터 유나이티드는 맨체스터를 연고로 하는 축구 구단으로 1878년 뉴턴 히스라는 이름으로 출발했다. 올드 트래퍼드를 홈구장으로 사용하며, 맷 버즈비와 알렉스 퍼거슨 시기에 중요한 성과를 거뒀다.",
+      "timeline": [
+        {
+          "year": "1878",
+          "title": "뉴턴 히스에서 출발",
+          "detail": "전신 구단인 뉴턴 히스에서 역사가 시작됐다."
+        },
+        {
+          "year": "1902",
+          "title": "맨체스터 유나이티드 개칭",
+          "detail": "현재의 구단 명칭을 사용하기 시작했다."
+        },
+        {
+          "year": "1999",
+          "title": "트레블 달성",
+          "detail": "리그·FA컵·UEFA 챔피언스리그에서 같은 시즌 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "1998/99",
+          "detail": ""
+        },
+        {
+          "competition": "FA컵",
+          "season": "1998/99",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "epl:Manchester City",
+          "derby": "맨체스터 더비",
+          "description": ""
+        },
+        {
+          "clubKey": "epl:Liverpool",
+          "derby": "잉글랜드 북서부 라이벌전",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "에릭 칸토나",
+        "라이언 긱스",
+        "폴 스콜스"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%A8%EC%B2%B4%EC%8A%A4%ED%84%B0_%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "epl:Crystal Palace": {
+      "id": "epl:Crystal Palace",
+      "league": "epl",
+      "name": "Crystal Palace",
+      "displayNameKo": "크리스털 팰리스 FC",
+      "cityKo": "런던",
+      "stadium": "Selhurst Park",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%84%B8_%ED%8C%B0%EB%A6%AC%EC%8A%A4_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Lazio": {
+      "id": "seriea:Lazio",
+      "league": "seriea",
+      "name": "Lazio",
+      "displayNameKo": "SS 라치오",
+      "cityKo": "로마",
+      "stadium": "Stadio Olimpico",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1900",
+          "title": "라치오 창단",
+          "detail": "로마를 연고로 하는 스포츠 클럽에서 축구 역사가 시작됐다."
+        },
+        {
+          "year": "1999/2000",
+          "title": "세리에 A 우승",
+          "detail": "리그 우승을 차지했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "세리에 A",
+          "season": "1999/2000",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "seriea:Roma",
+          "derby": "로마 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "알레산드로 네스타",
+        "치로 임모빌레",
+        "파벨 네드베드"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/SS_%EB%9D%BC%EC%B9%98%EC%98%A4"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "seriea:Roma": {
+      "id": "seriea:Roma",
+      "league": "seriea",
+      "name": "Roma",
+      "displayNameKo": "AS 로마",
+      "cityKo": "로마",
+      "stadium": "Stadio Olimpico",
+      "foundedYear": 1927,
+      "overviewKo": "AS로마는 1927년 로마에서 창단됐다. 도시의 이름과 상징을 계승하는 구단이며, 라치오와 로마 더비를 치른다.",
+      "timeline": [
+        {
+          "year": "1927",
+          "title": "AS 로마 창단",
+          "detail": "로마의 축구 구단들을 통합하며 창단됐다."
+        },
+        {
+          "year": "2000/01",
+          "title": "세리에 A 우승",
+          "detail": "파비오 카펠로 감독 체제에서 리그 정상에 올랐다."
+        },
+        {
+          "year": "2021/22",
+          "title": "컨퍼런스리그 초대 우승",
+          "detail": "UEFA 유로파 컨퍼런스리그 초대 대회에서 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "세리에 A",
+          "season": "2000/01",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA 유로파 컨퍼런스리그",
+          "season": "2021/22",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "seriea:Lazio",
+          "derby": "로마 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "프란체스코 토티",
+        "다니엘레 데 로시",
+        "브루노 콘티"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/AS_%EB%A1%9C%EB%A7%88"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "seriea:Inter": {
+      "id": "seriea:Inter",
+      "league": "seriea",
+      "name": "Inter",
+      "displayNameKo": "FC 인테르나치오날레 밀라노",
+      "cityKo": "밀라노",
+      "stadium": "Stadio Giuseppe Meazza",
+      "foundedYear": 1908,
+      "overviewKo": "인터 밀란은 1908년 밀라노에서 창단됐다. 전통적으로 검정과 파란색 줄무늬 유니폼을 착용하며, AC밀란과 밀라노 더비를 치른다.",
+      "timeline": [
+        {
+          "year": "1908",
+          "title": "FC 인테르나치오날레 창단",
+          "detail": "밀라노에서 새로운 축구 클럽이 출범했다."
+        },
+        {
+          "year": "1963/64",
+          "title": "유러피언컵 우승",
+          "detail": "유럽 정상에 처음 올랐다."
+        },
+        {
+          "year": "2009/10",
+          "title": "트레블 달성",
+          "detail": "세리에 A·코파 이탈리아·챔피언스리그 우승을 기록했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1963/64",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2009/10",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "seriea:Milan",
+          "derby": "밀라노 더비",
+          "description": ""
+        },
+        {
+          "clubKey": "seriea:Juventus",
+          "derby": "데르비 디탈리아",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "하비에르 사네티",
+        "주세페 메아차",
+        "디에고 밀리토"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/FC_%EC%9D%B8%ED%85%8C%EB%A5%B4%EB%82%98%EC%B9%98%EC%98%A4%EB%82%A0%EB%A0%88_%EB%B0%80%EB%9D%BC%EB%85%B8"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "seriea:Milan": {
+      "id": "seriea:Milan",
+      "league": "seriea",
+      "name": "Milan",
+      "displayNameKo": "AC 밀란",
+      "cityKo": "밀라노",
+      "stadium": "Stadio Giuseppe Meazza",
+      "foundedYear": 1899,
+      "overviewKo": "AC밀란은 1899년 창단된 밀라노의 축구 구단이다. 세리에A와 UEFA 챔피언스리그에서 오랜 우승 역사를 갖고 있으며, 인터 밀란과 같은 경기장을 사용해 왔다.",
+      "timeline": [
+        {
+          "year": "1899",
+          "title": "AC 밀란 창단",
+          "detail": "밀라노에서 축구 클럽이 출범했다."
+        },
+        {
+          "year": "1988/89",
+          "title": "유러피언컵 우승",
+          "detail": "아리고 사키 감독 시기에 유럽 정상에 올랐다."
+        },
+        {
+          "year": "2006/07",
+          "title": "챔피언스리그 우승",
+          "detail": "아테네 결승에서 유럽 클럽대항전 정상을 차지했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1988/89",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2006/07",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "seriea:Inter",
+          "derby": "밀라노 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "파올로 말디니",
+        "프랑코 바레시",
+        "카카"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/AC_%EB%B0%80%EB%9E%80"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "seriea:Como": {
+      "id": "seriea:Como",
+      "league": "seriea",
+      "name": "Como",
+      "displayNameKo": "코모 1907",
+      "cityKo": "코모",
+      "stadium": "Stadio Giuseppe Sinigaglia",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%BD%94%EB%AA%A8_1907"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Juventus": {
+      "id": "seriea:Juventus",
+      "league": "seriea",
+      "name": "Juventus",
+      "displayNameKo": "유벤투스 FC",
+      "cityKo": "토리노",
+      "stadium": "Allianz Stadium",
+      "foundedYear": 1897,
+      "overviewKo": "유벤투스는 1897년 토리노에서 창단된 이탈리아 축구 구단이다. 검정과 흰색 줄무늬 유니폼으로 유명하며, 세리에A 역사에서 오랜 우승 전통을 쌓았다.",
+      "timeline": [
+        {
+          "year": "1897",
+          "title": "유벤투스 창단",
+          "detail": "토리노에서 학생들이 중심이 되어 구단을 창단했다."
+        },
+        {
+          "year": "1984/85",
+          "title": "유러피언컵 우승",
+          "detail": "유럽 최정상 대회에서 우승했다."
+        },
+        {
+          "year": "1995/96",
+          "title": "챔피언스리그 우승",
+          "detail": "유럽 정상에 다시 올랐다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1984/85",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "1995/96",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "seriea:Inter",
+          "derby": "데르비 디탈리아",
+          "description": ""
+        },
+        {
+          "clubKey": "seriea:Torino",
+          "derby": "토리노 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "알레산드로 델 피에로",
+        "잔루이지 부폰",
+        "미셸 플라티니"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9C%A0%EB%B2%A4%ED%88%AC%EC%8A%A4_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "seriea:Frosinone": {
+      "id": "seriea:Frosinone",
+      "league": "seriea",
+      "name": "Frosinone",
+      "displayNameKo": "프로시노네 칼초",
+      "cityKo": "프로시노네",
+      "stadium": "Stadio Benito Stirpe",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%94%84%EB%A1%9C%EC%8B%9C%EB%85%B8%EB%84%A4_%EC%B9%BC%EC%B4%88"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Napoli": {
+      "id": "seriea:Napoli",
+      "league": "seriea",
+      "name": "Napoli",
+      "displayNameKo": "SSC 나폴리",
+      "cityKo": "나폴리",
+      "stadium": "Stadio Diego Armando Maradona",
+      "foundedYear": 1926,
+      "overviewKo": "나폴리는 이탈리아 남부 나폴리를 연고로 한다. 디에고 마라도나가 활약했던 1980년대의 리그 우승이 구단 역사에서 중요한 시기로 꼽힌다.",
+      "timeline": [
+        {
+          "year": "1926",
+          "title": "SSC 나폴리 창단",
+          "detail": "나폴리를 연고로 하는 축구 구단이 출범했다."
+        },
+        {
+          "year": "1986/87",
+          "title": "첫 세리에 A 우승",
+          "detail": "디에고 마라도나 시대에 리그 정상에 올랐다."
+        },
+        {
+          "year": "2022/23",
+          "title": "세리에 A 우승",
+          "detail": "오랜 기다림 끝에 리그 우승을 다시 달성했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "세리에 A",
+          "season": "1986/87",
+          "detail": ""
+        },
+        {
+          "competition": "세리에 A",
+          "season": "2022/23",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "디에고 마라도나",
+        "마레크 함시크",
+        "드리스 메르턴스"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/SSC_%EB%82%98%ED%8F%B4%EB%A6%AC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "seriea:Bologna": {
+      "id": "seriea:Bologna",
+      "league": "seriea",
+      "name": "Bologna",
+      "displayNameKo": "볼로냐 FC 1909",
+      "cityKo": "볼로냐",
+      "stadium": "Stadio Renato Dall’Ara",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%BC%EB%A1%9C%EB%83%90_FC_1909"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Genoa": {
+      "id": "seriea:Genoa",
+      "league": "seriea",
+      "name": "Genoa",
+      "displayNameKo": "제노아 CFC",
+      "cityKo": "제노바",
+      "stadium": "Stadio Luigi Ferraris",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%A0%9C%EB%85%B8%EC%95%84_CFC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Cagliari": {
+      "id": "seriea:Cagliari",
+      "league": "seriea",
+      "name": "Cagliari",
+      "displayNameKo": "칼리아리 칼초",
+      "cityKo": "칼리아리",
+      "stadium": "Unipol Domus",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%B9%BC%EB%A6%AC%EC%95%84%EB%A6%AC_%EC%B9%BC%EC%B4%88"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Atalanta": {
+      "id": "seriea:Atalanta",
+      "league": "seriea",
+      "name": "Atalanta",
+      "displayNameKo": "아탈란타 BC",
+      "cityKo": "베르가모",
+      "stadium": "New Balance Arena",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1907",
+          "title": "아탈란타 창단",
+          "detail": "베르가모를 연고로 축구 구단이 출범했다."
+        },
+        {
+          "year": "2023/24",
+          "title": "유로파리그 우승",
+          "detail": "유럽 클럽대항전 정상에 올랐다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA 유로파리그",
+          "season": "2023/24",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "크리스티아노 도니",
+        "알레한드로 고메스",
+        "마르턴 더론"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%83%88%EB%9E%80%ED%83%80_BC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "seriea:Torino": {
+      "id": "seriea:Torino",
+      "league": "seriea",
+      "name": "Torino",
+      "displayNameKo": "토리노 FC",
+      "cityKo": "토리노",
+      "stadium": "Stadio Olimpico Grande Torino",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%86%A0%EB%A6%AC%EB%85%B8_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Lecce": {
+      "id": "seriea:Lecce",
+      "league": "seriea",
+      "name": "Lecce",
+      "displayNameKo": "US 레체",
+      "cityKo": "레체",
+      "stadium": "Stadio Via del Mare",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/US_%EB%A0%88%EC%B2%B4"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Fiorentina": {
+      "id": "seriea:Fiorentina",
+      "league": "seriea",
+      "name": "Fiorentina",
+      "displayNameKo": "ACF 피오렌티나",
+      "cityKo": "피렌체",
+      "stadium": "Stadio Artemio Franchi",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/ACF_%ED%94%BC%EC%98%A4%EB%A0%8C%ED%8B%B0%EB%82%98"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Parma": {
+      "id": "seriea:Parma",
+      "league": "seriea",
+      "name": "Parma",
+      "displayNameKo": "파르마 칼초 1913",
+      "cityKo": "파르마",
+      "stadium": "Stadio Ennio Tardini",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%8C%8C%EB%A5%B4%EB%A7%88_%EC%B9%BC%EC%B4%88_1913"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Sassuolo": {
+      "id": "seriea:Sassuolo",
+      "league": "seriea",
+      "name": "Sassuolo",
+      "displayNameKo": "US 사수올로 칼초",
+      "cityKo": "사수올로",
+      "stadium": "Mapei Stadium",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/US_%EC%82%AC%EC%88%98%EC%98%AC%EB%A1%9C_%EC%B9%BC%EC%B4%88"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Monza": {
+      "id": "seriea:Monza",
+      "league": "seriea",
+      "name": "Monza",
+      "displayNameKo": "AC 몬차",
+      "cityKo": "몬차",
+      "stadium": "Stadio Brianteo",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/AC_%EB%AA%AC%EC%B0%A8"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Udinese": {
+      "id": "seriea:Udinese",
+      "league": "seriea",
+      "name": "Udinese",
+      "displayNameKo": "우디네세 칼초",
+      "cityKo": "우디네",
+      "stadium": "Stadio Friuli",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%9A%B0%EB%94%94%EB%84%A4%EC%84%B8_%EC%B9%BC%EC%B4%88"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "seriea:Venezia": {
+      "id": "seriea:Venezia",
+      "league": "seriea",
+      "name": "Venezia",
+      "displayNameKo": "베네치아 FC",
+      "cityKo": "베네치아",
+      "stadium": "Stadio Pier Luigi Penzo",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%84%A4%EC%B9%98%EC%95%84_FC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Borussia Dortmund": {
+      "id": "bundesliga:Borussia Dortmund",
+      "league": "bundesliga",
+      "name": "Borussia Dortmund",
+      "displayNameKo": "보루시아 도르트문트",
+      "cityKo": "도르트문트",
+      "stadium": "Signal Iduna Park",
+      "foundedYear": 1909,
+      "overviewKo": "보루시아 도르트문트는 1909년 창단된 루르 지역의 구단이다. 지그날 이두나 파르크의 열정적인 응원 문화와 노란색·검정색 팀 컬러로 널리 알려져 있다.",
+      "timeline": [
+        {
+          "year": "1909",
+          "title": "보루시아 도르트문트 창단",
+          "detail": "도르트문트에 축구 구단이 창단됐다."
+        },
+        {
+          "year": "1996/97",
+          "title": "챔피언스리그 우승",
+          "detail": "유럽 정상에 오른 시즌으로 기억된다."
+        },
+        {
+          "year": "2011/12",
+          "title": "리그·포칼 더블",
+          "detail": "분데스리가와 DFB포칼을 한 시즌에 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "1996/97",
+          "detail": ""
+        },
+        {
+          "competition": "분데스리가",
+          "season": "2011/12",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "bundesliga:Schalke",
+          "derby": "레비어 더비",
+          "description": ""
+        },
+        {
+          "clubKey": "bundesliga:Bayern München",
+          "derby": "데어 클라시커",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "마르코 로이스",
+        "미하엘 초르크",
+        "마츠 훔멜스"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A3%A8%EC%8B%9C%EC%95%84_%EB%8F%84%EB%A5%B4%ED%8A%B8%EB%AC%B8%ED%8A%B8"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "bundesliga:Bayern München": {
+      "id": "bundesliga:Bayern München",
+      "league": "bundesliga",
+      "name": "Bayern München",
+      "displayNameKo": "FC 바이에른 뮌헨",
+      "cityKo": "뮌헨",
+      "stadium": "Allianz Arena",
+      "foundedYear": 1900,
+      "overviewKo": "바이에른 뮌헨은 1900년 창단된 뮌헨의 구단이다. 독일 최상위 리그와 유럽 대회에서 여러 차례 우승했으며, 알리안츠 아레나를 홈으로 사용한다.",
+      "timeline": [
+        {
+          "year": "1900",
+          "title": "FC 바이에른 창단",
+          "detail": "뮌헨에서 축구 구단이 창단됐다."
+        },
+        {
+          "year": "1974–1976",
+          "title": "유러피언컵 3연패",
+          "detail": "유럽 정상 대회에서 세 번 연속 우승했다."
+        },
+        {
+          "year": "2012/13",
+          "title": "트레블 달성",
+          "detail": "분데스리가·DFB포칼·챔피언스리그를 모두 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1974–1976",
+          "detail": "3회 연속 우승"
+        },
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2012/13",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "bundesliga:Borussia Dortmund",
+          "derby": "데어 클라시커",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "프란츠 베켄바워",
+        "게르트 뮐러",
+        "토마스 뮐러"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/FC_%EB%B0%94%EC%9D%B4%EC%97%90%EB%A5%B8_%EB%AE%8C%ED%97%A8"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "bundesliga:Freiburg": {
+      "id": "bundesliga:Freiburg",
+      "league": "bundesliga",
+      "name": "Freiburg",
+      "displayNameKo": "SC 프라이부르크",
+      "cityKo": "프라이부르크",
+      "stadium": "Europa-Park Stadion",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/SC_%ED%94%84%EB%9D%BC%EC%9D%B4%EB%B6%80%EB%A5%B4%ED%81%AC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:RB Leipzig": {
+      "id": "bundesliga:RB Leipzig",
+      "league": "bundesliga",
+      "name": "RB Leipzig",
+      "displayNameKo": "RB 라이프치히",
+      "cityKo": "라이프치히",
+      "stadium": "Red Bull Arena",
+      "foundedYear": 2009,
+      "overviewKo": "RB 라이프치히는 2009년 창단된 비교적 역사가 짧은 독일 구단이다. 라이프치히를 연고로 하며 독일 상위권과 유럽 대회에 진출해 왔다.",
+      "timeline": [
+        {
+          "year": "2009",
+          "title": "RB 라이프치히 창단",
+          "detail": "라이프치히를 연고로 구단이 출범했다."
+        },
+        {
+          "year": "2021/22",
+          "title": "DFB포칼 우승",
+          "detail": "구단의 주요 국내 컵 대회 우승을 기록했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "DFB포칼",
+          "season": "2021/22",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "티모 베르너",
+        "에밀 포르스베리",
+        "페테르 굴라치"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/RB_%EB%9D%BC%EC%9D%B4%ED%94%84%EC%B9%98%ED%9E%88"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "bundesliga:Bayer Leverkusen": {
+      "id": "bundesliga:Bayer Leverkusen",
+      "league": "bundesliga",
+      "name": "Bayer Leverkusen",
+      "displayNameKo": "바이어 04 레버쿠젠",
+      "cityKo": "레버쿠젠",
+      "stadium": "BayArena",
+      "foundedYear": null,
+      "overviewKo": "바이어 레버쿠젠은 독일 레버쿠젠을 연고로 하는 구단이다. 바이아레나를 홈구장으로 사용하며, 2023–24시즌 분데스리가 무패 우승을 달성했다.",
+      "timeline": [
+        {
+          "year": "1904",
+          "title": "레버쿠젠 축구단 창단",
+          "detail": "레버쿠젠의 노동자 스포츠 전통에서 구단 역사가 시작됐다."
+        },
+        {
+          "year": "2023/24",
+          "title": "분데스리가 무패 우승",
+          "detail": "리그 시즌을 패배 없이 마치고 DFB포칼까지 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "분데스리가",
+          "season": "2023/24",
+          "detail": "무패 우승"
+        },
+        {
+          "competition": "DFB포칼",
+          "season": "2023/24",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "미하엘 발락",
+        "슈테판 키슬링",
+        "플로리안 비르츠"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%94%EC%9D%B4%EC%96%B4_04_%EB%A0%88%EB%B2%84%EC%BF%A0%EC%A0%A0"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "bundesliga:Werder Bremen": {
+      "id": "bundesliga:Werder Bremen",
+      "league": "bundesliga",
+      "name": "Werder Bremen",
+      "displayNameKo": "SV 베르더 브레멘",
+      "cityKo": "브레멘",
+      "stadium": "Weserstadion",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1899",
+          "title": "베르더 브레멘 창단",
+          "detail": "브레멘의 축구 구단이 출범했다."
+        },
+        {
+          "year": "2003/04",
+          "title": "리그·포칼 더블",
+          "detail": "분데스리가와 DFB포칼 정상에 모두 올랐다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "분데스리가",
+          "season": "2003/04",
+          "detail": ""
+        },
+        {
+          "competition": "DFB포칼",
+          "season": "2003/04",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "bundesliga:Hamburg",
+          "derby": "노르트더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "클라우디오 피사로",
+        "미로슬라프 클로제",
+        "토르스텐 프링스"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/SV_%EB%B2%A0%EB%A5%B4%EB%8D%94_%EB%B8%8C%EB%A0%88%EB%A9%98"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "bundesliga:Eintracht Frankfurt": {
+      "id": "bundesliga:Eintracht Frankfurt",
+      "league": "bundesliga",
+      "name": "Eintracht Frankfurt",
+      "displayNameKo": "아인트라흐트 프랑크푸르트",
+      "cityKo": "프랑크푸르트",
+      "stadium": "Waldstadion",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1899",
+          "title": "아인트라흐트 프랑크푸르트 창단",
+          "detail": "프랑크푸르트의 유서 깊은 축구 구단으로 발전했다."
+        },
+        {
+          "year": "2021/22",
+          "title": "유로파리그 우승",
+          "detail": "UEFA 유로파리그 정상에 올랐다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA 유로파리그",
+          "season": "2021/22",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "차범근",
+        "케빈 트랍",
+        "필립 코스티치"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%EC%9D%B8%ED%8A%B8%EB%9D%BC%ED%9D%90%ED%8A%B8_%ED%94%84%EB%9E%91%ED%81%AC%ED%91%B8%EB%A5%B4%ED%8A%B8"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "bundesliga:Stuttgart": {
+      "id": "bundesliga:Stuttgart",
+      "league": "bundesliga",
+      "name": "Stuttgart",
+      "displayNameKo": "VfB 슈투트가르트",
+      "cityKo": "슈투트가르트",
+      "stadium": "Stuttgart Arena",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/VfB_%EC%8A%88%ED%88%AC%ED%8A%B8%EA%B0%80%EB%A5%B4%ED%8A%B8"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Elversberg": {
+      "id": "bundesliga:Elversberg",
+      "league": "bundesliga",
+      "name": "Elversberg",
+      "displayNameKo": "SV 엘버스베르크",
+      "cityKo": "슈피젠엘버스베르크",
+      "stadium": "Waldstadion an der Kaiserlinde",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/SV_%EC%97%98%EB%B2%84%EC%8A%A4%EB%B2%A0%EB%A5%B4%ED%81%AC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Augsburg": {
+      "id": "bundesliga:Augsburg",
+      "league": "bundesliga",
+      "name": "Augsburg",
+      "displayNameKo": "FC 아우크스부르크",
+      "cityKo": "아우크스부르크",
+      "stadium": "Augsburg Arena",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/FC_%EC%95%84%EC%9A%B0%ED%81%AC%EC%8A%A4%EB%B6%80%EB%A5%B4%ED%81%AC"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Hoffenheim": {
+      "id": "bundesliga:Hoffenheim",
+      "league": "bundesliga",
+      "name": "Hoffenheim",
+      "displayNameKo": "TSG 1899 호펜하임",
+      "cityKo": "진스하임",
+      "stadium": "Rhein-Neckar-Arena",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/TSG_1899_%ED%98%B8%ED%8E%9C%ED%95%98%EC%9E%84"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Hamburg": {
+      "id": "bundesliga:Hamburg",
+      "league": "bundesliga",
+      "name": "Hamburg",
+      "displayNameKo": "함부르크 SV",
+      "cityKo": "함부르크",
+      "stadium": "Volksparkstadion",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1887",
+          "title": "함부르크 SV의 역사적 기원",
+          "detail": "현재 구단의 창립 연도로 사용하는 역사적 기원이 형성됐다."
+        },
+        {
+          "year": "1982/83",
+          "title": "유러피언컵 우승",
+          "detail": "유럽 정상에 올랐다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1982/83",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "bundesliga:Werder Bremen",
+          "derby": "노르트더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "우베 젤러",
+        "케빈 키건",
+        "라파엘 판데르파르트"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%95%A8%EB%B6%80%EB%A5%B4%ED%81%AC_SV"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "bundesliga:Mainz": {
+      "id": "bundesliga:Mainz",
+      "league": "bundesliga",
+      "name": "Mainz",
+      "displayNameKo": "1. FSV 마인츠 05",
+      "cityKo": "마인츠",
+      "stadium": "Stadion am Europakreisel",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/1._FSV_%EB%A7%88%EC%9D%B8%EC%B8%A0_05"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Köln": {
+      "id": "bundesliga:Köln",
+      "league": "bundesliga",
+      "name": "Köln",
+      "displayNameKo": "1. FC 쾰른",
+      "cityKo": "쾰른",
+      "stadium": "Müngersdorfer Stadion",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/1._FC_%EC%BE%B0%EB%A5%B8"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Paderborn": {
+      "id": "bundesliga:Paderborn",
+      "league": "bundesliga",
+      "name": "Paderborn",
+      "displayNameKo": "SC 파더보른 07",
+      "cityKo": "파더보른",
+      "stadium": "Home Deluxe Arena",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/SC_%ED%8C%8C%EB%8D%94%EB%B3%B4%EB%A5%B8_07"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Schalke": {
+      "id": "bundesliga:Schalke",
+      "league": "bundesliga",
+      "name": "Schalke",
+      "displayNameKo": "FC 샬케 04",
+      "cityKo": "겔젠키르헨",
+      "stadium": "Arena AufSchalke",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1904",
+          "title": "샬케 창단",
+          "detail": "겔젠키르헨의 축구 구단으로 역사가 시작됐다."
+        },
+        {
+          "year": "1996/97",
+          "title": "UEFA컵 우승",
+          "detail": "유럽 클럽대항전 UEFA컵에서 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA컵",
+          "season": "1996/97",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "bundesliga:Borussia Dortmund",
+          "derby": "레비어 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "라울 곤살레스",
+        "클라스얀 휜텔라르",
+        "마누엘 노이어"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/FC_%EC%83%AC%EC%BC%80_04"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "bundesliga:Union Berlin": {
+      "id": "bundesliga:Union Berlin",
+      "league": "bundesliga",
+      "name": "Union Berlin",
+      "displayNameKo": "1. FC 우니온 베를린",
+      "cityKo": "베를린",
+      "stadium": "Stadion An der Alten Försterei",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/1._FC_%EC%9A%B0%EB%8B%88%EC%98%A8_%EB%B2%A0%EB%A5%BC%EB%A6%B0"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "bundesliga:Mönchengladbach": {
+      "id": "bundesliga:Mönchengladbach",
+      "league": "bundesliga",
+      "name": "Mönchengladbach",
+      "displayNameKo": "보루시아 묀헨글라트바흐",
+      "cityKo": "묀헨글라트바흐",
+      "stadium": "Borussia-Park",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A3%A8%EC%8B%9C%EC%95%84_%EB%AC%80%ED%97%A8%EA%B8%80%EB%9D%BC%ED%8A%B8%EB%B0%94%ED%9D%90"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:Athletic Club": {
+      "id": "laliga:Athletic Club",
+      "league": "laliga",
+      "name": "Athletic Club",
+      "displayNameKo": "아틀레틱 클루브",
+      "cityKo": "빌바오",
+      "stadium": "San Mamés",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1898",
+          "title": "아틀레틱 클루브의 시작",
+          "detail": "빌바오를 중심으로 구단 역사가 시작됐다."
+        },
+        {
+          "year": "2023/24",
+          "title": "코파 델 레이 우승",
+          "detail": "오랜 기다림 끝에 스페인 국왕컵 정상에 올랐다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "코파 델 레이",
+          "season": "2023/24",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "laliga:Real Sociedad",
+          "derby": "바스크 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "텔모 사라",
+        "호세 앙헬 이리바르",
+        "이케르 무니아인"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B1_%ED%81%B4%EB%A3%A8%EB%B8%8C"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "laliga:Atlético de Madrid": {
+      "id": "laliga:Atlético de Madrid",
+      "league": "laliga",
+      "name": "Atlético de Madrid",
+      "displayNameKo": "아틀레티코 마드리드",
+      "cityKo": "마드리드",
+      "stadium": "Estadio Metropolitano",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1903",
+          "title": "아틀레티코 창단",
+          "detail": "마드리드의 축구 구단으로 출범했다."
+        },
+        {
+          "year": "2013/14",
+          "title": "라리가 우승",
+          "detail": "마지막 라운드에서 리그 우승을 확정했다."
+        },
+        {
+          "year": "2020/21",
+          "title": "라리가 정상 복귀",
+          "detail": "시메오네 체제에서 리그 우승을 차지했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "라리가",
+          "season": "2013/14",
+          "detail": ""
+        },
+        {
+          "competition": "라리가",
+          "season": "2020/21",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "laliga:Real Madrid",
+          "derby": "마드리드 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "페르난도 토레스",
+        "디에고 고딘",
+        "앙투안 그리즈만"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94_%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "laliga:CA Osasuna": {
+      "id": "laliga:CA Osasuna",
+      "league": "laliga",
+      "name": "CA Osasuna",
+      "displayNameKo": "CA 오사수나",
+      "cityKo": "팜플로나",
+      "stadium": "Estadio El Sadar",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/CA_%EC%98%A4%EC%82%AC%EC%88%98%EB%82%98"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:Celta": {
+      "id": "laliga:Celta",
+      "league": "laliga",
+      "name": "Celta",
+      "displayNameKo": "셀타 비고",
+      "cityKo": "비고",
+      "stadium": "Estadio de Balaídos",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%85%80%ED%83%80_%EB%B9%84%EA%B3%A0"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:Deportivo Alavés": {
+      "id": "laliga:Deportivo Alavés",
+      "league": "laliga",
+      "name": "Deportivo Alavés",
+      "displayNameKo": "데포르티보 알라베스",
+      "cityKo": "비토리아가스테이스",
+      "stadium": "Estadio Mendizorrotza",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8D%B0%ED%8F%AC%EB%A5%B4%ED%8B%B0%EB%B3%B4_%EC%95%8C%EB%9D%BC%EB%B2%A0%EC%8A%A4"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:Elche CF": {
+      "id": "laliga:Elche CF",
+      "league": "laliga",
+      "name": "Elche CF",
+      "displayNameKo": "엘체 CF",
+      "cityKo": "엘체",
+      "stadium": "Estadio Martínez Valero",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%97%98%EC%B2%B4_CF"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:FC Barcelona": {
+      "id": "laliga:FC Barcelona",
+      "league": "laliga",
+      "name": "FC Barcelona",
+      "displayNameKo": "FC 바르셀로나",
+      "cityKo": "바르셀로나",
+      "stadium": "Camp Nou",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1899",
+          "title": "FC 바르셀로나 창단",
+          "detail": "주안 감페르 등이 중심이 되어 구단을 창단했다."
+        },
+        {
+          "year": "1992",
+          "title": "첫 유러피언컵 우승",
+          "detail": "웸블리 결승전에서 유럽 챔피언에 올랐다."
+        },
+        {
+          "year": "2009",
+          "title": "6관왕 달성",
+          "detail": "한 해에 여섯 개의 주요 대회 타이틀을 획득했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1991/92",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2008/09",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "laliga:Real Madrid",
+          "derby": "엘 클라시코",
+          "description": ""
+        },
+        {
+          "clubKey": "laliga:RCD Espanyol de Barcelona",
+          "derby": "바르셀로나 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "리오넬 메시",
+        "차비 에르난데스",
+        "안드레스 이니에스타"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/FC_%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "laliga:Getafe CF": {
+      "id": "laliga:Getafe CF",
+      "league": "laliga",
+      "name": "Getafe CF",
+      "displayNameKo": "헤타페 CF",
+      "cityKo": "헤타페",
+      "stadium": "Coliseum",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%ED%97%A4%ED%83%80%ED%8E%98_CF"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:Levante UD": {
+      "id": "laliga:Levante UD",
+      "league": "laliga",
+      "name": "Levante UD",
+      "displayNameKo": "레반테 UD",
+      "cityKo": "발렌시아",
+      "stadium": "Estadi Ciutat de València",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EB%B0%98%ED%85%8C_UD"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:Málaga CF": {
+      "id": "laliga:Málaga CF",
+      "league": "laliga",
+      "name": "Málaga CF",
+      "displayNameKo": "말라가 CF",
+      "cityKo": "말라가",
+      "stadium": "Estadio La Rosaleda",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A7%90%EB%9D%BC%EA%B0%80_CF"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:R. Racing Club": {
+      "id": "laliga:R. Racing Club",
+      "league": "laliga",
+      "name": "R. Racing Club",
+      "displayNameKo": "라싱 산탄데르",
+      "cityKo": "산탄데르",
+      "stadium": "El Sardinero",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%8B%B1_%EC%82%B0%ED%83%84%EB%8D%B0%EB%A5%B4"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:RC Deportivo": {
+      "id": "laliga:RC Deportivo",
+      "league": "laliga",
+      "name": "RC Deportivo",
+      "displayNameKo": "데포르티보 라코루냐",
+      "cityKo": "라코루냐",
+      "stadium": "Estadio de Riazor",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%8D%B0%ED%8F%AC%EB%A5%B4%ED%8B%B0%EB%B3%B4_%EB%9D%BC%EC%BD%94%EB%A3%A8%EB%83%90"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:RCD Espanyol de Barcelona": {
+      "id": "laliga:RCD Espanyol de Barcelona",
+      "league": "laliga",
+      "name": "RCD Espanyol de Barcelona",
+      "displayNameKo": "RCD 에스파뇰",
+      "cityKo": "바르셀로나",
+      "stadium": "RCDE Stadium",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/RCD_%EC%97%90%EC%8A%A4%ED%8C%8C%EB%87%B0"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:Rayo Vallecano": {
+      "id": "laliga:Rayo Vallecano",
+      "league": "laliga",
+      "name": "Rayo Vallecano",
+      "displayNameKo": "라요 바예카노",
+      "cityKo": "마드리드",
+      "stadium": "Campo de Fútbol de Vallecas",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [],
+      "honours": [],
+      "rivalries": [],
+      "legends": [],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%9A%94_%EB%B0%94%EC%98%88%EC%B9%B4%EB%85%B8"
+        }
+      ],
+      "editorialStatus": "metadata-only"
+    },
+    "laliga:Real Betis": {
+      "id": "laliga:Real Betis",
+      "league": "laliga",
+      "name": "Real Betis",
+      "displayNameKo": "레알 베티스",
+      "cityKo": "세비야",
+      "stadium": "Estadio Benito Villamarín",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1907",
+          "title": "레알 베티스의 시작",
+          "detail": "세비야를 기반으로 구단이 창단됐다."
+        },
+        {
+          "year": "1934/35",
+          "title": "스페인 리그 우승",
+          "detail": "구단 역사상 중요한 리그 우승을 달성했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "스페인 최상위 리그",
+          "season": "1934/35",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "laliga:Sevilla FC",
+          "derby": "세비야 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "호아킨",
+        "라파엘 고르디요",
+        "루벤 카스트로"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EC%95%8C_%EB%B2%A0%ED%8B%B0%EC%8A%A4"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "laliga:Real Madrid": {
+      "id": "laliga:Real Madrid",
+      "league": "laliga",
+      "name": "Real Madrid",
+      "displayNameKo": "레알 마드리드",
+      "cityKo": "마드리드",
+      "stadium": "Estadio Santiago Bernabéu",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1902",
+          "title": "마드리드 FC 창단",
+          "detail": "스페인 수도 마드리드를 기반으로 구단이 출범했다."
+        },
+        {
+          "year": "1956–1960",
+          "title": "유러피언컵 5연패",
+          "detail": "유러피언컵 초창기 대회를 다섯 번 연속 제패했다."
+        },
+        {
+          "year": "2014",
+          "title": "라 데시마",
+          "detail": "통산 10번째 유럽 정상 등극을 달성했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "유러피언컵",
+          "season": "1956–1960",
+          "detail": "5회 연속 우승"
+        },
+        {
+          "competition": "UEFA 챔피언스리그",
+          "season": "2013/14",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "laliga:FC Barcelona",
+          "derby": "엘 클라시코",
+          "description": ""
+        },
+        {
+          "clubKey": "laliga:Atlético de Madrid",
+          "derby": "마드리드 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "알프레도 디 스테파노",
+        "이케르 카시야스",
+        "크리스티아누 호날두"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EC%95%8C_%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "laliga:Real Sociedad": {
+      "id": "laliga:Real Sociedad",
+      "league": "laliga",
+      "name": "Real Sociedad",
+      "displayNameKo": "레알 소시에다드",
+      "cityKo": "산세바스티안",
+      "stadium": "Anoeta",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1909",
+          "title": "구단 창단",
+          "detail": "산세바스티안을 대표하는 축구 구단으로 출범했다."
+        },
+        {
+          "year": "1980/81",
+          "title": "라리가 우승",
+          "detail": "스페인 최상위 리그 정상에 올랐다."
+        },
+        {
+          "year": "1981/82",
+          "title": "라리가 2연패",
+          "detail": "두 시즌 연속 리그 우승을 거뒀다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "라리가",
+          "season": "1980/81",
+          "detail": ""
+        },
+        {
+          "competition": "라리가",
+          "season": "1981/82",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "laliga:Athletic Club",
+          "derby": "바스크 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "샤비 알론소",
+        "미켈 오야르사발",
+        "안투안 그리즈만"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%A0%88%EC%95%8C_%EC%86%8C%EC%8B%9C%EC%97%90%EB%8B%A4%EB%93%9C"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "laliga:Sevilla FC": {
+      "id": "laliga:Sevilla FC",
+      "league": "laliga",
+      "name": "Sevilla FC",
+      "displayNameKo": "세비야 FC",
+      "cityKo": "세비야",
+      "stadium": "Estadio Ramón Sánchez-Pizjuán",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1890",
+          "title": "세비야 FC 창단",
+          "detail": "안달루시아 지역의 전통 있는 클럽으로 성장했다."
+        },
+        {
+          "year": "2005/06",
+          "title": "UEFA컵 우승",
+          "detail": "유럽 클럽대항전 정상에 올랐다."
+        },
+        {
+          "year": "2022/23",
+          "title": "유로파리그 우승",
+          "detail": "다시 한번 유로파리그 트로피를 차지했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA컵",
+          "season": "2005/06",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA 유로파리그",
+          "season": "2022/23",
+          "detail": ""
+        }
+      ],
+      "rivalries": [
+        {
+          "clubKey": "laliga:Real Betis",
+          "derby": "세비야 더비",
+          "description": ""
+        }
+      ],
+      "legends": [
+        "헤수스 나바스",
+        "호세 안토니오 레예스",
+        "이반 라키티치"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EC%84%B8%EB%B9%84%EC%95%BC_FC"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "laliga:Valencia CF": {
+      "id": "laliga:Valencia CF",
+      "league": "laliga",
+      "name": "Valencia CF",
+      "displayNameKo": "발렌시아 CF",
+      "cityKo": "발렌시아",
+      "stadium": "Estadio de Mestalla",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1919",
+          "title": "발렌시아 CF 창단",
+          "detail": "발렌시아 도시를 기반으로 구단이 출범했다."
+        },
+        {
+          "year": "2003/04",
+          "title": "리그·UEFA컵 우승",
+          "detail": "스페인 리그와 UEFA컵에서 동시에 우승했다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "라리가",
+          "season": "2003/04",
+          "detail": ""
+        },
+        {
+          "competition": "UEFA컵",
+          "season": "2003/04",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "다비드 비야",
+        "산티아고 카니사레스",
+        "다비드 실바"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84_CF"
+        }
+      ],
+      "editorialStatus": "draft"
+    },
+    "laliga:Villarreal CF": {
+      "id": "laliga:Villarreal CF",
+      "league": "laliga",
+      "name": "Villarreal CF",
+      "displayNameKo": "비야레알 CF",
+      "cityKo": "비야레알",
+      "stadium": "Estadio de la Cerámica",
+      "foundedYear": null,
+      "overviewKo": null,
+      "timeline": [
+        {
+          "year": "1923",
+          "title": "구단 창단",
+          "detail": "비야레알을 연고로 하는 구단으로 출발했다."
+        },
+        {
+          "year": "2020/21",
+          "title": "첫 유로파리그 우승",
+          "detail": "유로파리그 결승 승부차기에서 맨체스터 유나이티드를 꺾었다."
+        }
+      ],
+      "honours": [
+        {
+          "competition": "UEFA 유로파리그",
+          "season": "2020/21",
+          "detail": ""
+        }
+      ],
+      "rivalries": [],
+      "legends": [
+        "마르코스 세나",
+        "산티 카솔라",
+        "제라르 모레노"
+      ],
+      "sources": [
+        {
+          "label": "구단 역사 참고자료 · 한국어 위키백과",
+          "url": "https://ko.wikipedia.org/wiki/%EB%B9%84%EC%95%BC%EB%A0%88%EC%95%8C_CF"
+        }
+      ],
+      "editorialStatus": "draft"
+    }
+  }
+}
