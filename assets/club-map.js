@@ -43,8 +43,8 @@ function updateFavorite(club){
  try{
   root.localStorage.setItem(FAVORITES_KEY,JSON.stringify({version:1,teams:next}));
   state.followers=next;
-  $("clubMapStatus").textContent=present?"관심팀을 해제했습니다.":"MY CLUB에 저장했습니다. 같은 브라우저에서 유지됩니다.";
   renderFiltered({keepView:true});
+  $("clubMapStatus").textContent=present?"관심팀을 해제했습니다.":"MY CLUB에 저장했습니다. 같은 브라우저에서 유지됩니다.";
  }catch(e){
   state.followers=before;
   $("clubMapStatus").textContent="MY CLUB 저장에 실패했습니다. 기존 저장값을 유지합니다.";
@@ -194,7 +194,13 @@ function selectClub(club,focus){
  state.selectedId=club.id;showDetail(club);updateUrl();
  root.document.querySelectorAll(".map-club-row").forEach(row=>row.classList.toggle("is-selected",row.dataset.clubId===club.id));
  for(const [id,marker] of state.markers){const current=state.clubs.find(c=>c.id===id);if(current)marker.setIcon(markerIcon(current));}
- if(focus)focusClub(club);
+ if(focus){
+  focusClub(club);
+  if(root.matchMedia?.("(max-width: 790px)").matches){
+   const reduced=root.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+   $("clubMapCanvas").scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"});
+  }
+ }
  $("clubMapStatus").textContent=clubName(club)+" · "+(club.precision==="stadium-approx"?"경기장 근사 위치":"연고 도시 기준 위치");
 }
 function renderFiltered({keepView=false}={}){
@@ -205,7 +211,7 @@ function renderFiltered({keepView=false}={}){
  else{state.selectedId=null;$("clubMapDetail").hidden=true;}
  if(!keepView)focusDefault();
  updateUrl();
- if(!state.storageInvalid)$("clubMapStatus").textContent="표시 "+filtered.length+"개 구단 · 도시 기준 142개 / 경기장 근사 20개";
+ if(!state.storageInvalid)$("clubMapStatus").textContent="표시 "+filtered.length+"개 구단 · 도시 기준 "+filtered.filter(c=>c.precision==="city-approx").length+"개 / 경기장 근사 "+filtered.filter(c=>c.precision==="stadium-approx").length+"개";
 }
 function bindControls(){
  root.document.querySelectorAll("[data-map-country]").forEach(btn=>btn.addEventListener("click",()=>{
