@@ -170,13 +170,7 @@ section.block{padding:89px 0}
     </section>
     <section class="map-workspace" aria-label="구단 위치 및 목록">
      <aside class="map-sidebar" aria-label="구단 목록">
-      <div class="map-sidebar-top"><div><h2>구단 목록</h2><p id="clubMapListCount">구단을 불러오는 중</p></div><button type="button" id="clubMapReset" class="map-reset">초기화</button></div>
-      <div id="clubMapList" class="map-club-list" aria-live="polite"><p class="map-empty">구단 데이터를 확인하고 있습니다.</p></div>
-     </aside>
-     <div class="map-stage">
-      <div id="clubMapCanvas" class="map-canvas" role="region" aria-label="구단 연고지 지도"></div>
-      <div class="map-legend" aria-label="지도 범례"><span><i class="map-legend-dot first"></i>1부</span><span><i class="map-legend-dot second"></i>2부</span></div>
-      <div id="clubMapStatus" class="map-status" role="status" aria-live="polite">지도 데이터 로딩 중</div>
+      <div class="map-sidebar-top"><div><h2>구단 탐색</h2><p id="clubMapListCount">구단을 불러오는 중</p></div><button type="button" id="clubMapReset" class="map-reset">초기화</button></div>
       <article id="clubMapDetail" class="map-detail" hidden aria-label="선택한 구단">
        <button type="button" id="clubMapClose" class="map-detail-close" aria-label="구단 카드 닫기">×</button>
        <div class="map-detail-heading"><div class="map-detail-crest" id="clubMapDetailCrest"></div><div><p id="clubMapDetailLeague"></p><h3 id="clubMapDetailName"></h3><p id="clubMapDetailEn"></p></div></div>
@@ -184,6 +178,13 @@ section.block{padding:89px 0}
        <div class="map-detail-actions"><a id="clubMapProfile" class="map-detail-primary" href="leagues.html">구단 상세 보기</a><button id="clubMapFollow" type="button" class="map-detail-secondary" aria-pressed="false">MY CLUB에 저장</button></div>
        <p id="clubMapDetailNote" class="map-detail-note">지도에서 표시한 위치는 구단 연고지입니다.</p>
       </article>
+      <div id="clubMapList" class="map-club-list" aria-live="polite"><p class="map-empty">구단 데이터를 확인하고 있습니다.</p></div>
+     </aside>
+     <div class="map-stage">
+      <div id="clubMapCanvas" class="map-canvas" role="region" aria-label="구단 연고지 지도"></div>
+      <div class="map-legend" aria-label="지도 범례"><span><i class="map-legend-dot first"></i>1부</span><span><i class="map-legend-dot second"></i>2부</span></div>
+      <div id="clubMapStatus" class="map-status" role="status" aria-live="polite">지도 데이터 로딩 중</div>
+      
      </div>
     </section>
     <p class="map-footnote" id="clubMapDisclaimer">좌표 안내: 대부분의 마커는 도시 대표 지점을 표시하며 실제 홈구장 좌표가 아닙니다. 잉글랜드 1부 일부만 외부 자료 기반 경기장 근사 좌표입니다. 경기장 방문 시 구단 공식 안내를 확인하세요. 지도 © OpenStreetMap 기여자.</p>
