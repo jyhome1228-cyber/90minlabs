@@ -5,7 +5,7 @@
     { key: "predictions", label: "경기 전망", href: "index.html#predictions" },
     { key: "matches", label: "경기 일정", href: "index.html#matches" },
     { key: "leagues", label: "리그", href: "leagues.html" },
-    { key: "map", label: "구단 지도", href: "club-map.html" },
+    { key: "map", label: "구단 지도", href: "index.html#clubAtlas" },
     { key: "myclub", label: "MY CLUB", href: "mypage.html#myTeams" },
     { key: "columns", label: "칼럼", href: "index.html#columns" }
   ]);
@@ -16,7 +16,7 @@
   const brand = header.querySelector(".shell-brand");
   if (!navigation || !button) return;
   const mobile = window.matchMedia("(max-width: 900px)");
-  const hashPages = ["predictions", "matches", "columns", "write"];
+  const hashPages = ["predictions", "matches", "columns", "write", "clubAtlas"];
   const isIndex = header.dataset.active === "auto";
 
   const fallbackLinks = Array.from(navigation.querySelectorAll("a[data-nav-key]"));
@@ -166,7 +166,7 @@
 
   function refresh() {
     let active = header.dataset.active;
-    if (isIndex) { const page = location.hash.slice(1); active = page === "write" ? "columns" : (hashPages.includes(page) ? page : ""); }
+    if (isIndex) { const page = location.hash.slice(1); active = page === "write" ? "columns" : page === "clubAtlas" ? "map" : (hashPages.includes(page) ? page : ""); }
     if (location.pathname.endsWith("/mypage.html") && location.hash === "#myTeams") active = "myclub";
     links.forEach(link => {
       const current = link.dataset.navKey === active;
