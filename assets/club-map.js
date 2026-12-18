@@ -6,6 +6,8 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const FAVORITES_KEY="90minlabs.myteams.v1",FAVORITE_LIMIT=18;
+const teamCollator=new Intl.Collator("ko",{numeric:true,sensitivity:"base"});
+let searchTimer=0;
 const countryCenters={all:{center:[46.2,3.4],zoom:5},GB:{center:[53.0,-1.8],zoom:6},ES:{center:[40.5,-3.3],zoom:6},IT:{center:[42.5,12.6],zoom:6},DE:{center:[51.0,10.2],zoom:6}};
 const countries={GB:"잉글랜드",ES:"스페인",IT:"이탈리아",DE:"독일"};
 const params=new URLSearchParams(root.location.search);
@@ -75,14 +77,14 @@ function refreshControls(){
  $("clubMapFavoritesOnly").checked=state.favoritesOnly;
 }
 function filterClubs(){
- const q=simplify(state.query);
+ const q=simplify(state.query),order=new Map([...state.leagues.keys()].map((key,index)=>[key,index]));
  return state.clubs.filter(c=>{
   if(state.country!=="all"&&scopeCountry(c)!==state.country)return false;
   if(state.division!=="all"&&c.division!==state.division)return false;
   if(state.favoritesOnly&&!isFav(c))return false;
   if(!q)return true;
   return [c.name,c.nameKo,c.city,c.cityKo,c.stadium,leagueName(c)].some(v=>simplify(v).includes(q));
- });
+ }).sort((a,b)=>(order.get(a.league)??99)-(order.get(b.league)??99)||teamCollator.compare(clubName(a),clubName(b)));
 }
 function staticCrest(container,club,eager){
  container.replaceChildren();
@@ -99,6 +101,11 @@ function clubRow(club){
  const title=root.document.createElement("strong");title.textContent=clubName(club);
  const desc=root.document.createElement("small");desc.textContent=club.cityKo+" · "+leagueName(club);
  label.append(title,desc);
+ if(isFav(club)){
+  const star=root.document.createElement("span");star.className="map-favorite-indicator";
+  star.textContent="★";star.setAttribute("aria-label","MY CLUB에 등록한 구단");
+  label.append(star);
+ }
  const tier=root.document.createElement("span");tier.className="map-row-division"+(club.division===2?" is-second":"");tier.textContent=club.division+"부";
  button.append(crest,label,tier);
  button.addEventListener("click",()=>selectClub(club,true));
@@ -254,6 +261,11 @@ function appendCountryCounts(){
 function renderFiltered({keepView=false}={}){
  const filtered=filterClubs();refreshControls();renderList(filtered);updateMarkers(filtered);
  $("clubMapTotal").textContent=state.clubs.length.toLocaleString("ko-KR");
+ const first=filtered.filter(c=>c.division===1).length;
+ const second=filtered.length-first;
+ $("clubMapVisibleCount").textContent=filtered.length.toLocaleString("ko-KR");
+ $("clubMapDivisionSummary").textContent="1부 "+first+" · 2부 "+second;
+ $("clubMapFit").disabled=!state.map||!filtered.length;
  const chosen=state.clubs.find(c=>c.id===state.selectedId);
  if(chosen&&filtered.some(c=>c.id===chosen.id))showDetail(chosen);
  else{
@@ -264,7 +276,7 @@ function renderFiltered({keepView=false}={}){
  updateUrl();
  if(!state.storageInvalid){
   $("clubMapStatus").textContent=state.map
-   ?"표시 "+filtered.length+"개 구단 · 도시 "+filtered.filter(c=>c.precision==="city-approx").length+" / 경기장 근사 "+filtered.filter(c=>c.precision==="stadium-approx").length
+   ?"좌표 기준 · 연고 도시 "+filtered.filter(c=>c.precision==="city-approx").length+" / 경기장 근사 "+filtered.filter(c=>c.precision==="stadium-approx").length
    :"지도 연결이 제한되어 있습니다. 구단 목록과 검색은 이용할 수 있습니다.";
  }
 }
@@ -273,18 +285,45 @@ function bindControls(){
   state.country=btn.dataset.mapCountry;state.selectedId=null;renderFiltered();
  }));
  root.document.querySelectorAll("[data-map-division]").forEach(btn=>btn.addEventListener("click",()=>{
-  state.division=btn.dataset.mapDivision==="all"?"all":Number(btn.dataset.mapDivision);state.selectedId=null;renderFiltered({keepView:true});
+  state.division=btn.dataset.mapDivision==="all"?"all":Number(btn.dataset.mapDivision);state.selectedId=null;renderFiltered();
  }));
- $("clubMapSearch").addEventListener("input",event=>{
-  state.query=event.target.value.trim();state.selectedId=null;renderFiltered({keepView:true});
+ const search=$("clubMapSearch");
+ const applySearch=()=>{
+  clearTimeout(searchTimer);
+  const next=search.value.trim();
+  if(next===state.query)return;
+  state.query=next;state.selectedId=null;
+  renderFiltered();
+ };
+ search.addEventListener("input",event=>{
+  if(event.isComposing)return;
+  clearTimeout(searchTimer);
+  searchTimer=setTimeout(applySearch,130);
+ });
+ search.addEventListener("compositionend",()=>{
+  clearTimeout(searchTimer);
+  searchTimer=setTimeout(applySearch,0);
+ });
+ search.addEventListener("keydown",event=>{
+  if(event.isComposing)return;
+  if(event.key==="Escape"&&search.value){
+   event.preventDefault();clearTimeout(searchTimer);
+   search.value="";state.query="";state.selectedId=null;renderFiltered();
+  }else if(event.key==="Enter"){
+   event.preventDefault();applySearch();
+   const first=filterClubs()[0];
+   if(first)selectClub(first,true);
+  }
  });
  $("clubMapFavoritesOnly").addEventListener("change",event=>{
-  state.favoritesOnly=Boolean(event.target.checked);state.selectedId=null;renderFiltered({keepView:true});
+  state.favoritesOnly=Boolean(event.target.checked);state.selectedId=null;renderFiltered();
  });
  $("clubMapReset").addEventListener("click",()=>{
+  clearTimeout(searchTimer);
   state.country="all";state.division="all";state.query="";state.favoritesOnly=false;state.selectedId=null;
   $("clubMapSearch").value="";renderFiltered();
  });
+ $("clubMapFit").addEventListener("click",()=>focusDefault());
  $("clubMapClose").addEventListener("click",closeDetail);
  root.addEventListener("storage",event=>{if(event.key===FAVORITES_KEY){normalizeFollowed();renderFiltered({keepView:true});}});
  root.addEventListener("pageshow",()=>{if(state.ready){normalizeFollowed();renderFiltered({keepView:true});}});
