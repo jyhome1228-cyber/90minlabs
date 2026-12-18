@@ -325,7 +325,7 @@ function setCrest(url,name){
  const target=select("crest");target.replaceChildren();
  if(!url){const x=document.createElement("span");x.className="crest-fallback";x.textContent=name.slice(0,3).toUpperCase();target.append(x);return;}
  const img=document.createElement("img");img.src=url;img.alt=name+" 구단 엠블럼";
- img.addEventListener("error",()=>{setCrest("",name);if(currentLocalProfile?.badgeUrl===url)fallbackBadge(currentLocalProfile);},{once:true});target.append(img);
+ img.addEventListener("error",()=>{const svg=window.ClubLogos?.localUrl?.(name);if(svg&&url!==svg){setCrest(svg,name);return;}setCrest("",name);if(currentLocalProfile?.badgeUrl===url)fallbackBadge(currentLocalProfile);},{once:true});target.append(img);
 }
 function cleanBadgeName(s){return String(s||"").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g,"");}
 function badgeFilenameLooksRight(file,profile){
@@ -652,7 +652,7 @@ async function loadTeam(){
  select("crumbLeague").href="leagues.html?league="+encodeURIComponent(league);
  const compTeams=reg.uefaCompetitions?.[league]?.teams;
  summaryOf(teamName,compTeams?compTeams.map(c=>({name:c.team,league:c.league})):Object.values(reg.clubs||{}).filter(c=>c.league===league).map(c=>({name:c.name,league:c.league})));
- setCrest(window.ClubLogos?.localUrl?.(local.name)||local.badgeUrl||(local.crestId?"https://crests.football-data.org/"+local.crestId+".png":""),teamName);
+ setCrest(window.ClubLogos?.fastUrl?.(local.name)||window.ClubLogos?.localUrl?.(local.name)||local.badgeUrl||(local.crestId?"https://crests.football-data.org/"+local.crestId+".png":""),teamName);
  if(!local.badgeUrl)fallbackBadge(local);
  if(local.cityKo)show("location",[local.countryKo,local.cityKo].filter(Boolean).join(" · "));
  if(local.stadium){show("stadium",local.stadium);const loc=[local.stadium,local.cityKo].filter(Boolean).join(", ");select("maplink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(loc);select("maplink").hidden=false;}
