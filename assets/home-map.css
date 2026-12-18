@@ -99,3 +99,7 @@
 .home-map-section .map-results-bar{padding-top:9px;min-height:36px}
 .home-map-section .map-results-count{font-size:11px}
 .home-map-section .map-fit-button{min-height:30px}
+
+.home-map-section .map-club-crest{width:39px;height:39px;flex:0 0 39px}
+.home-map-section .map-club-crest img{max-width:36px;max-height:36px}
+.home-map-section .map-club-row{min-height:66px;gap:11px}
