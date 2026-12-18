@@ -9,9 +9,10 @@ const norm=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g
 const language=()=>root.NinetyMinI18n?.language==="en"?"en":"ko";
 const words=(ko,en)=>language()==="en"?en:ko;
 const kstMs=m=>{if(!/^([01]\\d|2[0-3]):[0-5]\\d$/.test(String(m.time||"")))return NaN;const value=Date.parse(String(m.date||"")+"T"+m.time+":00+09:00");return Number.isFinite(value)?value:NaN;};
-let clubs=[],calendar=[],selected=[],dirty=false,fetching=true,notifyEnabled=false,notice="",reminderTimer=0,browseLeague="epl";
-const BROWSE_LEAGUES={epl:"프리미어리그",laliga:"라리가",seriea:"세리에 A",bundesliga:"분데스리가"};
-const clubUrl=team=>"team.html?team="+encodeURIComponent(team.english)+"&league="+encodeURIComponent(team.league);
+let clubs=[],calendar=[],selected=[],dirty=false,fetching=true,notifyEnabled=false,notice="",reminderTimer=0,browseLeague="epl",browseDivision=1;
+const BROWSE_LEAGUES={epl:"프리미어리그",laliga:"라리가",seriea:"세리에 A",bundesliga:"분데스리가",championship:"챔피언십",laliga2:"라리가 2",serieb:"세리에 B",bundesliga2:"2. 분데스리가"};
+const SECOND_CODES={epl:"championship",laliga:"laliga2",seriea:"serieb",bundesliga:"bundesliga2"};
+const clubUrl=team=>team.division===2&&team.mapId?"club-map.html?club="+encodeURIComponent(team.mapId):"team.html?team="+encodeURIComponent(team.english)+"&league="+encodeURIComponent(team.league);
 const lookup=new Map();
 function keyFor(match,side){
  const league=match[side+"TeamLeague"]||match.league;
@@ -40,12 +41,18 @@ function write(){
  catch(e){updateNotice(words("저장 공간에 기록할 수 없습니다.","Unable to save your teams locally."));return false;}
 }
 function displayName(key){return lookup.get(key)?.display||String(key).split(":").slice(1).join(":");}
-function buildOptions(profiles,fixtures){
+function buildOptions(profiles,fixtures,catalog){
  const map=new Map(),profilesMap=profiles?.clubs||{};
  for(const [key,value] of Object.entries(profilesMap)){
   if(!value||!value.name)continue;
   const entry={key,display:value.wikiKo||value.name,english:value.name,league:value.league||key.split(":")[0],search:value.searchName||value.name,crestId:value.crestId||null};
   map.set(key,entry);
+ }
+ // Stable map IDs preserve the link for second-division clubs without a full team.html profile.
+ for(const item of catalog?.clubs||[]){
+  if(!item?.legacyKey||!item.name||!item.league)continue;
+  const prev=map.get(item.legacyKey);
+  map.set(item.legacyKey,{key:item.legacyKey,display:item.nameKo||prev?.display||item.name,english:item.name,league:item.league,search:item.name,crestId:prev?.crestId||item.crestId||null,division:item.division,mapId:item.id});
  }
  // Also include Championship teams and other scheduled clubs not in profile metadata.
  for(const m of fixtures){
@@ -115,11 +122,13 @@ function refreshSearch(){
 function refreshBrowse(){
  const area=$("myTeamBrowse");if(!area)return;
  area.replaceChildren();
- const items=clubs.filter(c=>c.league===browseLeague);
+ const effectiveLeague=browseDivision===2?SECOND_CODES[browseLeague]:browseLeague;
+ const items=clubs.filter(c=>c.league===effectiveLeague);
  const counter=$("myTeamBrowseCount");
- if($("myTeamBrowseTitle"))$("myTeamBrowseTitle").textContent=words(BROWSE_LEAGUES[browseLeague],{epl:"Premier League",laliga:"La Liga",seriea:"Serie A",bundesliga:"Bundesliga"}[browseLeague]);
+ if($("myTeamBrowseTitle"))$("myTeamBrowseTitle").textContent=BROWSE_LEAGUES[effectiveLeague]||effectiveLeague;
  if(counter)counter.textContent=items.length?items.length+words("개 구단"," clubs"):words("구단 정보 확인 중","Loading clubs");
  document.querySelectorAll("[data-myteam-league]").forEach(tab=>tab.setAttribute("aria-selected",String(tab.dataset.myteamLeague===browseLeague)));
+ document.querySelectorAll("[data-myteam-division]").forEach(tab=>tab.setAttribute("aria-pressed",String(Number(tab.dataset.myteamDivision)===browseDivision)));
  if(!items.length){area.append(el("p","myteam-empty",words("해당 리그의 구단 목록을 불러오지 못했습니다.","Club list unavailable.")));return;}
  for(const team of items){
   const club=el("article","myteam-browse-club");
@@ -221,6 +230,7 @@ async function start(){
  parseSaved();notifyButton();
  $("myTeamSearch").addEventListener("input",refreshSearch);
  document.querySelectorAll("[data-myteam-league]").forEach(tab=>tab.addEventListener("click",()=>{browseLeague=tab.dataset.myteamLeague;refreshBrowse();}));
+ document.querySelectorAll("[data-myteam-division]").forEach(tab=>tab.addEventListener("click",()=>{browseDivision=Number(tab.dataset.myteamDivision);refreshBrowse();}));
  $("myTeamCalendar").addEventListener("click",exportCalendar);
  $("myTeamNotify").addEventListener("click",toggleNotify);
  $("myTeamStatus").textContent=notice||words("관심 구단은 이 브라우저에만 저장됩니다.","Team picks are stored only in this browser.");
@@ -232,11 +242,11 @@ async function start(){
    if(root.NinetyMinData)return root.NinetyMinData.get(path);
    const response=await fetch("./"+path,{cache:"no-cache"});if(!response.ok)throw Error(path+" "+response.status);return response.json();
   };
-  const profile=await get("data/team-profiles.json");
-  buildOptions(profile,[]);refreshSelected();refreshSearch();refreshBrowse();
+  const [profile,clubMap]=await Promise.all([get("data/team-profiles.json"),get("data/club-map.json").catch(()=>null)]);
+  buildOptions(profile,[],clubMap);refreshSelected();refreshSearch();refreshBrowse();
   const fixtures=await get("data/match-calendar.json");
   if(!Array.isArray(fixtures.matches))throw Error("Invalid match calendar");
-  calendar=fixtures.matches;buildOptions(profile,calendar);fetching=false;
+  calendar=fixtures.matches;buildOptions(profile,calendar,clubMap);fetching=false;
   refreshSelected();refreshSearch();refreshFixtures();refreshBrowse();
   reminderTimer=setInterval(checkReminders,60000);
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkReminders();});
