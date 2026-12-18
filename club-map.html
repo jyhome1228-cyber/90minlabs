@@ -85,10 +85,34 @@
    <div class="map-detail-actions"><a id="clubMapProfile" class="map-detail-primary" href="leagues.html">구단 상세 보기</a><button id="clubMapFollow" type="button" class="map-detail-secondary" aria-pressed="false">MY CLUB에 저장</button></div>
    <p id="clubMapDetailNote" class="map-detail-note">지도에서 표시한 위치는 구단 연고지입니다.</p>
   </article>
+      <div class="atlas-progress" id="clubMapProgress" aria-label="구단 탐색 단계">
+       <span class="is-active" data-map-step="country">국가</span><span aria-hidden="true">›</span><span data-map-step="city">도시</span><span aria-hidden="true">›</span><span data-map-step="club">구단</span>
+      </div>
+      <div class="atlas-guide" id="clubMapGuide">
+       <strong>먼저 지도를 선택하세요.</strong>
+       <p>잉글랜드·스페인·이탈리아·독일 4개국 중 하나에 마우스를 올리면 도시가 나타납니다.</p>
+       <p class="atlas-guide-caption">도시를 선택하면 해당 연고 구단을 확인할 수 있습니다.</p>
+      </div>
+      <div class="atlas-breadcrumb" id="clubMapBreadcrumb" hidden>
+       <button type="button" id="clubMapBack">‹ 돌아가기</button>
+       <span id="clubMapBreadcrumbTitle"></span>
+      </div>
+      <div class="atlas-city-list" id="clubMapCityList" hidden aria-live="polite"></div>
       <div id="clubMapList" class="map-club-list" aria-live="polite"><p class="map-empty">구단 데이터를 확인하고 있습니다.</p></div>
  </aside>
  <div class="map-stage">
   <div id="clubMapCanvas" class="map-canvas" role="region" aria-label="구단 연고지 지도"></div>
+  <div class="atlas-country-chooser" id="clubMapCountryChooser" role="group" aria-label="지도로 탐색할 국가 선택">
+   <p class="atlas-chooser-kicker">FOUR LEAGUES · 2026/27</p>
+   <h3>어느 리그부터 살펴볼까요?</h3>
+   <div class="atlas-country-grid">
+    <button type="button" data-map-entry-country="GB" aria-label="잉글랜드 1부·2부 도시 살펴보기"><span>ENGLAND</span><strong>잉글랜드</strong><em>44 CLUBS</em></button>
+    <button type="button" data-map-entry-country="ES" aria-label="스페인 1부·2부 도시 살펴보기"><span>SPAIN</span><strong>스페인</strong><em>42 CLUBS</em></button>
+    <button type="button" data-map-entry-country="IT" aria-label="이탈리아 1부·2부 도시 살펴보기"><span>ITALY</span><strong>이탈리아</strong><em>40 CLUBS</em></button>
+    <button type="button" data-map-entry-country="DE" aria-label="독일 1부·2부 도시 살펴보기"><span>GERMANY</span><strong>독일</strong><em>36 CLUBS</em></button>
+   </div>
+   <p class="atlas-chooser-hint">마우스를 올리거나 선택하면 연고 도시가 표시됩니다.</p>
+  </div>
   <div class="map-legend" aria-label="지도 범례"><span><i class="map-legend-dot first"></i>1부</span><span><i class="map-legend-dot second"></i>2부</span></div>
   <div id="clubMapStatus" class="map-status" role="status" aria-live="polite">지도 데이터 로딩 중</div>
   
