@@ -16,7 +16,7 @@ const state={country:countryCenters[params.get("country")]?params.get("country")
  division:["1","2"].includes(params.get("division"))?Number(params.get("division")):"all",
  cityKey:params.get("city")||null,
  query:"",favoritesOnly:params.get("favorites")==="1",clubs:[],leagues:new Map(),selectedId:params.get("club")||null,
- map:null,markerLayer:null,tileLayer:null,geoLayer:null,countryLayer:null,markers:new Map(),followers:[],storageInvalid:false,ready:false,loading:false};
+ map:null,markerLayer:null,tileLayer:null,geoLayer:null,countryLayer:null,countryLabels:null,markers:new Map(),followers:[],storageInvalid:false,ready:false,loading:false};
 const simplify=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
 const usableCoord=club=>Number.isFinite(club.lat)&&Number.isFinite(club.lng)&&Math.abs(club.lat)<=90&&Math.abs(club.lng)<=180;
 const clubName=club=>club?.nameKo||club?.name||"";
@@ -283,7 +283,61 @@ function loadLocalGeoOutline(){
    style:()=>({color:"#a6b4bf",weight:1.15,opacity:.85,fillColor:"#e6eaec",fillOpacity:.83})
   }).addTo(state.map);
   setGeoDetail(Boolean(state.tileLayer?._loadedCount));
+  createCountryHotspots(data);
  }).catch(()=>{});
+}
+function updateCountryHotspots(){
+ if(!state.map)return;
+ const visible=currentStep()==="country";
+ for(const layer of [state.countryLayer,state.countryLabels]){
+  if(!layer)continue;
+  const displayed=state.map.hasLayer(layer);
+  if(visible&&!displayed)state.map.addLayer(layer);
+  if(!visible&&displayed)state.map.removeLayer(layer);
+ }
+}
+function createCountryHotspots(data){
+ if(!state.map||!root.L?.geoJSON)return;
+ const nationCodes=Object.fromEntries(Object.entries(nationNames).map(([code,name])=>[name,code]));
+ const features=data.features.filter(feature=>Boolean(nationCodes[feature.properties?.name]));
+ const layerStyle=()=>({color:"#7a8994",weight:1.5,opacity:.8,fillColor:"#8595a0",fillOpacity:.14});
+ state.map.createPane("atlas-country-hit");
+ const pane=state.map.getPane("atlas-country-hit");pane.style.zIndex="440";pane.style.pointerEvents="auto";
+ state.countryLayer=root.L.geoJSON({type:"FeatureCollection",features},{
+  pane:"atlas-country-hit",interactive:true,style:layerStyle,
+  onEachFeature:(feature,geo)=>{
+   const code=nationCodes[feature.properties.name];
+   geo.on("mouseover",()=>{
+    if(currentStep()!=="country")return;
+    geo.setStyle({color:"#2b343c",weight:2,fillColor:"#65727e",fillOpacity:.37});
+    scheduleCountryHover(code);
+   });
+   geo.on("mouseout",()=>{cancelCountryHover();geo.setStyle(layerStyle());});
+   geo.on("click",event=>{
+    root.L.DomEvent?.stopPropagation?.(event);
+    selectCountry(code);
+   });
+   geo.bindTooltip(countries[code]+" · "+state.clubs.filter(c=>scopeCountry(c)===code).length+"개 구단",{
+    sticky:true,direction:"top",className:"atlas-nation-tooltip",opacity:.98
+   });
+  }
+ });
+ const markerLocations={GB:[53.5,-2.7],ES:[40.3,-4.6],IT:[42.8,12.4],DE:[51.2,10.3]};
+ state.countryLabels=root.L.layerGroup();
+ for(const [code,latlng] of Object.entries(markerLocations)){
+  const count=state.clubs.filter(c=>scopeCountry(c)===code).length;
+  const icon=root.L.divIcon({
+   className:"atlas-nation-shell",
+   html:'<span class="atlas-nation-label"><strong>'+countries[code]+'</strong><small>'+count+' CLUBS</small></span>',
+   iconSize:[116,58],iconAnchor:[58,29]
+  });
+  const marker=root.L.marker(latlng,{icon,keyboard:true,title:countries[code]+" 도시 선택"});
+  marker.on("mouseover",()=>scheduleCountryHover(code));
+  marker.on("mouseout",cancelCountryHover);
+  marker.on("click",()=>selectCountry(code));
+  state.countryLabels.addLayer(marker);
+ }
+ updateCountryHotspots();
 }
 function createMap(){
  if(!root.L){$("clubMapStatus").textContent="지도 라이브러리를 불러오지 못했습니다. 왼쪽 구단 목록을 이용할 수 있습니다.";return;}
