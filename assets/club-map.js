@@ -132,9 +132,9 @@ function selectCity(key){
   root.requestAnimationFrame?.(()=>$("clubMapSidebar")?.scrollIntoView?.({behavior:"smooth",block:"nearest"}));
  }
 }
-function scheduleCountryHover(country){
+function scheduleCountryHover(country,allowSwitch=false){
  if(!countries[country]||state.country===country)return;
- if(state.country!=="all")return;
+ if(state.country!=="all"&&!allowSwitch)return;
  clearTimeout(countryHoverTimer);
  countryHoverTimer=setTimeout(()=>selectCountry(country),170);
 }
@@ -200,6 +200,8 @@ function updateExploreUI(filtered){
  const step=currentStep(),city=state.cityKey?cityGroups(filterClubs()).find(x=>x.key===state.cityKey):null;
  const chooser=$("clubMapCountryChooser");
  chooser.hidden=step!=="country";
+ const legend=root.document.querySelector(".map-legend");
+ if(legend)legend.hidden=step!=="club";
  const filters=root.document.querySelector(".map-controls .map-filter-row");
  if(filters)filters.hidden=step==="country";
  $("clubMapGuide").hidden=step!=="country";
@@ -545,7 +547,7 @@ function bindControls(){
    }else selectCountry(country);
   });
   if(country!=="all"){
-   btn.addEventListener("mouseenter",()=>scheduleCountryHover(country));
+   btn.addEventListener("mouseenter",()=>scheduleCountryHover(country,true));
    btn.addEventListener("mouseleave",cancelCountryHover);
   }
  });
