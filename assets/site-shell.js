@@ -5,6 +5,7 @@
     { key: "predictions", label: "경기 전망", href: "index.html#predictions" },
     { key: "matches", label: "경기 일정", href: "index.html#matches" },
     { key: "leagues", label: "리그", href: "leagues.html" },
+    { key: "map", label: "구단 지도", href: "club-map.html" },
     { key: "myclub", label: "MY CLUB", href: "mypage.html#myTeams" },
     { key: "columns", label: "칼럼", href: "index.html#columns" }
   ]);
