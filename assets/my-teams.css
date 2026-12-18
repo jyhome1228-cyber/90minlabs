@@ -52,3 +52,33 @@
 
 /* Keep the section title visible below the sticky header when opening #myTeams. */
 .myteam-section{scroll-margin-top:112px}
+
+/* 2026-12-18: MY CLUB four-league browser, with quiet editorial hierarchy */
+.myteam-leagues{display:flex;gap:26px;align-items:center;overflow-x:auto;border-bottom:1px solid #e5e5e5;margin:8px 0 20px;scrollbar-width:thin}
+.myteam-leagues button{flex:0 0 auto;background:transparent;border:0;border-bottom:2px solid transparent;padding:13px 1px 14px;color:#888;font-size:13px;font-weight:650;cursor:pointer;white-space:nowrap}
+.myteam-leagues button[aria-selected="true"]{color:#222;border-bottom-color:#222}
+.myteam-leagues button:hover{color:#222}
+.myteam-browse-heading{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:0 0 12px}
+.myteam-browse-heading strong{font-size:14px;font-weight:650}
+.myteam-browse-heading span{font-size:12px;color:#858585}
+.myteam-browse{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;margin:0 0 26px}
+.myteam-browse-club{display:flex;align-items:center;gap:10px;border-top:1px solid #ececec;min-width:0;min-height:66px;padding:11px 0}
+.myteam-browse-crest{flex:0 0 32px;width:32px;height:32px;display:flex;align-items:center;justify-content:center;color:#999;font-size:10px;font-weight:700}
+.myteam-browse-crest img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+.myteam-browse-link{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-size:12.5px;font-weight:600;line-height:1.55;color:#333;text-decoration:none}
+.myteam-browse-link:hover{text-decoration:underline;text-underline-offset:3px}
+.myteam-browse-toggle{flex:0 0 auto;border:1px solid #ddd;background:#fff;color:#555;padding:5px 7px;font-size:11px;line-height:1.4;min-width:42px;min-height:31px;cursor:pointer}
+.myteam-browse-toggle[aria-pressed="true"]{background:#252525;border-color:#252525;color:#fff}
+.myteam-browse-toggle:active{transform:translateY(1px)}
+.myteam-browse-toggle:focus-visible,.myteam-leagues button:focus-visible,.myteam-browse-link:focus-visible{outline:2px solid #444;outline-offset:3px}
+.myteam-chip-name{color:inherit;text-decoration:none}
+.myteam-chip-name:hover{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:1100px){.myteam-browse{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:800px){.myteam-browse{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){
+ .myteam-leagues{gap:19px}
+ .myteam-browse{grid-template-columns:1fr;gap:0}
+ .myteam-browse-club{min-height:61px}
+ .myteam-browse-crest{flex-basis:35px;width:35px;height:35px}
+ .myteam-browse-link{font-size:13px}
+}
