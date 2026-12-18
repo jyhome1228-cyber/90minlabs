@@ -6,7 +6,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const FAVORITES_KEY="90minlabs.myteams.v1",FAVORITE_LIMIT=18;
-const countryCenters={all:{center:[48.9,7.1],zoom:5},GB:{center:[53.0,-1.8],zoom:6},ES:{center:[40.5,-3.3],zoom:6},IT:{center:[42.5,12.6],zoom:6},DE:{center:[51.0,10.2],zoom:6}};
+const countryCenters={all:{center:[46.2,3.4],zoom:5},GB:{center:[53.0,-1.8],zoom:6},ES:{center:[40.5,-3.3],zoom:6},IT:{center:[42.5,12.6],zoom:6},DE:{center:[51.0,10.2],zoom:6}};
 const countries={GB:"잉글랜드",ES:"스페인",IT:"이탈리아",DE:"독일"};
 const params=new URLSearchParams(root.location.search);
 const state={country:countryCenters[params.get("country")]?params.get("country"):"all",
@@ -152,6 +152,18 @@ function updateMarkers(filtered){
 }
 function focusDefault(){
  if(!state.map)return;
+ const filtered=filterClubs().filter(usableCoord);
+ // Canarias are plotted at their real latitude, but excluding those two outliers
+ // from the initial overview makes the four mainland leagues legible. Selecting
+ // a club in the list always pans to its actual recorded point.
+ const visible=filtered.filter(c=>!(scopeCountry(c)==="ES"&&c.lat<33));
+ const frame=visible.length?visible:filtered;
+ if(frame.length>=2&&root.L?.latLngBounds){
+  const bounds=root.L.latLngBounds(frame.map(c=>[c.lat,c.lng]));
+  state.map.fitBounds(bounds,{padding:[35,35],maxZoom:state.country==="all"?5:7,animate:false});
+  return;
+ }
+ if(frame.length===1){state.map.setView([frame[0].lat,frame[0].lng],8,{animate:false});return;}
  const target=countryCenters[state.country];
  state.map.setView(target.center,target.zoom,{animate:false});
 }
@@ -178,7 +190,10 @@ function showDetail(club){
  staticCrest($("clubMapDetailCrest"),club,true);
  const href=profileUrl(club),link=$("clubMapProfile");
  if(href){link.href=href;link.classList.remove("is-disabled");link.removeAttribute("aria-disabled");link.textContent="구단 상세 보기";}
- else{link.removeAttribute("href");link.classList.add("is-disabled");link.setAttribute("aria-disabled","true");link.textContent="구단 상세 준비 중";}
+ else if($("clubAtlas")){
+  link.href="club-map.html?club="+encodeURIComponent(club.id);
+  link.classList.remove("is-disabled");link.removeAttribute("aria-disabled");link.textContent="지도에서 크게 보기";
+ }else{link.removeAttribute("href");link.classList.add("is-disabled");link.setAttribute("aria-disabled","true");link.textContent="구단 상세 준비 중";}
  const follow=$("clubMapFollow"),active=isFav(club);
  follow.textContent=active?"MY CLUB 저장됨":"MY CLUB에 저장";
  follow.setAttribute("aria-pressed",String(active));
@@ -203,6 +218,15 @@ function selectClub(club,focus){
  }
  $("clubMapStatus").textContent=clubName(club)+" · "+(club.precision==="stadium-approx"?"경기장 근사 위치":"연고 도시 기준 위치");
 }
+function appendCountryCounts(){
+ for(const button of root.document.querySelectorAll("[data-map-country]")){
+  if(button.querySelector(".map-tab-count"))continue;
+  const country=button.dataset.mapCountry;
+  const n=state.clubs.filter(c=>country==="all"||scopeCountry(c)===country).length;
+  const small=root.document.createElement("small");small.className="map-tab-count";small.textContent=n;
+  small.setAttribute("aria-hidden","true");button.append(small);
+ }
+}
 function renderFiltered({keepView=false}={}){
  const filtered=filterClubs();refreshControls();renderList(filtered);updateMarkers(filtered);
  $("clubMapTotal").textContent=state.clubs.length.toLocaleString("ko-KR");
@@ -211,7 +235,11 @@ function renderFiltered({keepView=false}={}){
  else{state.selectedId=null;$("clubMapDetail").hidden=true;}
  if(!keepView)focusDefault();
  updateUrl();
- if(!state.storageInvalid)$("clubMapStatus").textContent="표시 "+filtered.length+"개 구단 · 도시 기준 "+filtered.filter(c=>c.precision==="city-approx").length+"개 / 경기장 근사 "+filtered.filter(c=>c.precision==="stadium-approx").length+"개";
+ if(!state.storageInvalid){
+  $("clubMapStatus").textContent=state.map
+   ?"표시 "+filtered.length+"개 구단 · 도시 "+filtered.filter(c=>c.precision==="city-approx").length+" / 경기장 근사 "+filtered.filter(c=>c.precision==="stadium-approx").length
+   :"지도 연결이 제한되어 있습니다. 구단 목록과 검색은 이용할 수 있습니다.";
+ }
 }
 function bindControls(){
  root.document.querySelectorAll("[data-map-country]").forEach(btn=>btn.addEventListener("click",()=>{
@@ -255,7 +283,7 @@ async function start(){
    state.division="all";
    state.favoritesOnly=false;
   }
-  state.ready=true;createMap();renderFiltered();
+  state.ready=true;appendCountryCounts();createMap();renderFiltered();
   if(chosen)selectClub(chosen,true);
   $("clubMapDisclaimer").textContent=data.accuracyNoteKo+" 지도 © OpenStreetMap 기여자.";
  }catch(e){
@@ -264,5 +292,19 @@ async function start(){
   const p=root.document.createElement("p");p.className="map-empty";p.textContent="구단 위치 데이터를 불러오지 못했습니다."; $("clubMapList").append(p);
  }
 }
-if(root.document.readyState==="loading")root.document.addEventListener("DOMContentLoaded",start,{once:true});else start();
+let started=false;
+function startWhenVisible(){
+ if(started||!$("clubMapCanvas"))return;
+ // index.html contains several hash-routed views. Never create Leaflet on
+ // a display:none section: it would initialize with a zero-sized viewport.
+ if($("clubMapCanvas").closest(".view.hidden"))return;
+ started=true;start();
+}
+function onHomeVisible(){
+ if(!started){startWhenVisible();return;}
+ if(state.map)root.requestAnimationFrame?.(()=>state.map.invalidateSize({pan:false}));
+}
+root.document.addEventListener("ninetymin:home:visible",onHomeVisible);
+if(root.document.readyState==="loading")root.document.addEventListener("DOMContentLoaded",startWhenVisible,{once:true});
+else startWhenVisible();
 })(window);
