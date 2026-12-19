@@ -602,3 +602,8 @@ body.club-map-route{margin:0;background:#fff;color:var(--map-ink);font-family:Pr
 @media(prefers-reduced-motion:reduce){
  .map-workspace .map-stage .leaflet-interactive,.atlas-country-target,.atlas-city-target{transition:none!important}
 }
+
+/* Keep skip navigation keyboard-accessible without a visible stray link. */
+body.club-map-route .skip-link:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+body.club-map-route .skip-link:focus{position:fixed;z-index:1000;top:8px;left:8px;color:#fff;background:#183b4d;padding:10px 14px}
+.map-workspace .map-canvas{scroll-margin-top:var(--site-header-height,80px)}

@@ -32,6 +32,8 @@ test('close-zoom markers show club badges, not only generic circles',()=>{
  assert.match(js,/const crestUrl=root\.ClubLogos\?\.fastUrl/);
  assert.match(js,/zoom>=9/);
  assert.match(js,/classes\.push\("has-crest"\)/);
+ assert.match(js,/function revealCityClubs\(\)/);
+ assert.match(js,/parent\.spiderfy/);
  assert.match(css,/\.map-pin\.has-crest img\{/);
  assert.match(css,/\.atlas-city-target\{/);
 });

@@ -126,13 +126,15 @@ function selectCity(key){
  if(!found)return;
  state.cityKey=key;clearSelection();renderFiltered({keepView:true});
  if(state.map){
-  const target=[found.lat,found.lng],current=state.map.getZoom();
+  const target=[found.lat,found.lng],zoom=8.75;
   state.map.stop();
-  if(reducedMotion())state.map.setView(target,Math.max(current,10),{animate:false});
-  else state.map.flyTo(target,Math.max(current,10),{duration:.65});
+  const reveal=()=>{if(state.cityKey!==key||currentStep()!=="club")return;revealCityClubs();};
+  state.map.once("moveend",reveal);
+  if(reducedMotion())state.map.setView(target,zoom,{animate:false});
+  else state.map.flyTo(target,zoom,{duration:.65});
  }
  if(root.matchMedia?.("(max-width: 790px)").matches){
-  root.requestAnimationFrame?.(()=>$("clubMapSidebar")?.scrollIntoView?.({behavior:"smooth",block:"nearest"}));
+  root.requestAnimationFrame?.(()=>$("clubMapCanvas")?.scrollIntoView?.({behavior:reducedMotion()?"auto":"smooth",block:"start"}));
  }
 }
 function backExplore(){
@@ -253,7 +255,7 @@ function markerIcon(club){
  const classes=["map-pin",club.division===2?"is-second":"",isFav(club)?"is-favorite":"",state.selectedId===club.id?"is-current":""].filter(Boolean);
  const zoom=state.map?.getZoom?.()||5;
  const crestUrl=root.ClubLogos?.fastUrl?.(club.name)||root.ClubLogos?.localUrl?.(club.name);
- const withCrest=zoom>=9&&typeof crestUrl==="string"&&/^assets\/club-crests(?:-96)?\/[a-z0-9-]+\.(?:svg|webp)$/.test(crestUrl);
+ const withCrest=(zoom>=9||currentStep()==="club")&&typeof crestUrl==="string"&&/^assets\/club-crests(?:-96)?\/[a-z0-9-]+\.(?:svg|webp)$/.test(crestUrl);
  if(withCrest){
   classes.push("has-crest");
   return root.L.divIcon({className:"club-pin-shell",html:'<span class="'+classes.join(" ")+'"><img src="'+crestUrl+'" loading="lazy" decoding="async" alt=""></span>',iconSize:[30,30],iconAnchor:[15,15]});
@@ -361,7 +363,7 @@ function createMap(){
   state.map.attributionControl.addAttribution("Natural Earth");
   state.map.on("click",()=>{closeDetail();});
   state.markerLayer=root.L.markerClusterGroup?root.L.markerClusterGroup({
-   showCoverageOnHover:false,spiderfyOnMaxZoom:true,maxClusterRadius:zoom=>currentStep()==="city"?28:42,disableClusteringAtZoom:12,
+   showCoverageOnHover:false,spiderfyOnMaxZoom:true,animate:false,spiderfyDistanceMultiplier:1.65,maxClusterRadius:zoom=>currentStep()==="city"?28:42,disableClusteringAtZoom:12,
    iconCreateFunction:clusterIcon,removeOutsideVisibleBounds:true,chunkedLoading:true
   }):root.L.layerGroup();
   state.map.addLayer(state.markerLayer);
@@ -369,6 +371,17 @@ function createMap(){
   state.map.whenReady(()=>{root.requestAnimationFrame?.(()=>state.map.invalidateSize({pan:false}));});
   loadLocalGeoOutline();
  }catch(e){workspace().dataset.mapReady="fallback";$("clubMapStatus").textContent="지도 표시를 완료하지 못했습니다. 구단 목록은 이용할 수 있습니다.";state.map=null;}
+}
+// Open the overlapping city-center markers as real, labeled club choices.
+function revealCityClubs(){
+ const layer=state.markerLayer;
+ if(!layer?.getVisibleParent)return;
+ const groups=new Set();
+ for(const marker of state.markers.values()){
+  const parent=layer.getVisibleParent(marker);
+  if(parent&&parent!==marker&&typeof parent.spiderfy==="function")groups.add(parent);
+ }
+ if(groups.size===1)[...groups][0].spiderfy();
 }
 function updateVisibleMarkerIcons(){
  for(const [id,marker] of state.markers){
@@ -421,7 +434,7 @@ function focusDefault(animate=false){
  const filtered=filterClubs().filter(usableCoord);
  if(state.cityKey){
   const city=cityGroups(filtered).find(x=>x.key===state.cityKey);
-  if(city){set([city.lat,city.lng],10);return;}
+  if(city){set([city.lat,city.lng],8.75);return;}
  }
  const visible=filtered.filter(c=>!(scopeCountry(c)==="ES"&&c.lat<33));
  const frame=visible.length?visible:filtered;
