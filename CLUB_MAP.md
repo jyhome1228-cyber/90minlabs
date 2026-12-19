@@ -36,10 +36,9 @@ For future seasons: treat `id` (country + normalized club name) as a planned sta
 ## Infrastructure and license
 
 - Leaflet v1.9.4: https://leafletjs.com/examples-v1/quick-start/
-- OpenStreetMap tiles: https://tile.openstreetmap.org/{z}/{x}/{y}.png and visible attribution on map.
-- Review tile usage obligations before scaling traffic: https://operations.osmfoundation.org/policies/tiles/ (no bulk tile prefetching, visible attribution, normal browser referrer, honor caching).
+- Local Natural Earth country boundaries: `data/europe-base.geojson`. No raster tile requests. First view is a full-viewport country selector; hovering previews the league and clicking animates to the cities.
 - Leaflet.markercluster v1.5.3: loaded from unpkg. If it fails, the app uses Leaflet's basic layer group.
-- When Leaflet or tiles fail, the club list stays accessible.
+- When Leaflet or local geography fails, the club list stays accessible.
 
 ## QA
 
@@ -50,4 +49,4 @@ node --test tests/club-map.test.cjs tests/site-layout.test.cjs tests/club-archiv
 node --test tests/*.test.cjs
 ```
 
-The repository Quality Gate checks JavaScript syntax and regression suites. Browser visual QA, map tiles and external crest-CDN success require separate deployment/network checks.
+The repository Quality Gate checks JavaScript syntax and regression suites. Browser visual QA and external crest-CDN success require separate deployment/network checks.

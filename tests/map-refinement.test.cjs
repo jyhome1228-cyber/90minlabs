@@ -33,8 +33,8 @@ test('the map uses a no-key basemap with attribution and styled, unobscured sele
  const script=read('assets/club-map.js');
  const css=read('assets/club-map.css');
  const home=read('assets/home-map.css');
- assert.match(script,/https:\/\/tile\.openstreetmap\.org\/\{z\}\/\{x\}\/\{y\}\.png/);
- assert.match(script,/openstreetmap\.org\/copyright/);
+ assert.doesNotMatch(script,/tile\.openstreetmap\.org/);
+ assert.match(script,/addAttribution\("Natural Earth"\)/);
  assert.match(css,/\.map-sidebar \.map-detail\{/);
  assert.match(css,/position:relative;z-index:2;inset:auto/);
  assert.match(css,/\.map-sidebar \.map-detail-meta\{/);

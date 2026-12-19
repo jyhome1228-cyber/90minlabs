@@ -102,8 +102,8 @@ section.block{padding:89px 0}
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
-<link rel="stylesheet" href="assets/club-map.css?v=20261219-legible3">
-<link rel="stylesheet" href="assets/home-map.css?v=20261219-legible3">
+<link rel="stylesheet" href="assets/club-map.css?v=20261219-worldselect1">
+<link rel="stylesheet" href="assets/home-map.css?v=20261219-worldselect1">
 
 </head><body>
 <div class="kickoff-intro" id="kickoffIntro" aria-label="경기 시작 카운트" aria-hidden="true">
@@ -143,14 +143,18 @@ section.block{padding:89px 0}
       <div>
         <p class="map-overline">90MIN LABS · CLUB ATLAS · 2026/27</p>
         <h1 id="clubAtlasHeading">유럽 축구의 도시를 지도에서</h1>
-        <p class="map-description">지도에서 4대 리그에 마우스를 올리면 연고 도시가 나타납니다. 도시를 선택해 구단과 홈구장을 살펴보세요.</p>
+        <p class="map-description">국가에 마우스를 올려 확인하고 클릭해 연고 도시로 이동하세요.</p>
       </div>
       <div class="home-atlas-intro-actions">
         <div class="map-intro-count"><strong id="clubMapTotal">162</strong><span>CLUBS · 8 LEAGUES</span></div>
-        <a class="home-atlas-expand" href="club-map.html">전체 화면으로 보기</a>
+        
       </div>
     </section>
-    <section class="map-controls" aria-label="구단 지도 검색과 필터">
+    
+    <section class="map-workspace" data-stage="country" data-map-ready="false" aria-label="구단 위치 및 목록">
+     <aside class="map-sidebar" id="clubMapSidebar" aria-label="국가·도시·구단 탐색 목록">
+      <div class="map-sidebar-top"><div><h2>구단 탐색</h2><p id="clubMapListCount">구단을 불러오는 중</p></div><button type="button" id="clubMapReset" class="map-reset">초기화</button></div>
+  <section class="map-controls" data-step="country" aria-label="구단 지도 검색과 필터">
      <div class="map-country-tabs" hidden role="group" aria-label="국가별 필터">
       <button type="button" class="is-active" data-map-country="all" aria-pressed="true">전체</button>
       <button type="button" data-map-country="GB" aria-pressed="false">잉글랜드</button>
@@ -172,9 +176,7 @@ section.block{padding:89px 0}
   <button type="button" id="clubMapFit" class="map-fit-button" aria-label="현재 필터에 맞는 모든 구단의 위치 보기">표시 구단 위치 맞춤</button>
  </div>
 </section>
-    <section class="map-workspace" aria-label="구단 위치 및 목록">
-     <aside class="map-sidebar" id="clubMapSidebar" aria-label="국가·도시·구단 탐색 목록">
-      <div class="map-sidebar-top"><div><h2>구단 탐색</h2><p id="clubMapListCount">구단을 불러오는 중</p></div><button type="button" id="clubMapReset" class="map-reset">초기화</button></div>
+
       <article id="clubMapDetail" class="map-detail" hidden aria-label="선택한 구단">
        <button type="button" id="clubMapClose" class="map-detail-close" aria-label="구단 카드 닫기">×</button>
        <div class="map-detail-heading"><div class="map-detail-crest" id="clubMapDetailCrest"></div><div><p id="clubMapDetailLeague"></p><h3 id="clubMapDetailName"></h3><p id="clubMapDetailEn"></p></div></div>
@@ -207,7 +209,7 @@ section.block{padding:89px 0}
 </div>
       <div class="atlas-guide" id="clubMapGuide">
        <strong>먼저 지도를 선택하세요.</strong>
-       <p>잉글랜드·스페인·이탈리아·독일 4개국 중 하나에 마우스를 올리면 도시가 나타납니다.</p>
+       <p>잉글랜드·스페인·이탈리아·독일 중 하나를 선택하세요.</p>
        <p class="atlas-guide-caption">도시를 선택하면 해당 연고 구단을 확인할 수 있습니다.</p>
       </div>
       <div class="atlas-breadcrumb" id="clubMapBreadcrumb" hidden>
@@ -219,12 +221,17 @@ section.block{padding:89px 0}
      </aside>
      <div class="map-stage">
       <div id="clubMapCanvas" class="map-canvas" role="region" aria-label="구단 연고지 지도"></div>
+      <div class="atlas-world-hud">
+       <button type="button" id="clubMapWorld" class="atlas-world-back" hidden aria-label="유럽 전체 지도로 돌아가기">‹ 유럽 전체</button>
+       <strong id="clubMapStageName" class="atlas-world-title">유럽 구단 지도</strong>
+      </div>
+      <a class="atlas-world-expand home-atlas-expand" href="club-map.html">전체 화면으로 보기</a>
   <div class="map-legend" hidden aria-label="지도 범례"><span><i class="map-legend-dot first"></i>1부</span><span><i class="map-legend-dot second"></i>2부</span></div>
       <div id="clubMapStatus" class="map-status" role="status" aria-live="polite">지도 데이터 로딩 중</div>
       
      </div>
     </section>
-    <p class="map-footnote" id="clubMapDisclaimer">좌표 안내: 대부분의 마커는 도시 대표 지점을 표시하며 실제 홈구장 좌표가 아닙니다. 잉글랜드 1부 일부만 외부 자료 기반 경기장 근사 좌표입니다. 경기장 방문 시 구단 공식 안내를 확인하세요. 지도 © OpenStreetMap 기여자.</p>
+    <p class="map-footnote" id="clubMapDisclaimer">좌표 안내: 대부분의 마커는 도시 대표 지점을 표시하며 실제 홈구장 좌표가 아닙니다. 잉글랜드 1부 일부만 외부 자료 기반 경기장 근사 좌표입니다. 경기장 방문 시 구단 공식 안내를 확인하세요. 국가 경계 © Natural Earth.</p>
   </section>
   <section class="home-daily" id="today" aria-labelledby="homeFixturesTitle">
     <div class="home-daily-top">
@@ -415,5 +422,5 @@ window.addEventListener("hashchange",route);route();
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" defer></script>
-<script src="assets/club-map.js?v=20261219-legible3" defer></script>
+<script src="assets/club-map.js?v=20261219-worldselect1" defer></script>
 </body></html>

@@ -19,17 +19,13 @@ test('local Natural Earth fallback provides recognizable European geography',()=
   assert.ok(['Polygon','MultiPolygon'].includes(f.geometry.type));
  }
 });
-test('map renders local outlines if tiles fail and preserves OpenStreetMap attribution',()=>{
+test('map uses local country outlines without requesting raster tiles',()=>{
  const js=read('assets/club-map.js');
  assert.match(js,/fetch\("\.\/data\/europe-base\.geojson"/);
- assert.match(js,/function loadLocalGeoOutline\(\)/);
- assert.match(js,/function setGeoDetail\(tilesReady\)/);
- assert.match(js,/state\.tileLayer\.on\("tileerror"/);
- assert.match(js,/setGeoDetail\(false\)/);
- assert.match(js,/state\.tileLayer\.on\("tileload"/);
- assert.match(js,/tile\.openstreetmap\.org/);
- assert.match(js,/OpenStreetMap contributors/);
- assert.match(js,/Natural Earth/);
+ assert.match(js,/function loadLocalGeoOutline\(/);
+ assert.doesNotMatch(js,/tile\.openstreetmap\.org|L\.tileLayer/);
+ assert.match(js,/addAttribution\("Natural Earth"\)/);
+ assert.match(js,/dataset\.mapReady="fallback"/);
 });
 test('close-zoom markers show club badges, not only generic circles',()=>{
  const js=read('assets/club-map.js'),css=read('assets/club-map.css');
@@ -37,7 +33,5 @@ test('close-zoom markers show club badges, not only generic circles',()=>{
  assert.match(js,/zoom>=9/);
  assert.match(js,/classes\.push\("has-crest"\)/);
  assert.match(css,/\.map-pin\.has-crest img\{/);
- assert.match(css,/brightness\(\.995\)/);
- const finalTileRule=css.slice(css.lastIndexOf(".map-stage .leaflet-tile-pane{"));
- assert.match(finalTileRule,/contrast\(1\.07\) brightness\(\.995\)/);
+ assert.match(css,/\.atlas-city-target\{/);
 });

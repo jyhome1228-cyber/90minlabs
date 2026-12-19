@@ -22,20 +22,16 @@ test('first-visit nation chooser lives inside sidebar, not as a map-obscuring ov
  }
 });
 
-test('league choice, city choice, and club details have readable desktop and mobile typography',()=>{
+test('first view fills the viewport and exposes hover information without fixed cards',()=>{
  const css=read('assets/club-map.css');
  const home=read('assets/home-map.css');
  const js=read('assets/club-map.js');
- assert.match(css,/\.map-sidebar \.atlas-country-chooser\{/);
- assert.match(css,/position:relative!important;inset:auto!important/);
- assert.match(css,/\.map-sidebar \.atlas-country-grid button strong\{/);
- assert.match(css,/font-size:17px!important/);
- assert.match(css,/\.atlas-city-label strong\{font-size:15\.5px/);
- assert.match(css,/\.map-club-label strong\{font-size:14\.5px!important/);
- assert.match(css,/\.atlas-nation-label strong\{font-size:18px!important/);
- assert.match(home,/\.home-map-section \.map-sidebar\[data-stage="country"\]/);
+ assert.match(css,/\.map-workspace\[data-stage="country"\]:not\(\[data-map-ready="fallback"\]\) \.map-sidebar\{display:none!important\}/);
+ assert.match(css,/height:calc\(100dvh - var\(--site-header-height/);
+ assert.match(home,/#clubAtlas\{width:100vw/);
+ assert.match(css,/\.atlas-hover-name\{font-size:17px/);
  assert.match(js,/sidebar\.dataset\.stage=step/);
- assert.match(js,/iconSize:\[136,44\],iconAnchor:\[68,22\]/);
- assert.match(js,/const size=compact\?\[106,58\]:\[148,72\]/);
- assert.match(js,/maxClusterRadius:zoom=>currentStep\(\)==="city"/);
+ assert.match(js,/iconSize:\[36,36\],iconAnchor:\[18,18\]/);
+ assert.match(js,/flyToBounds\(bounds,opts\)/);
+ assert.match(js,/animate&&!reducedMotion\(\)/);
 });

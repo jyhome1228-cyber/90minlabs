@@ -48,14 +48,13 @@ test('initial view is Europe with four interactive country choices and no 162 cl
  assert.match(script,/if\(step==="city"\)\{/);
  assert.match(script,/function updateCountryHotspots\(\)/);
 });
-test('country hover and click choose the nation, then city markers appear',()=>{
- assert.match(script,/function scheduleCountryHover\(country,allowSwitch=false\)/);
- assert.match(script,/setTimeout\(\(\)=>selectCountry\(country\),170\)/);
+test('hover previews only; clicking commits the country and animates to cities',()=>{
+ assert.doesNotMatch(script,/scheduleCountryHover|setTimeout\(\(\)=>selectCountry/);
  assert.match(script,/data\.features\.filter\(feature=>Boolean\(nationCodes\[feature\.properties\?\.name\]\)\)/);
- assert.match(script,/geo\.on\("mouseover"/);
- assert.match(script,/geo\.on\("click"/);
+ assert.match(script,/geo\.on\("mouseover",\(\)=>\{if\(currentStep\(\)==="country"\)geo\.setStyle/);
+ assert.match(script,/geo\.on\("click"[\s\S]*?selectCountry\(code\)/);
  assert.match(script,/marker\.on\("click",\(\)=>selectCity\(city\.key\)\)/);
- assert.match(script,/btn\.addEventListener\("mouseenter",\(\)=>scheduleCountryHover\(country,true\)\)/);
+ assert.match(script,/marker\.bindTooltip\(countryTooltip\(code\)/);
  assert.match(script,/btn\.addEventListener\("click",\(\)=>selectCountry\(country\)\)/);
  const names=new Set(world.features.map(f=>f.properties?.name));
  for(const name of ['United Kingdom','Spain','Italy','Germany'])assert.ok(names.has(name));
