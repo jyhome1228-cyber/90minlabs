@@ -37,3 +37,29 @@ test('close-zoom markers show club badges, not only generic circles',()=>{
  assert.match(css,/\.map-pin\.has-crest img\{/);
  assert.match(css,/\.atlas-city-target\{/);
 });
+
+test('country selection renders the full crest gallery without requiring a city click',()=>{
+ const js=read('assets/club-map.js'),css=read('assets/club-map.css');
+ assert.match(js,/\$\("clubMapList"\)\.hidden=step==="country"/);
+ assert.match(js,/if\(currentStep\(\)==="country"\)return;\s*const teams/);
+ assert.match(js,/grid\.className="atlas-crest-grid"/);
+ assert.match(js,/if\(fromCountry\|\|state\.country==="all"/);
+ assert.match(css,/\.atlas-crest-grid\{display:grid/);
+});
+test('all catalog club crests use local URLs and country marker clusters preview real crests',()=>{
+ const vm=require('node:vm');
+ const window={location:{search:''},document:{readyState:'complete',getElementById:()=>null,addEventListener:()=>{}},L:{divIcon:opts=>opts}};
+ const ctx=vm.createContext({window,document:window.document,URLSearchParams});
+ vm.runInContext(read('assets/club-logos.js'),ctx);
+ vm.runInContext(read('assets/club-map.js').replace('})(window);','root.testAtlas={localCrest,crestPreviewIcon,clusterIcon,cityIcon};})(window);'),ctx);
+ const clubs=JSON.parse(read('data/club-map.json')).clubs;
+ const a=window.testAtlas;
+ assert.equal(clubs.length,162);
+ assert.ok(clubs.every(club=>a.localCrest(club)),clubs.filter(club=>!a.localCrest(club)).map(club=>club.name).join(', '));
+ const icon=a.cityIcon({clubs:clubs.slice(0,5)});
+ assert.equal((icon.html.match(/<img /g)||[]).length,3);
+ assert.match(icon.html,/\+2/);
+ const cluster=a.clusterIcon({getAllChildMarkers:()=>[{atlasClubs:clubs.slice(0,2)},{atlasClubs:clubs.slice(2,5)}]});
+ assert.equal(cluster.html,icon.html);
+ assert.match(a.cityIcon({clubs:[clubs[0]]}).html,/<img /);
+});
