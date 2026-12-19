@@ -283,11 +283,16 @@ main .breadcrumb{margin-bottom:21px}
 }
 @media(prefers-reduced-motion:reduce){.club-hero.has-stadium-photo .stadium-hero-image{animation:none!important}}
 
+.stadium-photo-attribution{margin-top:13px;font-size:11px;color:#707070;line-height:1.6}
+.stadium-photo-attribution summary{cursor:pointer;width:max-content;max-width:100%;color:#666}
+.stadium-photo-attribution small{display:block;margin-top:6px;overflow-wrap:anywhere}
+.stadium-photo-attribution a{color:#666;text-decoration:underline}
+.club-hero .stadium-hero-overlay{display:none!important}
 </style><link rel="stylesheet" href="assets/site-shell.css?v=20261124-authmenu1">
 <script src="assets/site-shell.js?v=20261124-stability1" defer></script>
 <script src="assets/club-logos.js?v=20261219-webp162fast2"></script>
 <script src="assets/club-identity.js?v=20261219-brand7"></script>
-<script src="assets/stadium-hero.js?v=20261219-brand7"></script>
+<script src="assets/stadium-hero.js?v=20261219-perf9"></script>
 <script src="assets/club-fixture.js?v=20261219-point8"></script>
 <link rel="stylesheet" href="assets/club-fixture.css?v=20261219-point8">
 <script src="assets/team-names-ko.js?v=20261123-i18n" defer></script>
@@ -335,7 +340,7 @@ main .breadcrumb{margin-bottom:21px}
 <div class="hero-title-copy"><div class="eyebrow" id="heroLeague">LEAGUE</div><h1 id="teamTitle"></h1><div class="subname" id="teamEnglish"></div></div></div>
 <div class="meta-pills" id="pills"></div><div class="hero-actions"><button id="clubFollow" class="club-follow" type="button" aria-pressed="false" hidden>MY CLUB에 저장</button><span id="clubFollowStatus" class="club-follow-status" role="status" aria-live="polite"></span></div>
 </div>
-<div class="hero-stadium"><img id="stadiumHeroImage" class="stadium-hero-image" alt="" hidden fetchpriority="high"><div class="stadium-hero-overlay" aria-hidden="true"></div><div class="stadium-hero-caption"><strong id="stadiumHeroName"></strong><small id="stadiumHeroCredit" hidden></small></div></div>
+<div class="hero-stadium"><img id="stadiumHeroImage" class="stadium-hero-image" alt="" hidden fetchpriority="high"><div class="stadium-hero-overlay" aria-hidden="true"></div></div>
 </div>
 <div class="layout">
 <div>
@@ -352,7 +357,7 @@ main .breadcrumb{margin-bottom:21px}
 <div class="key"><span class="label">창단</span><span class="value" id="founded">자료 대기</span></div>
 <div class="key"><span class="label">연고지</span><span class="value" id="location">자료 대기</span></div>
 <div class="key"><span class="label">홈구장</span><span class="value" id="stadium">자료 대기</span></div>
-</div><a class="external" id="maplink" target="_blank" rel="noopener noreferrer" hidden>홈구장 지도 보기</a><a class="external" id="stadiumSource" target="_blank" rel="noopener noreferrer" hidden>경기장 공식 안내</a></div>
+</div><a class="external" id="maplink" target="_blank" rel="noopener noreferrer" hidden>홈구장 지도 보기</a><a class="external" id="stadiumSource" target="_blank" rel="noopener noreferrer" hidden>경기장 공식 안내</a><details id="stadiumPhotoAttribution" class="stadium-photo-attribution" hidden><summary>경기장 사진 출처</summary><small id="stadiumHeroCredit"></small></details></div>
 <div class="sidebox"><h3>참가 대회</h3><div class="tags" id="competitions"><span class="tag" id="fallbackLeague">리그 확인 중</span></div><div class="source">대회 정보는 데이터 제공처에 등록된 기준이며, 이번 시즌 참가 확정과 다를 수 있어.</div></div>
 <div class="sidebox"><h3>같은 리그의 다른 구단</h3><div class="nav-clubs" id="otherClubs"></div></div>
 </aside>

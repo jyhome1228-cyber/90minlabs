@@ -8,7 +8,8 @@ const $=id=>document.getElementById(id);
 const FAVORITES_KEY="90minlabs.myteams.v1",FAVORITE_LIMIT=18;
 const teamCollator=new Intl.Collator("ko",{numeric:true,sensitivity:"base"});
 let searchTimer=0,travelTimer=0,travelSequence=0;
-let rosterOpen=false;
+let rosterOpen=false,pendingMarkers=null,viewportFrame=0,regionData=null,hotspotKey=null;
+const isTraveling=()=>workspace().dataset.traveling==="true";
 const reducedMotion=()=>Boolean(root.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
 const workspace=()=>$("clubMapCanvas").closest(".map-workspace");
 const nationNames={GB:"United Kingdom",ES:"Spain",IT:"Italy",DE:"Germany"};
@@ -117,22 +118,52 @@ function syncDrawer(){
  $("clubMapSidebar")?.setAttribute("aria-label",profile?"구단 프로필":"국가·도시·구단 탐색 목록");
  if(profile!==wasOpen){
   if(!profile)root.AtlasClubProfile?.clear();
-  if(state.map){state.map.invalidateSize({animate:false,pan:true});layoutAtlasPoints();}
+  if(state.map){state.map.invalidateSize({animate:false,pan:true});scheduleViewportLayout();}
  }
  const button=$("clubMapRoster");
  if(button){button.hidden=currentStep()==="country"||profile;button.setAttribute("aria-expanded",String(show));button.setAttribute("aria-label",show?"구단 목록 닫기":"구단 목록");button.title=show?"구단 목록 닫기":"구단 목록";}
 }
+// Coalesce viewport work. Never lay out markers while Leaflet is animating.
+function scheduleViewportLayout(){
+ if(!state.map||isTraveling()||viewportFrame)return;
+ const run=()=>{viewportFrame=0;if(!isTraveling()){layoutAtlasPoints();renderWorldCityLabels();}};
+ if(root.requestAnimationFrame)viewportFrame=root.requestAnimationFrame(run);else run();
+}
+function frameStats(samples,duration){
+ const sorted=[...samples].sort((a,b)=>a-b),sum=samples.reduce((a,b)=>a+b,0);
+ return {durationMs:Math.round(duration),frames:samples.length,estimatedFps:sum?Math.round(samples.length*1000/sum):null,p95Ms:sorted.length?Math.round(sorted[Math.ceil(sorted.length*.95)-1]*10)/10:null,over32ms:samples.filter(v=>v>32).length};
+}
+let probe=null,lastFrameStats=null;
+function startFrameProbe(token){
+ if(params.get("atlasPerf")!=="1"||!root.requestAnimationFrame)return;
+ if(probe){probe.token=token;return;}
+ const start=root.performance.now(),active={token,start,last:start,samples:[],id:0};probe=active;
+ const tick=now=>{if(probe!==active)return;if(active.last!==null)active.samples.push(now-active.last);active.last=now;active.id=root.requestAnimationFrame(tick);};
+ active.id=root.requestAnimationFrame(tick);
+}
+function stopFrameProbe(token){
+ const active=probe;if(!active||active.token!==token)return;
+ const finish=()=>{if(probe!==active)return;root.cancelAnimationFrame?.(active.id);probe=null;lastFrameStats=frameStats(active.samples,root.performance.now()-active.start);root.console?.info("[Atlas frame timing]",lastFrameStats);};
+ // Include arrival and layout, not only the camera motion.
+ root.requestAnimationFrame(()=>root.requestAnimationFrame(finish));
+}
+root.AtlasMapPerformance=Object.freeze({last:()=>lastFrameStats});
 function finishTravel(token){
  if(token!==travelSequence)return;
  clearTimeout(travelTimer);
- layoutAtlasPoints();renderWorldCityLabels();
  workspace().dataset.traveling="false";
+ if(regionData)attachRegions();
+ if(pendingMarkers){const filtered=pendingMarkers;pendingMarkers=null;updateMarkers(filtered);}
+ scheduleViewportLayout();
+ stopFrameProbe(token);
 }
 function beginTravel(){
  clearTimeout(travelTimer);
  const token=++travelSequence;
- if(reducedMotion()){workspace().dataset.traveling="false";return token;}
+ if(reducedMotion()||!state.map){workspace().dataset.traveling="false";return token;}
  workspace().dataset.traveling="true";
+ if(viewportFrame){root.cancelAnimationFrame?.(viewportFrame);viewportFrame=0;}
+ startFrameProbe(token);
  travelTimer=setTimeout(()=>finishTravel(token),1500);
  return token;
 }
@@ -140,6 +171,7 @@ function trackCamera(after){
  const token=beginTravel();
  let finished=false;
  const complete=()=>{
+  state.map?.off("moveend",complete);
   if(finished||token!==travelSequence)return;
   finished=true;
   finishTravel(token);
@@ -175,7 +207,7 @@ function selectCity(key){
   const reveal=()=>{if(state.cityKey!==key||currentStep()!=="club")return;revealCityClubs();};
   const done=trackCamera(reveal);
   if(reducedMotion()){state.map.setView(target,zoom,{animate:false});done();}
-  else state.map.flyTo(target,zoom,{duration:.95,easeLinearity:.22});
+  else state.map.flyTo(target,zoom,{duration:.78,easeLinearity:.32});
  }
  if(root.matchMedia?.("(max-width: 790px)").matches){
   root.requestAnimationFrame?.(()=>$("clubMapCanvas")?.scrollIntoView?.({behavior:reducedMotion()?"auto":"smooth",block:"start"}));
@@ -278,6 +310,8 @@ function renderList(filtered){
  if(currentStep()==="country")return;
  const teams=state.cityKey&&!state.query&&!state.favoritesOnly?filtered.filter(c=>cityKeyFor(c)===state.cityKey):filtered;
  $("clubMapListCount").textContent=teams.length+"개 구단";
+ // Do not mount or decode dozens of hidden roster crests during navigation.
+ if(!rosterOpen&&state.map&&workspace().dataset.mapReady!=="fallback")return;
  if(!teams.length){
   const p=root.document.createElement("p");p.className="map-empty";p.textContent="검색 조건에 맞는 구단이 없습니다. 필터를 변경해 보세요.";list.append(p);return;
  }
@@ -358,17 +392,18 @@ async function loadLocalGeoOutline(){
   if(!state.map||data.type!=="FeatureCollection"||!Array.isArray(data.features))throw Error("Invalid geography");
   state.map.createPane("atlas-geography");
   const pane=state.map.getPane("atlas-geography");pane.style.zIndex="245";pane.style.pointerEvents="none";
-  state.geoLayer=root.L.geoJSON(data,{pane:"atlas-geography",interactive:false,
+  state.geoLayer=root.L.geoJSON(data,{pane:"atlas-geography",renderer:root.L.canvas?.({pane:"atlas-geography",padding:.2}),interactive:false,
    smoothFactor:.35,style:()=>({color:"#40546a",weight:.55,opacity:.52,lineJoin:"round",lineCap:"round",fillColor:"#27394c",fillOpacity:1})}).addTo(state.map);
   createCountryHotspots(data);
   loadRegions();
   workspace().dataset.mapReady="true";
   state.map.invalidateSize({pan:false});
-  focusDefault();renderWorldCityLabels();
+  if(!isTraveling())focusDefault();scheduleViewportLayout();
  }catch(e){
   workspace().dataset.mapReady="fallback";
   state.map?.invalidateSize({pan:false});
   $("clubMapStatus").textContent="지도 연결이 제한되어 있습니다. 국가 목록에서 선택하세요.";
+  renderList(filterClubs());
  }
 }
 async function loadRegions(){
@@ -377,9 +412,14 @@ async function loadRegions(){
   if(!r.ok)return;
   const data=await r.json();
   if(!state.map||data.type!=="FeatureCollection")return;
-  const pane=state.map.createPane("atlas-regions");pane.style.zIndex="445";pane.style.pointerEvents="none";
-  state.regionLayer=root.L.geoJSON(data,{pane:"atlas-regions",interactive:false,smoothFactor:.65,style:regionStyle}).addTo(state.map);
+  regionData=data;if(!isTraveling())attachRegions();
  }catch(e){/* Optional background detail must not prevent club navigation. */}
+}
+function attachRegions(){
+ if(!state.map||!regionData||state.regionLayer)return;
+ const data=regionData;regionData=null;
+ const pane=state.map.createPane("atlas-regions");pane.style.zIndex="445";pane.style.pointerEvents="none";
+ state.regionLayer=root.L.geoJSON(data,{pane:"atlas-regions",renderer:root.L.canvas?.({pane:"atlas-regions",padding:.2}),interactive:false,smoothFactor:.65,style:regionStyle}).addTo(state.map);
 }
 function regionStyle(feature){
  const world=currentStep()==="country",active=feature.properties?.country===state.country;
@@ -405,7 +445,9 @@ function renderWorldCityLabels(){
 }
 function updateCountryHotspots(){
  if(!state.map)return;
- const visible=currentStep()==="country";
+ const visible=currentStep()==="country",key=currentStep()+":"+state.country;
+ if(state.countryLayer&&key===hotspotKey)return;
+ if(state.countryLayer)hotspotKey=key;
  if(state.regionLayer)state.regionLayer.setStyle(regionStyle);
  if(state.countryLayer){
   const pane=state.map.getPane("atlas-country-hit");if(pane)pane.style.pointerEvents=visible?"auto":"none";
@@ -480,15 +522,15 @@ function createMap(){
   const leaderPane=state.map.createPane("atlas-leaders");leaderPane.style.zIndex="470";leaderPane.style.pointerEvents="none";
   const labelPane=state.map.createPane("atlas-city-labels");labelPane.style.zIndex="448";labelPane.style.pointerEvents="none";
   state.worldCityLabels=root.L.layerGroup().addTo(state.map);
-  state.map.on("zoomend",()=>updateVisibleMarkerIcons());
-  state.map.on("moveend resize",()=>{layoutAtlasPoints();renderWorldCityLabels();});
+  // Club-stage crest icons do not depend on zoom; avoid recreating them on every zoomend.
+  state.map.on("moveend resize",scheduleViewportLayout);
   state.map.whenReady(()=>{root.requestAnimationFrame?.(()=>state.map.invalidateSize({pan:false}));});
   loadLocalGeoOutline();
  }catch(e){workspace().dataset.mapReady="fallback";$("clubMapStatus").textContent="지도 표시를 완료하지 못했습니다. 구단 목록은 이용할 수 있습니다.";state.map=null;}
 }
 // Open the overlapping city-center markers as real, labeled club choices.
 function revealCityClubs(){
- if(state.cityKey&&!state.query&&!state.favoritesOnly){layoutAtlasPoints();return;}
+ if(state.cityKey&&!state.query&&!state.favoritesOnly){scheduleViewportLayout();return;}
  const layer=state.markerLayer;
  if(!layer?.getVisibleParent)return;
  const groups=new Set();
@@ -520,30 +562,33 @@ function individualClubIcon(club){
 }
 // Screen-space collision layout: never merge unrelated cities or change their real anchor.
 function layoutNodePositions(points,width,height,w,h){
- const placed=[],result=[];
+ const result=[],bins=new Map(),cellW=w+3,cellH=h+3;
+ const binKey=(x,y)=>x+":"+y;
  const candidates=[[0,0]];
  for(let radius=28;radius<=310;radius+=22){
   const count=Math.max(8,Math.ceil(radius*.26));
   for(let i=0;i<count;i++){const a=i*2*Math.PI/count;candidates.push([Math.cos(a)*radius,Math.sin(a)*radius]);}
  }
  const collides=(x,y,q)=>Math.abs(x-q.x)<w+3&&Math.abs(y-q.y)<h+3;
+ const hitsAt=(x,y)=>{let hits=0;const cx=Math.floor(x/cellW),cy=Math.floor(y/cellH);for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const bin=bins.get(binKey(cx+dx,cy+dy));if(bin)for(const q of bin)if(collides(x,y,q))hits++;}return hits;};
  for(const point of points){
   if(point.x<-w||point.x>width+w||point.y<-h||point.y>height+h){result.push(point);continue;}
   let best=null,score=Infinity;
   for(const [dx,dy] of candidates){
    const x=Math.max(w/2+5,Math.min(width-w/2-5,point.x+dx)),y=Math.max(24,Math.min(height-h+22,point.y+dy));
-   const hits=placed.reduce((n,q)=>n+(collides(x,y,q)?1:0),0),value=hits*100000+(x-point.x)**2+(y-point.y)**2;
+   const hits=hitsAt(x,y),value=hits*100000+(x-point.x)**2+(y-point.y)**2;
    if(value<score){score=value;best={x,y};if(value===0)break;}
   }
   if(score>=100000){
    // A crowded mobile map can exhaust the local rings: search the remaining free screen space.
    for(let y=24;y<=height-h+22;y+=8){for(let x=w/2+5;x<=width-w/2-5;x+=8){
-    if(placed.some(q=>collides(x,y,q)))continue;
+    if(hitsAt(x,y))continue;
     const value=(x-point.x)**2+(y-point.y)**2;
     if(value<score){score=value;best={x,y};}
    }}
   }
-  placed.push(best);result.push(best);
+  result.push(best);
+  const key=binKey(Math.floor(best.x/cellW),Math.floor(best.y/cellH));if(!bins.has(key))bins.set(key,[]);bins.get(key).push(best);
  }
  // If the irregular local placement gets boxed in, re-pack just the visible nodes
  // on a regular grid, assigning nearest free cells. True coordinates stay unchanged.
@@ -561,7 +606,7 @@ function layoutNodePositions(points,width,height,w,h){
 }
 function layoutAtlasPoints(){
  const map=state.map;
- if(!map||!state.pointLayer||!state.leaderLayer)return;
+ if(!map||!state.pointLayer||!state.leaderLayer||isTraveling())return;
  state.leaderLayer.clearLayers();
  const markers=state.pointLayer.getLayers(),size=map.getSize();
  if(!markers.length||!size.x||!size.y)return;
@@ -575,12 +620,15 @@ function layoutAtlasPoints(){
   }
  }
 }
+function clearAtlasMarkers(){
+ state.markerLayer?.clearLayers();state.pointLayer?.clearLayers();state.leaderLayer?.clearLayers();state.markers.clear();state.worldCityLabels?.clearLayers();
+}
 function updateMarkers(filtered){
  if(!state.map||!state.markerLayer)return;
- state.markerLayer.clearLayers();state.pointLayer?.clearLayers();state.leaderLayer?.clearLayers();state.markers.clear();
- if(state.worldCityLabels)state.worldCityLabels.clearLayers();
+ if(isTraveling()){pendingMarkers=filtered;clearAtlasMarkers();return;}
+ pendingMarkers=null;clearAtlasMarkers();
  const step=currentStep();
- if(step==="country"){renderWorldCityLabels();return;}
+ if(step==="country"){scheduleViewportLayout();return;}
  if(step==="city"){
   for(const city of cityGroups(filtered)){
    const marker=root.L.marker([city.lat,city.lng],{icon:cityIcon(city),title:city.name+" · "+city.clubs.length+"개 구단",alt:city.name+" 연고지"});
@@ -592,7 +640,7 @@ function updateMarkers(filtered){
    state.markers.set("city:"+city.key,marker);
    state.pointLayer.addLayer(marker);
   }
-  layoutAtlasPoints();return;
+  scheduleViewportLayout();return;
  }
  const visible=state.cityKey&&!state.query&&!state.favoritesOnly
   ?filtered.filter(club=>cityKeyFor(club)===state.cityKey):filtered;
@@ -606,13 +654,13 @@ function updateMarkers(filtered){
   if(state.cityKey&&!state.query&&!state.favoritesOnly)state.pointLayer.addLayer(marker);
   else state.markerLayer.addLayer(marker);
  }
- layoutAtlasPoints();
+ scheduleViewportLayout();
 }
 function focusDefault(animate=false){
  if(!state.map)return;
  state.map.invalidateSize({pan:false,animate:false});
  state.map.stop();
- const motion=animate&&!reducedMotion(),mobile=root.matchMedia?.("(max-width: 790px)").matches,opts={animate:motion,duration:1.05,easeLinearity:.22,paddingTopLeft:mobile?[24,55]:[66,48],paddingBottomRight:mobile?[24,48]:[66,48],maxZoom:8};
+ const motion=animate&&!reducedMotion(),mobile=root.matchMedia?.("(max-width: 790px)").matches,opts={animate:motion,duration:.78,easeLinearity:.32,paddingTopLeft:mobile?[24,55]:[66,48],paddingBottomRight:mobile?[24,48]:[66,48],maxZoom:8};
  const set=(center,zoom)=>{if(motion){trackCamera();state.map.flyTo(center,zoom,{duration:1.05,easeLinearity:.22});}else state.map.setView(center,zoom,{animate:false});};
  const fit=bounds=>{if(motion){trackCamera();state.map.flyToBounds(bounds,opts);}else state.map.fitBounds(bounds,{...opts,animate:false});};
  if(currentStep()==="country"){
@@ -702,7 +750,7 @@ function selectClub(club,focus){
   const target=[club.lat,club.lng];state.map.stop();
   const done=trackCamera(()=>{if(state.selectedId===club.id)revealCityClubs();});
   if(reducedMotion()){state.map.setView(target,8.75,{animate:false});done();}
-  else state.map.flyTo(target,8.75,{duration:.95,easeLinearity:.22});
+  else state.map.flyTo(target,8.75,{duration:.78,easeLinearity:.32});
  }else if(focus)focusClub(club);
  if(root.matchMedia?.("(max-width: 790px)").matches){
   const reduced=Boolean(root.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
@@ -765,7 +813,7 @@ function bindControls(){
  $("clubMapWorld").addEventListener("click",backExplore);
  $("clubMapRoster").addEventListener("click",()=>{
   if(workspace().dataset.drawer==="open"){rosterOpen=false;closeDetail();}
-  else{rosterOpen=true;syncDrawer();}
+  else{rosterOpen=true;renderList(filterClubs());}
  });
  $("clubMapDrawerClose").addEventListener("click",()=>{rosterOpen=false;closeDetail();$("clubMapRoster").focus();});
  root.document.querySelectorAll("[data-map-division]").forEach(btn=>btn.addEventListener("click",()=>{

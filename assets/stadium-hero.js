@@ -34,15 +34,14 @@ function quality(width,height,boxWidth=0,boxHeight=0){
  return [width,height,boxWidth,boxHeight].every(Number.isFinite)&&width>=1200&&height>=600&&width/height>=1.15&&width>=boxWidth*1.1&&height>=boxHeight*1.1;
 }
 async function render(profile){
- const hero=root.document.querySelector(".hero"),pic=root.document.getElementById("stadiumHeroImage"),credit=root.document.getElementById("stadiumHeroCredit"),name=root.document.getElementById("stadiumHeroName");if(!hero||!pic||!credit||!name)return;
- name.textContent=profile.stadium||"";
+ const hero=root.document.querySelector(".hero"),pic=root.document.getElementById("stadiumHeroImage"),credit=root.document.getElementById("stadiumHeroCredit"),attribution=root.document.getElementById("stadiumPhotoAttribution");if(!hero||!pic||!credit||!attribution)return;
  let photo=curated[profile.stadium];
  if(!photo){try{const c=await (root.NinetyMinData?.get("data/club-map.json")||root.fetch("./data/club-map.json").then(r=>r.json()));photo=await resolve(profile,c);}catch{}}
  if(!photo)return;
  const frame=pic.parentElement;
- const conceal=()=>{pic.hidden=true;credit.hidden=true;hero.classList.remove("has-stadium-photo");};
- const assess=()=>{const bounds=frame.getBoundingClientRect();if(!quality(pic.naturalWidth,pic.naturalHeight,bounds.width,bounds.height)){conceal();return false;}hero.classList.add("has-stadium-photo");pic.hidden=false;credit.hidden=false;return true;};
- pic.onload=()=>{if(!assess())return;const file=root.document.createElement("a");file.href=photo.file;file.target="_blank";file.rel="noopener noreferrer";file.textContent=photo.author+" · Wikimedia Commons";const lic=root.document.createElement(photo.licenseUrl?"a":"span");if(photo.licenseUrl){lic.href=photo.licenseUrl;lic.target="_blank";lic.rel="noopener noreferrer";}lic.textContent=photo.license;credit.replaceChildren(file,root.document.createTextNode(" · "),lic,root.document.createTextNode(" · 화면에 맞게 표시"));};
+ const conceal=()=>{pic.hidden=true;attribution.hidden=true;hero.classList.remove("has-stadium-photo");};
+ const assess=()=>{const bounds=frame.getBoundingClientRect();if(!quality(pic.naturalWidth,pic.naturalHeight,bounds.width,bounds.height)){conceal();return false;}hero.classList.add("has-stadium-photo");pic.hidden=false;attribution.hidden=false;return true;};
+ pic.onload=()=>{if(!assess())return;const file=root.document.createElement("a");file.href=photo.file;file.target="_blank";file.rel="noopener noreferrer";file.textContent=photo.author+" · Wikimedia Commons";const lic=root.document.createElement(photo.licenseUrl?"a":"span");if(photo.licenseUrl){lic.href=photo.licenseUrl;lic.target="_blank";lic.rel="noopener noreferrer";}lic.textContent=photo.license;credit.replaceChildren(file,root.document.createTextNode(" · "),lic,root.document.createTextNode(" · 화면 크기에 맞게 잘라 표시"));};
  pic.onerror=conceal;
  root.addEventListener("resize",()=>{if(!pic.hidden)assess();},{passive:true});
  pic.alt=profile.stadium;pic.src=photo.url;

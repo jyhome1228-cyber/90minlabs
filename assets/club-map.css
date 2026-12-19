@@ -977,3 +977,12 @@ body.club-map-route .skip-link:focus{position:fixed;z-index:1000;top:8px;left:8p
 .map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-venue{background:transparent;color:#424b55;display:inline-flex;align-items:center;gap:6px;padding:0}
 .map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-venue::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--club-accent)}
 .map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-source{color:#657282}
+
+/* Keep only the geography visible while the camera moves; no expensive paint transitions. */
+.map-workspace[data-traveling="true"] .map-stage .leaflet-interactive,
+.map-workspace[data-traveling="true"] .leaflet-marker-pane,
+.map-workspace[data-traveling="true"] .leaflet-tooltip-pane,
+.map-workspace[data-traveling="true"] .leaflet-atlas-leaders-pane,
+.map-workspace[data-traveling="true"] .leaflet-atlas-city-labels-pane{transition:none!important;animation:none!important}
+.map-workspace[data-traveling="true"] .leaflet-atlas-regions-pane{visibility:hidden;pointer-events:none}
+.map-workspace[data-traveling="true"] .leaflet-atlas-country-hit-pane{pointer-events:none}
