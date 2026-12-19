@@ -964,14 +964,16 @@ body.club-map-route .skip-link:focus{position:fixed;z-index:1000;top:8px;left:8p
 .atlas-profile-palette>span:first-child{margin-right:6px}
 .atlas-palette-swatch{display:block;width:28px;height:18px;border:1px solid #0001;border-radius:2px}
 
-/* Local identity follows the selected club without recoloring the geographic map. */
+/* Brand color is a small accent, never the profile surface. */
 .map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .map-detail-heading{
- background:var(--club-soft);border-left:4px solid var(--club-accent);padding:17px 15px;margin-bottom:20px;box-sizing:border-box
+ background:#fff;border-left:0;padding:8px 24px 4px 0;box-sizing:border-box
 }
-.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] #clubMapDetailName{color:var(--club-strong)}
-.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .map-detail-primary{background:var(--club-strong);border-color:var(--club-strong);color:white}
-.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .map-detail-primary:hover{filter:brightness(.91)}
-.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-card{background:var(--club-soft);border-color:var(--club-line);border-left:4px solid var(--club-accent)}
-.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-venue{background:var(--club-strong);color:#fff}
-.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-source{color:var(--club-strong)}
-@media(max-width:790px){.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .map-detail-heading{padding:12px 10px;margin-bottom:16px}}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] #clubMapDetailName{color:#152335}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] #clubMapDetailLeague{display:flex;align-items:center;gap:6px}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] #clubMapDetailLeague::before{content:"";width:10px;height:3px;background:var(--club-accent);flex:0 0 10px}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .map-detail-primary{background:#242424;border-color:#242424;color:white}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .map-detail-primary:hover{background:#404040}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-card{background:#fff;border-color:#e4e7eb;border-left:1px solid #e4e7eb}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-venue{background:transparent;color:#424b55;display:inline-flex;align-items:center;gap:6px;padding:0}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-venue::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--club-accent)}
+.map-workspace[data-profile="open"] .map-detail[data-club-identity="true"] .next-fixture-source{color:#657282}
