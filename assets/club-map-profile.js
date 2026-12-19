@@ -32,33 +32,10 @@ function source(parent,label,url,date){
 }
 function fact(parent,label,value){const item=node("div","atlas-profile-fact");item.append(node("span","",label),node("strong","",value??"미등록"));parent.append(item);}
 function crestColors(parent,club){
- const url=root.ClubLogos?.localUrl(club.name)||root.ClubLogos?.fastUrl(club.name);
- if(!url)return;
- const img=new root.Image();
- img.onload=()=>{
-  if(!parent.isConnected)return;
-  try{
-   const canvas=doc().createElement("canvas");canvas.width=40;canvas.height=40;
-   const ctx=canvas.getContext("2d",{willReadFrequently:true});ctx.drawImage(img,0,0,40,40);
-   const pixels=ctx.getImageData(0,0,40,40).data,counts=new Map();
-   for(let i=0;i<pixels.length;i+=4){
-    const r=pixels[i],g=pixels[i+1],b=pixels[i+2];if(pixels[i+3]<180||Math.min(r,g,b)>235)continue;
-    const key=[r,g,b].map(v=>Math.min(255,Math.round(v/48)*48)).join(",");
-    counts.set(key,(counts.get(key)||0)+1);
-   }
-   const colors=[];
-   for(const [key,count] of [...counts].sort((a,b)=>b[1]-a[1])){
-    const channels=key.split(",").map(Number);
-    if(count<12||colors.some(c=>Math.hypot(...c.map((v,i)=>v-channels[i]))<90))continue;
-    colors.push(channels);if(colors.length===3)break;
-   }
-   if(!colors.length)return;
-   const line=node("div","atlas-profile-palette");line.append(node("span","","엠블럼 색상"));
-   for(const color of colors){const swatch=node("span","atlas-palette-swatch");swatch.style.backgroundColor="rgb("+color.join(",")+")";swatch.setAttribute("aria-hidden","true");line.append(swatch);}
-   line.title="엠블럼 이미지에서 추출한 대표 색상";parent.insertBefore(line,parent.children[1]||null);
-  }catch{} // External or unreadable imagery never prevents the profile from rendering.
- };
- img.src=url;
+ const c=root.ClubIdentity?.get(club);if(!c)return;
+ const line=node("div","atlas-profile-palette");line.append(node("span","","구단 대표 컬러"));
+ for(const color of [c.primary,c.secondary]){const swatch=node("span","atlas-palette-swatch");swatch.style.backgroundColor=color;swatch.setAttribute("aria-hidden","true");line.append(swatch);}
+ line.title="구단 아이덴티티를 반영한 화면용 색상";parent.append(line);
 }
 function renderData(parent,club,data){
  const {p,r,l,h,matches,standing,players,founded,history}=model(club,data);
@@ -94,7 +71,7 @@ async function render(club){
  const parent=doc()?.getElementById("clubMapProfileContent");if(!parent)return;
  if(parent.dataset.clubId===club.id)return;
  const ticket=++revision;parent.dataset.clubId=club.id;parent.replaceChildren(node("p","atlas-profile-loading","구단 정보 불러오는 중…"));parent.setAttribute("aria-busy","true");
- const panel=parent.closest(".map-detail");if(panel)panel.scrollTop=0;
+ const panel=parent.closest(".map-detail");if(panel){root.ClubIdentity?.apply(panel,club);panel.scrollTop=0;}
  const data=await getData();if(ticket!==revision)return;
  parent.replaceChildren();parent.removeAttribute("aria-busy");renderData(parent,club,data);
 }
