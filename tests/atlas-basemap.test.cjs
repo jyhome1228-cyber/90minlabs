@@ -21,7 +21,7 @@ test('local Natural Earth fallback provides recognizable European geography',()=
 });
 test('map uses local country outlines without requesting raster tiles',()=>{
  const js=read('assets/club-map.js');
- assert.match(js,/fetch\("\.\/data\/europe-base\.geojson\?v=20261219-ne50"/);
+ assert.match(js,/fetch\("\.\/data\/europe-base\.geojson\?v=20261219-worldfull"/);
  assert.match(js,/function loadLocalGeoOutline\(/);
  assert.doesNotMatch(js,/tile\.openstreetmap\.org|L\.tileLayer/);
  assert.match(js,/addAttribution\("Natural Earth"\)/);
@@ -56,12 +56,13 @@ test('all catalog club crests use local URLs and country marker clusters preview
  const a=window.testAtlas;
  assert.equal(clubs.length,162);
  assert.ok(clubs.every(club=>a.localCrest(club)),clubs.filter(club=>!a.localCrest(club)).map(club=>club.name).join(', '));
- const icon=a.cityIcon({clubs:clubs.slice(0,5)});
- assert.equal((icon.html.match(/<img /g)||[]).length,3);
- assert.match(icon.html,/\+2/);
+ const icon=a.cityIcon({name:"테스트 도시",lat:51,lng:0,clubs:clubs.slice(0,5)});
+ assert.equal((icon.html.match(/<img /g)||[]).length,2);
+ assert.match(icon.html,/atlas-point-count">5/);
+ assert.match(icon.html,/테스트 도시/);
  const cluster=a.clusterIcon({getAllChildMarkers:()=>[{atlasClubs:clubs.slice(0,2)},{atlasClubs:clubs.slice(2,5)}]});
- assert.equal(cluster.html,icon.html);
- assert.match(a.cityIcon({clubs:[clubs[0]]}).html,/<img /);
+ assert.equal((cluster.html.match(/<img /g)||[]).length,3);
+ assert.match(a.cityIcon({name:"런던",lat:51,lng:0,clubs:[clubs[0]]}).html,/<img /);
 });
 
 test('map keeps the roster optional and has motion with reduced motion support',()=>{
@@ -105,4 +106,36 @@ test('map is chrome-free on entry and reveals crests at camera completion',()=>{
  assert.match(js,/state\.map\.once\("moveend",complete\)/);
  assert.match(js,/--atlas-delay/);
  assert.match(css,/@keyframes atlasArrival/);
+});
+
+test('world geography has no artificial cropped eastern edge; real regional lines exist for all four leagues',()=>{
+ assert.ok(countries.features.length>200);
+ const russia=countries.features.find(f=>f.properties.name==="Russia");
+ const points=russia.geometry.coordinates.flat(Infinity);
+ assert.ok(points.some(v=>v>150));
+ const regions=JSON.parse(read('data/club-regions.geojson'));
+ assert.deepEqual(regions.features.map(f=>f.properties.country).sort(),['DE','ES','GB','IT']);
+ assert.ok(regions.features.every(f=>f.geometry.type==='MultiLineString'&&f.geometry.coordinates.length>100));
+});
+test('independent city point layout separates dense club cities in realistic desktop and mobile views',()=>{
+ const vm=require('node:vm');
+ const window={location:{search:''},document:{readyState:'complete',getElementById:()=>null,addEventListener:()=>{}},L:{}};
+ const ctx=vm.createContext({window,document:window.document,URLSearchParams});
+ vm.runInContext(read('assets/club-map.js').replace('})(window);','root.testAtlas={layoutNodePositions,cityGroups};})(window);'),ctx);
+ const clubs=JSON.parse(read('data/club-map.json')).clubs;
+ for(const country of ['GB','ES','IT','DE']){
+  const cities=window.testAtlas.cityGroups(clubs.filter(c=>c.countryCode===country&&!(country==='ES'&&c.lat<33)));
+  for(const [width,height,w,h] of [[1440,820,92,64],[390,760,74,54]]){
+   const proj=cities.map(c=>({x:c.lng*Math.PI/180,y:-Math.log(Math.tan(Math.PI/4+c.lat*Math.PI/360))}));
+   const xx=proj.map(p=>p.x),yy=proj.map(p=>p.y),minX=Math.min(...xx),maxX=Math.max(...xx),minY=Math.min(...yy),maxY=Math.max(...yy);
+   const scale=Math.min((width-100)/(maxX-minX),(height-110)/(maxY-minY));
+   const inputs=proj.map(p=>({x:width/2+(p.x-(minX+maxX)/2)*scale,y:height/2+(p.y-(minY+maxY)/2)*scale}));
+   const output=window.testAtlas.layoutNodePositions(inputs,width,height,w,h);
+   assert.equal(output.length,cities.length);
+   for(let i=0;i<output.length;i++){
+    const a=output[i];assert.ok(a.x>=0&&a.x<=width&&a.y>=0&&a.y<=height);
+    for(let j=0;j<i;j++){const b=output[j];assert.ok(Math.abs(a.x-b.x)>=w||Math.abs(a.y-b.y)>=h,country+' '+width+' overlapping '+i+' / '+j);}
+   }
+  }
+ }
 });

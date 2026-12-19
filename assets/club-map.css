@@ -842,3 +842,47 @@ body.club-map-route .skip-link:focus{position:fixed;z-index:1000;top:8px;left:8p
  .map-workspace .atlas-world-node,.map-workspace .atlas-country-target,.map-workspace .map-stage .leaflet-interactive,.map-workspace .leaflet-marker-pane,.map-workspace .leaflet-tooltip-pane{transition:none!important}
  .map-workspace:not([data-traveling="true"]) .atlas-map-token,.map-workspace:not([data-traveling="true"]) .map-pin.has-crest{animation:none!important}
 }
+
+/* City atlas: geographic labels, individual club nodes and subtle leader lines. */
+.map-workspace .atlas-background-city{background:none!important;border:0;color:#d6e3ee;opacity:.50;pointer-events:none;white-space:nowrap;text-align:center;line-height:20px;font-size:11px;font-weight:550;letter-spacing:-.025em;text-shadow:0 1px 5px #11202c}
+.map-workspace .atlas-background-city span::before{content:"";display:inline-block;width:3px;height:3px;background:currentColor;border-radius:50%;vertical-align:2px;margin-right:4px}
+.map-workspace .atlas-city-point,.map-workspace .atlas-club-point{background:transparent;border:0;outline:none;cursor:pointer}
+.atlas-point-token{display:flex;flex-direction:column;align-items:center;gap:4px;width:100%;height:100%;transform-origin:center 21px}
+.atlas-point-stack{position:relative;display:flex;align-items:center;justify-content:center;min-width:40px;height:43px}
+.atlas-point-crest{
+ box-sizing:border-box;display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;border-radius:50%;
+ background:#eaf0f5;border:1.5px solid #d1dce6;box-shadow:0 2px 9px #0a192d85;
+ font-size:12px;font-weight:750;color:#23394b;transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s,border-color .25s
+}
+.atlas-point-crest+.atlas-point-crest{margin-left:-9px}
+.atlas-point-crest:nth-child(1){z-index:2}
+.atlas-point-crest:nth-child(2){z-index:1}
+.atlas-point-crest img{width:30px;height:30px;display:block;object-fit:contain;pointer-events:none}
+.atlas-point-crest.is-second{border-color:#a4b6c8;background:#dce6ee}
+.atlas-point-count{position:absolute;right:-9px;top:0;z-index:4;width:19px;height:19px;display:grid;place-items:center;font-size:10px;font-weight:750;line-height:1;color:#edf7ff;background:#263e55;border:1px solid #90a9c2;border-radius:50%;box-shadow:0 2px 5px #14243370}
+.atlas-point-name{display:block;max-width:100%;font-size:12px;font-weight:650;letter-spacing:-.035em;color:#f2f7fb;opacity:.50;text-shadow:0 2px 7px #102033;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .2s,transform .2s}
+.atlas-club-point .atlas-point-name{opacity:.9;font-size:12px;font-weight:650}
+.atlas-club-point .atlas-point-crest{width:43px;height:43px;flex-basis:43px}
+.atlas-club-point .atlas-point-crest img{width:33px;height:33px}
+.atlas-city-point:hover .atlas-point-crest,.atlas-city-point:focus-visible .atlas-point-crest,.atlas-club-point:hover .atlas-point-crest,.atlas-club-point:focus-visible .atlas-point-crest,.atlas-point-token.is-picked .atlas-point-crest{transform:translateY(-3px) scale(1.1);border-color:#fff;box-shadow:0 0 0 3px #b5d7f455,0 6px 16px #09152690}
+.atlas-city-point:hover .atlas-point-name,.atlas-city-point:focus-visible .atlas-point-name,.atlas-club-point:hover .atlas-point-name,.atlas-club-point:focus-visible .atlas-point-name,.atlas-point-token.is-picked .atlas-point-name{opacity:1;transform:translateY(-1px)}
+.atlas-point-token.is-picked .atlas-point-crest{box-shadow:0 0 0 4px #9fc6f477,0 0 20px #9ed4ff55}
+.atlas-city-point:focus-visible,.atlas-club-point:focus-visible{outline:1px dashed #c9ddef;outline-offset:3px;border-radius:5px}
+.map-workspace[data-traveling="true"] .atlas-point-token{animation:none!important;opacity:0}
+.map-workspace:not([data-traveling="true"]) .atlas-point-token{animation:atlasArrival .55s cubic-bezier(.17,.85,.26,1) var(--atlas-delay,0ms) both}
+.map-workspace .leaflet-atlas-leaders-pane{transition:opacity .2s;pointer-events:none}
+.map-workspace[data-traveling="true"] .leaflet-atlas-leaders-pane{opacity:0}
+.map-workspace .leaflet-atlas-city-labels-pane{pointer-events:none}
+.map-workspace[data-traveling="true"] .leaflet-atlas-city-labels-pane{opacity:0}
+@media(max-width:790px){
+ .atlas-point-stack{min-width:33px;height:35px}
+ .atlas-point-crest{width:32px;height:32px;flex-basis:32px}
+ .atlas-point-crest+.atlas-point-crest{margin-left:-8px}
+ .atlas-point-crest img{width:24px;height:24px}
+ .atlas-point-name,.atlas-club-point .atlas-point-name{font-size:10.5px}
+ .atlas-point-count{width:16px;height:16px;font-size:9px;right:-7px}
+ .atlas-club-point .atlas-point-crest{width:35px;height:35px;flex-basis:35px}
+ .atlas-club-point .atlas-point-crest img{width:27px;height:27px}
+ .map-workspace .atlas-background-city{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){.map-workspace:not([data-traveling="true"]) .atlas-point-token{animation:none!important}.atlas-point-crest,.atlas-point-name,.map-workspace .leaflet-atlas-leaders-pane{transition:none!important}}

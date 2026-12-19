@@ -19,7 +19,7 @@ const state={country:countryCenters[params.get("country")]?params.get("country")
  division:["1","2"].includes(params.get("division"))?Number(params.get("division")):"all",
  cityKey:params.get("city")||null,
  query:"",favoritesOnly:params.get("favorites")==="1",clubs:[],leagues:new Map(),selectedId:params.get("club")||null,
- map:null,markerLayer:null,geoLayer:null,countryLayer:null,countryLabels:null,markers:new Map(),followers:[],storageInvalid:false,ready:false,loading:false};
+ map:null,markerLayer:null,pointLayer:null,leaderLayer:null,regionLayer:null,worldCityLabels:null,geoLayer:null,countryLayer:null,countryLabels:null,markers:new Map(),followers:[],storageInvalid:false,ready:false,loading:false};
 const simplify=value=>String(value||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu,"");
 const usableCoord=club=>Number.isFinite(club.lat)&&Number.isFinite(club.lng)&&Math.abs(club.lat)<=90&&Math.abs(club.lng)<=180;
 const clubName=club=>club?.nameKo||club?.name||"";
@@ -119,6 +119,7 @@ function syncDrawer(){
 function finishTravel(token){
  if(token!==travelSequence)return;
  clearTimeout(travelTimer);
+ layoutAtlasPoints();renderWorldCityLabels();
  workspace().dataset.traveling="false";
 }
 function beginTravel(){
@@ -321,6 +322,7 @@ function markerIcon(club){
  const crestUrl=root.ClubLogos?.fastUrl?.(club.name)||root.ClubLogos?.localUrl?.(club.name);
  const withCrest=(zoom>=9||currentStep()==="club")&&typeof crestUrl==="string"&&/^assets\/club-crests(?:-96)?\/[a-z0-9-]+\.(?:svg|webp)$/.test(crestUrl);
  if(withCrest){
+  if(state.cityKey&&!state.query&&!state.favoritesOnly)return individualClubIcon(club);
   classes.push("has-crest");
   return root.L.divIcon({className:"club-pin-shell",html:'<span class="'+classes.join(" ")+'"><img src="'+crestUrl+'" loading="lazy" decoding="async" alt=""></span>',iconSize:[52,52],iconAnchor:[26,26]});
  }
@@ -344,7 +346,7 @@ function countryTooltip(code){
 async function loadLocalGeoOutline(){
  if(!state.map||!root.L?.geoJSON)return;
  try{
-  const r=await fetch("./data/europe-base.geojson?v=20261219-ne50",{cache:"force-cache"});
+  const r=await fetch("./data/europe-base.geojson?v=20261219-worldfull",{cache:"force-cache"});
   if(!r.ok)throw Error("Europe outline "+r.status);
   const data=await r.json();
   if(!state.map||data.type!=="FeatureCollection"||!Array.isArray(data.features))throw Error("Invalid geography");
@@ -353,18 +355,52 @@ async function loadLocalGeoOutline(){
   state.geoLayer=root.L.geoJSON(data,{pane:"atlas-geography",interactive:false,
    smoothFactor:.35,style:()=>({color:"#40546a",weight:.55,opacity:.52,lineJoin:"round",lineCap:"round",fillColor:"#27394c",fillOpacity:1})}).addTo(state.map);
   createCountryHotspots(data);
+  loadRegions();
   workspace().dataset.mapReady="true";
   state.map.invalidateSize({pan:false});
-  focusDefault();
+  focusDefault();renderWorldCityLabels();
  }catch(e){
   workspace().dataset.mapReady="fallback";
   state.map?.invalidateSize({pan:false});
   $("clubMapStatus").textContent="지도 연결이 제한되어 있습니다. 국가 목록에서 선택하세요.";
  }
 }
+async function loadRegions(){
+ try{
+  const r=await fetch("./data/club-regions.geojson?v=20261219-1",{cache:"force-cache"});
+  if(!r.ok)return;
+  const data=await r.json();
+  if(!state.map||data.type!=="FeatureCollection")return;
+  const pane=state.map.createPane("atlas-regions");pane.style.zIndex="445";pane.style.pointerEvents="none";
+  state.regionLayer=root.L.geoJSON(data,{pane:"atlas-regions",interactive:false,smoothFactor:.65,style:regionStyle}).addTo(state.map);
+ }catch(e){/* Optional background detail must not prevent club navigation. */}
+}
+function regionStyle(feature){
+ const world=currentStep()==="country",active=feature.properties?.country===state.country;
+ return {color:"#a1b4c4",opacity:world?.22:active?.43:.10,weight:world?.55:.7,lineJoin:"round",lineCap:"round",fill:false,interactive:false};
+}
+const worldCityNames=new Set(["London","Manchester","Liverpool","Newcastle","Birmingham","Cardiff","Madrid","Barcelona","Valencia","Sevilla","Bilbao","Rome","Milan","Naples","Turin","Palermo","Berlin","Hamburg","Munich","Frankfurt","Dortmund","Cologne"]);
+function renderWorldCityLabels(){
+ if(!state.map||!state.worldCityLabels)return;
+ state.worldCityLabels.clearLayers();
+ if(currentStep()!=="country")return;
+ const map=state.map,size=map.getSize(),taken=[];
+ for(const marker of state.countryLabels?.getLayers?.()||[]){
+  const p=map.latLngToContainerPoint(marker.getLatLng());
+  taken.push({x:p.x,y:p.y,w:103,h:48});
+ }
+ for(const city of cityGroups(state.clubs).filter(c=>worldCityNames.has(c.nameEn))){
+  const p=map.latLngToContainerPoint([city.lat,city.lng]),w=Math.max(35,city.name.length*12+10),h=22;
+  if(p.x<22||p.x>size.x-22||p.y<25||p.y>size.y-22||taken.some(q=>Math.abs(q.x-p.x)<(q.w+w)/2&&Math.abs(q.y-p.y)<(q.h+h)/2))continue;
+  taken.push({x:p.x,y:p.y,w,h});
+  const icon=root.L.divIcon({className:"atlas-background-city",html:'<span>'+escapeHtml(city.name)+'</span>',iconSize:[w,h],iconAnchor:[w/2,h/2]});
+  root.L.marker([city.lat,city.lng],{pane:"atlas-city-labels",icon,interactive:false,keyboard:false}).addTo(state.worldCityLabels);
+ }
+}
 function updateCountryHotspots(){
  if(!state.map)return;
  const visible=currentStep()==="country";
+ if(state.regionLayer)state.regionLayer.setStyle(regionStyle);
  if(state.countryLayer){
   const pane=state.map.getPane("atlas-country-hit");if(pane)pane.style.pointerEvents=visible?"auto":"none";
   state.countryLayer.eachLayer(layer=>{
@@ -433,13 +469,20 @@ function createMap(){
    iconCreateFunction:clusterIcon,removeOutsideVisibleBounds:true,chunkedLoading:true
   }):root.L.layerGroup();
   state.map.addLayer(state.markerLayer);
+  state.pointLayer=root.L.layerGroup().addTo(state.map);
+  state.leaderLayer=root.L.layerGroup().addTo(state.map);
+  const leaderPane=state.map.createPane("atlas-leaders");leaderPane.style.zIndex="470";leaderPane.style.pointerEvents="none";
+  const labelPane=state.map.createPane("atlas-city-labels");labelPane.style.zIndex="448";labelPane.style.pointerEvents="none";
+  state.worldCityLabels=root.L.layerGroup().addTo(state.map);
   state.map.on("zoomend",()=>updateVisibleMarkerIcons());
+  state.map.on("moveend resize",()=>{layoutAtlasPoints();renderWorldCityLabels();});
   state.map.whenReady(()=>{root.requestAnimationFrame?.(()=>state.map.invalidateSize({pan:false}));});
   loadLocalGeoOutline();
  }catch(e){workspace().dataset.mapReady="fallback";$("clubMapStatus").textContent="지도 표시를 완료하지 못했습니다. 구단 목록은 이용할 수 있습니다.";state.map=null;}
 }
 // Open the overlapping city-center markers as real, labeled club choices.
 function revealCityClubs(){
+ if(state.cityKey&&!state.query&&!state.favoritesOnly){layoutAtlasPoints();return;}
  const layer=state.markerLayer;
  if(!layer?.getVisibleParent)return;
  const groups=new Set();
@@ -455,38 +498,109 @@ function updateVisibleMarkerIcons(){
   if(club)marker.setIcon(markerIcon(club));
  }
 }
+function pointSize(){return root.matchMedia?.("(max-width: 790px)").matches?[74,54]:[92,64];}
+function pointCrest(club){
+ const url=localCrest(club),initials=(club.name||"FC").replace(/[^A-Za-z]/g,"").slice(0,2).toUpperCase()||"FC";
+ return '<span class="atlas-point-crest'+(club.division===2?' is-second':'')+'">'+(url?'<img src="'+url+'" alt="" decoding="async">':initials)+'</span>';
+}
 function cityIcon(city){
- return crestPreviewIcon(city.clubs,"atlas-city-shell");
+ const teams=[...city.clubs].sort((a,b)=>a.division-b.division||teamCollator.compare(clubName(a),clubName(b))),size=pointSize();
+ const count=teams.length,delay=Math.abs(Math.round(city.lat*13+city.lng*21))%240;
+ return root.L.divIcon({className:"atlas-city-point",html:'<span class="atlas-point-token" style="--atlas-delay:'+delay+'ms"><span class="atlas-point-stack">'+teams.slice(0,2).map(pointCrest).join("")+(count>2?'<span class="atlas-point-count">'+count+'</span>':'')+'</span><span class="atlas-point-name">'+escapeHtml(city.name)+'</span></span>',iconSize:size,iconAnchor:[size[0]/2,21]});
+}
+function individualClubIcon(club){
+ const size=pointSize(),selected=state.selectedId===club.id?" is-picked":"",name=clubName(club).replace(/\s+(FC|AFC|CF)$/i,"");
+ return root.L.divIcon({className:"atlas-club-point",html:'<span class="atlas-point-token'+selected+'"><span class="atlas-point-stack">'+pointCrest(club)+'</span><span class="atlas-point-name">'+escapeHtml(name)+'</span></span>',iconSize:size,iconAnchor:[size[0]/2,21]});
+}
+// Screen-space collision layout: never merge unrelated cities or change their real anchor.
+function layoutNodePositions(points,width,height,w,h){
+ const placed=[],result=[];
+ const candidates=[[0,0]];
+ for(let radius=28;radius<=310;radius+=22){
+  const count=Math.max(8,Math.ceil(radius*.26));
+  for(let i=0;i<count;i++){const a=i*2*Math.PI/count;candidates.push([Math.cos(a)*radius,Math.sin(a)*radius]);}
+ }
+ const collides=(x,y,q)=>Math.abs(x-q.x)<w+3&&Math.abs(y-q.y)<h+3;
+ for(const point of points){
+  if(point.x<-w||point.x>width+w||point.y<-h||point.y>height+h){result.push(point);continue;}
+  let best=null,score=Infinity;
+  for(const [dx,dy] of candidates){
+   const x=Math.max(w/2+5,Math.min(width-w/2-5,point.x+dx)),y=Math.max(24,Math.min(height-h+22,point.y+dy));
+   const hits=placed.reduce((n,q)=>n+(collides(x,y,q)?1:0),0),value=hits*100000+(x-point.x)**2+(y-point.y)**2;
+   if(value<score){score=value;best={x,y};if(value===0)break;}
+  }
+  if(score>=100000){
+   // A crowded mobile map can exhaust the local rings: search the remaining free screen space.
+   for(let y=24;y<=height-h+22;y+=8){for(let x=w/2+5;x<=width-w/2-5;x+=8){
+    if(placed.some(q=>collides(x,y,q)))continue;
+    const value=(x-point.x)**2+(y-point.y)**2;
+    if(value<score){score=value;best={x,y};}
+   }}
+  }
+  placed.push(best);result.push(best);
+ }
+ // If the irregular local placement gets boxed in, re-pack just the visible nodes
+ // on a regular grid, assigning nearest free cells. True coordinates stay unchanged.
+ const visible=points.map((p,i)=>({p,i})).filter(({p})=>p.x>=-w&&p.x<=width+w&&p.y>=-h&&p.y<=height+h);
+ if(visible.some(({i},k)=>visible.slice(0,k).some(({i:j})=>collides(result[i].x,result[i].y,result[j])))){
+  const cells=[];
+  for(let y=24;y<=height-h+22;y+=h+3)for(let x=w/2+2;x<=width-w/2-2;x+=w+3)cells.push({x,y});
+  if(cells.length>=visible.length)for(const {p,i} of visible){
+   let nearest=0,dist=Infinity;
+   for(let c=0;c<cells.length;c++){const n=(cells[c].x-p.x)**2+(cells[c].y-p.y)**2;if(n<dist){dist=n;nearest=c;}}
+   result[i]=cells.splice(nearest,1)[0];
+  }
+ }
+ return result;
+}
+function layoutAtlasPoints(){
+ const map=state.map;
+ if(!map||!state.pointLayer||!state.leaderLayer)return;
+ state.leaderLayer.clearLayers();
+ const markers=state.pointLayer.getLayers(),size=map.getSize();
+ if(!markers.length||!size.x||!size.y)return;
+ const [w,h]=pointSize(),origins=markers.map(m=>map.latLngToContainerPoint(m.atlasOrigin)),positions=layoutNodePositions(origins,size.x,size.y,w,h);
+ for(let i=0;i<markers.length;i++){
+  const m=markers[i],p=positions[i],origin=origins[i],target=map.containerPointToLatLng([p.x,p.y]);
+  m.setLatLng(target);
+  if(Math.hypot(p.x-origin.x,p.y-origin.y)>6){
+   root.L.polyline([m.atlasOrigin,target],{pane:"atlas-leaders",color:"#b4c9dc",weight:.85,opacity:.38,interactive:false,lineCap:"round",className:"atlas-leader-line"}).addTo(state.leaderLayer);
+   root.L.circleMarker(m.atlasOrigin,{pane:"atlas-leaders",radius:2.2,stroke:false,fillColor:"#c1d6e8",fillOpacity:.55,interactive:false}).addTo(state.leaderLayer);
+  }
+ }
 }
 function updateMarkers(filtered){
  if(!state.map||!state.markerLayer)return;
- state.markerLayer.clearLayers();state.markers.clear();
+ state.markerLayer.clearLayers();state.pointLayer?.clearLayers();state.leaderLayer?.clearLayers();state.markers.clear();
+ if(state.worldCityLabels)state.worldCityLabels.clearLayers();
  const step=currentStep();
- if(step==="country")return;
+ if(step==="country"){renderWorldCityLabels();return;}
  if(step==="city"){
   for(const city of cityGroups(filtered)){
    const marker=root.L.marker([city.lat,city.lng],{icon:cityIcon(city),title:city.name+" · "+city.clubs.length+"개 구단",alt:city.name+" 연고지"});
-   marker.bindTooltip(city.name+" · "+city.clubs.length+"팀",{direction:"top",offset:[0,-12],className:"atlas-nation-tooltip",opacity:1});
-   marker.atlasClubs=city.clubs;
+   marker.bindTooltip('<span class="atlas-hover-name">'+escapeHtml(city.name)+'</span><span class="atlas-hover-league">'+city.clubs.slice(0,3).map(c=>escapeHtml(clubName(c))).join(" · ")+(city.clubs.length>3?" 외 "+(city.clubs.length-3)+"팀":"")+'</span>',{direction:"top",offset:[0,-22],className:"atlas-nation-tooltip",opacity:1});
+   marker.atlasClubs=city.clubs;marker.atlasOrigin=[city.lat,city.lng];
    marker.on("click",()=>city.clubs.length===1?selectClub(city.clubs[0],true):selectCity(city.key));
    marker.on("mouseover",()=>{marker.setZIndexOffset(500);});
    marker.on("mouseout",()=>{marker.setZIndexOffset(0);});
    state.markers.set("city:"+city.key,marker);
-   state.markerLayer.addLayer(marker);
+   state.pointLayer.addLayer(marker);
   }
-  return;
+  layoutAtlasPoints();return;
  }
  const visible=state.cityKey&&!state.query&&!state.favoritesOnly
   ?filtered.filter(club=>cityKeyFor(club)===state.cityKey):filtered;
  for(const club of visible){
   if(!usableCoord(club))continue;
   const marker=root.L.marker([club.lat,club.lng],{icon:markerIcon(club),title:clubName(club),alt:clubName(club)+" 지도 마커"});
-  marker.atlasClubs=[club];
+  marker.atlasClubs=[club];marker.atlasOrigin=[club.lat,club.lng];
   marker.bindTooltip(escapeHtml(clubName(club)),{direction:"top",offset:[0,-25],className:"atlas-nation-tooltip",opacity:1});
   marker.on("click",()=>selectClub(club,false));
   state.markers.set(club.id,marker);
-  state.markerLayer.addLayer(marker);
+  if(state.cityKey&&!state.query&&!state.favoritesOnly)state.pointLayer.addLayer(marker);
+  else state.markerLayer.addLayer(marker);
  }
+ layoutAtlasPoints();
 }
 function focusDefault(animate=false){
  if(!state.map)return;
@@ -518,7 +632,8 @@ function focusClub(club){
  if(!state.map||!usableCoord(club))return;
  const layer=state.markers.get(club.id);
  // With overlapping city-center pins, let MarkerCluster spiderfy the shared point.
- if(layer&&typeof state.markerLayer.zoomToShowLayer==="function"){
+ if(layer&&state.pointLayer?.hasLayer(layer)){state.map.panTo(layer.getLatLng(),{animate:!reducedMotion(),duration:.3});}
+ else if(layer&&typeof state.markerLayer.zoomToShowLayer==="function"){
   state.markerLayer.zoomToShowLayer(layer,()=>{if(!state.map)return;state.map.panTo([club.lat,club.lng],{animate:true,duration:.3});});
  }else{
   state.map.setView([club.lat,club.lng],Math.max(state.map.getZoom(),club.precision==="stadium-approx"?11:9),{animate:true});
