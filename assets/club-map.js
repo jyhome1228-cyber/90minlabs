@@ -112,9 +112,16 @@ function cityGroups(clubs){
 }
 function syncDrawer(){
  const show=currentStep()!=="country"&&(rosterOpen||Boolean(state.selectedId));
- workspace().dataset.drawer=show?"open":"closed";
+ const frame=workspace(),profile=Boolean(state.selectedId)&&currentStep()!=="country",wasOpen=frame.dataset.profile==="open";
+ frame.dataset.drawer=show?"open":"closed";
+ frame.dataset.profile=profile?"open":"closed";
+ $("clubMapSidebar")?.setAttribute("aria-label",profile?"구단 프로필":"국가·도시·구단 탐색 목록");
+ if(profile!==wasOpen){
+  if(!profile)root.AtlasClubProfile?.clear();
+  if(state.map){state.map.invalidateSize({animate:false,pan:true});layoutAtlasPoints();}
+ }
  const button=$("clubMapRoster");
- if(button){button.hidden=currentStep()==="country";button.setAttribute("aria-expanded",String(show));button.setAttribute("aria-label",show?"구단 목록 닫기":"구단 목록");button.title=show?"구단 목록 닫기":"구단 목록";}
+ if(button){button.hidden=currentStep()==="country"||profile;button.setAttribute("aria-expanded",String(show));button.setAttribute("aria-label",show?"구단 목록 닫기":"구단 목록");button.title=show?"구단 목록 닫기":"구단 목록";}
 }
 function finishTravel(token){
  if(token!==travelSequence)return;
@@ -651,7 +658,8 @@ function showDetail(club){
  const isStadium=club.precision==="stadium-approx";
  $("clubMapDetailPrecision").textContent=isStadium?"경기장 근사 위치":"연고 도시 대표 위치";
  $("clubMapDetailNote").textContent=isStadium?"외부 자료의 경기장 근사 좌표이며 공식 위치 검증이 필요합니다.":"마커는 도시 대표 지점입니다. 홈구장 건물 위치가 아닙니다.";
- staticCrest($("clubMapDetailCrest"),club,true);
+ const oldCrest=$("clubMapDetailCrest"),crest=oldCrest.cloneNode(false);oldCrest.replaceWith(crest);
+ staticCrest(crest,club,true);
  const href=profileUrl(club),link=$("clubMapProfile");
  if(href){link.href=href;link.classList.remove("is-disabled");link.removeAttribute("aria-disabled");link.textContent="구단 상세 보기";}
  else if($("clubAtlas")){
@@ -663,6 +671,7 @@ function showDetail(club){
  follow.setAttribute("aria-pressed",String(active));
  follow.disabled=state.storageInvalid;
  follow.onclick=()=>updateFavorite(club);
+ root.AtlasClubProfile?.render(club);
 }
 function closeDetail(){
  state.selectedId=null;$("clubMapDetail").hidden=true;
