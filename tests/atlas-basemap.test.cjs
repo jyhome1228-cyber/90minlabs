@@ -21,7 +21,7 @@ test('local Natural Earth fallback provides recognizable European geography',()=
 });
 test('map uses local country outlines without requesting raster tiles',()=>{
  const js=read('assets/club-map.js');
- assert.match(js,/fetch\("\.\/data\/europe-base\.geojson"/);
+ assert.match(js,/fetch\("\.\/data\/europe-base\.geojson\?v=20261219-ne50"/);
  assert.match(js,/function loadLocalGeoOutline\(/);
  assert.doesNotMatch(js,/tile\.openstreetmap\.org|L\.tileLayer/);
  assert.match(js,/addAttribution\("Natural Earth"\)/);
@@ -68,13 +68,13 @@ test('map keeps the roster optional and has motion with reduced motion support',
  const js=read('assets/club-map.js'),css=read('assets/club-map.css');
  assert.match(js,/function syncDrawer\(\)/);
  assert.match(js,/function beginTravel\(\)/);
- assert.match(js,/if\(reducedMotion\(\)\)return/);
+ assert.match(js,/if\(reducedMotion\(\)\)/);
  assert.match(css,/data-drawer="open"/);
  assert.match(css,/@keyframes atlasTokenIn/);
  assert.match(css,/prefers-reduced-motion:reduce/);
  for(const page of ['index.html','club-map.html']){
   const html=read(page);
-  for(const id of ['clubMapRoster','clubMapMapFit','clubMapDrawerClose','clubMapStageMeta'])assert.match(html,new RegExp('id="'+id+'"'));
+  for(const id of ['clubMapRoster','clubMapWorld','clubMapDrawerClose'])assert.match(html,new RegExp('id="'+id+'"'));
  }
 });
 test('city tokens include clear text and an expanded click target',()=>{
@@ -83,4 +83,26 @@ test('city tokens include clear text and an expanded click target',()=>{
  assert.match(js,/escapeHtml\(label\)/);
  assert.match(css,/\.atlas-marker-name\{/);
  assert.match(css,/\.map-workspace \.map-pin\.has-crest\{width:52px/);
+});
+
+test('more detailed 50m geography preserves coastlines and country outlines',()=>{
+ assert.match(countries.source,/1:50m/);
+ for(const name of ['United Kingdom','Spain','Italy','Germany']){
+  const f=countries.features.find(x=>x.properties.name===name);
+  const polygons=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;
+  const vertices=polygons.flat().reduce((n,ring)=>n+ring.length,0);
+  assert.ok(vertices>200,name+' geometry too coarse');
+ }
+});
+test('map is chrome-free on entry and reveals crests at camera completion',()=>{
+ const js=read('assets/club-map.js'),css=read('assets/club-map.css');
+ for(const p of ['index.html','club-map.html']){
+  const html=read(p);
+  for(const id of ['clubMapStageName','clubMapStageMeta','clubMapMapFit'])assert.doesNotMatch(html,new RegExp('id="'+id+'"'));
+  assert.doesNotMatch(html,/전체 화면으로 보기/);
+  assert.match(html,/atlas-icon-back/);
+ }
+ assert.match(js,/state\.map\.once\("moveend",complete\)/);
+ assert.match(js,/--atlas-delay/);
+ assert.match(css,/@keyframes atlasArrival/);
 });

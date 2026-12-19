@@ -788,3 +788,57 @@ body.club-map-route .skip-link:focus{position:fixed;z-index:1000;top:8px;left:8p
 .map-workspace .map-sidebar.has-selection .map-controls,.map-workspace .map-sidebar.has-selection .atlas-breadcrumb{display:none!important}
 .map-workspace .map-sidebar.has-selection .map-detail{background:#fff;box-sizing:border-box}
 @media(max-width:790px){.map-workspace .map-sidebar.has-selection .map-detail{padding:15px 17px}.map-workspace .map-sidebar.has-selection .map-detail-meta{margin-bottom:12px;padding:12px 0;gap:9px}.map-workspace .map-sidebar.has-selection .map-detail-heading{margin-bottom:12px}.map-workspace .map-sidebar.has-selection{overflow-y:auto!important}}
+
+/* Atlas 50m: let geography be the entire first screen. */
+.map-workspace .map-stage .leaflet-container{
+ background:#152536;
+ background-image:radial-gradient(ellipse at 50% 42%,#253b50 0%,#1a2d40 52%,#132333 100%);
+}
+.map-workspace .leaflet-atlas-geography-pane path,.map-workspace .leaflet-atlas-country-hit-pane path{stroke-linejoin:round;stroke-linecap:round}
+.map-workspace .map-stage .leaflet-interactive{transition:fill .36s cubic-bezier(.2,.7,.25,1),stroke .32s,stroke-opacity .32s}
+.map-workspace[data-stage="country"] .leaflet-atlas-country-hit-pane path:hover{filter:drop-shadow(0 0 9px #9dbbd835)}
+.map-workspace .atlas-world-hud{top:17px;left:18px}
+.map-workspace .atlas-world-actions{top:17px;right:18px;left:auto}
+.map-workspace .atlas-world-hud:has(button[hidden]),.map-workspace .atlas-world-actions:has(button[hidden]){display:none!important}
+.map-workspace .atlas-icon-back,.map-workspace .atlas-icon-roster{
+ box-sizing:border-box;width:38px;height:38px;min-height:38px;padding:0!important;border:1px solid #68809765;
+ background:#1b3043b8;border-radius:50%;box-shadow:none;color:#fff;backdrop-filter:blur(8px);
+ display:inline-flex;position:relative;align-items:center;justify-content:center
+}
+.atlas-icon-back>span{width:10px;height:10px;border-left:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-left:4px}
+.atlas-icon-roster>span{width:15px;height:12px;border-top:2px solid currentColor;border-bottom:2px solid currentColor;position:relative}
+.atlas-icon-roster>span::before{content:"";height:2px;width:15px;position:absolute;left:0;top:3px;background:currentColor}
+.map-workspace .atlas-icon-back:hover,.map-workspace .atlas-icon-roster:hover{background:#324d65;color:#fff;transform:scale(1.08);border-color:#b0c4d9}
+.map-workspace .atlas-world-node{position:relative;display:flex;justify-content:center;align-items:center;gap:6px;transition:transform .26s cubic-bezier(.16,1,.3,1)}
+.map-workspace .atlas-node-name{padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;font-size:15px;font-weight:720;letter-spacing:-.035em;color:#eff5fa;text-shadow:0 2px 8px #071323a0;white-space:nowrap}
+.map-workspace .atlas-country-target{box-sizing:border-box;width:6px;height:6px;flex:0 0 6px;margin:0;border:0;background:#bad7ed;box-shadow:0 0 12px #b4d4ef66;animation:none;transition:box-shadow .3s,transform .3s,background .3s}
+.map-workspace .atlas-nation-shell:hover .atlas-world-node,.map-workspace .atlas-nation-shell:focus-visible .atlas-world-node{transform:translateY(-3px) scale(1.08)}
+.map-workspace .atlas-nation-shell:hover .atlas-node-name,.map-workspace .atlas-nation-shell:focus-visible .atlas-node-name{background:transparent;color:#fff;border:0}
+.map-workspace .atlas-nation-shell:hover .atlas-country-target,.map-workspace .atlas-nation-shell:focus-visible .atlas-country-target{background:#fff;transform:scale(1.2);box-shadow:0 0 0 5px #b7d8f14d,0 0 17px #c4e4fa}
+.map-workspace .atlas-nation-shell:focus-visible{outline:1px solid #a8c6dc;outline-offset:2px;border-radius:6px}
+.map-workspace .leaflet-tooltip.atlas-nation-tooltip{
+ border:0;background:#152638e8;color:#fff;padding:11px 14px;border-radius:5px;box-shadow:0 6px 22px #07111e55
+}
+.map-workspace:not([data-map-ready="fallback"]) .map-status{
+ position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;margin:-1px!important;padding:0!important;border:0!important;
+}
+.map-workspace .map-legend{display:none!important}
+.map-workspace .leaflet-marker-pane,.map-workspace .leaflet-tooltip-pane{transition:opacity .32s cubic-bezier(.2,.7,.25,1)}
+.map-workspace[data-traveling="true"] .atlas-map-token,.map-workspace[data-traveling="true"] .map-pin.has-crest{animation:none!important;opacity:0}
+.map-workspace:not([data-traveling="true"]) .atlas-map-token{animation:atlasArrival .62s cubic-bezier(.17,.85,.26,1) var(--atlas-delay,0ms) both}
+.map-workspace:not([data-traveling="true"]) .map-pin.has-crest{animation:atlasArrival .5s cubic-bezier(.17,.85,.26,1) both}
+@keyframes atlasArrival{
+ 0%{opacity:0;scale:.65;translate:0 14px}
+ 72%{opacity:1;scale:1.035;translate:0 -1px}
+ 100%{opacity:1;scale:1;translate:0 0}
+}
+@media(max-width:790px){
+ .map-workspace .atlas-world-hud{top:12px;left:12px}
+ .map-workspace .atlas-world-actions{top:12px;right:12px;left:auto}
+ .map-workspace .atlas-node-name{font-size:13px}
+ .map-workspace .atlas-icon-back,.map-workspace .atlas-icon-roster{width:35px;height:35px;min-height:35px}
+}
+@media(prefers-reduced-motion:reduce){
+ .map-workspace .atlas-world-node,.map-workspace .atlas-country-target,.map-workspace .map-stage .leaflet-interactive,.map-workspace .leaflet-marker-pane,.map-workspace .leaflet-tooltip-pane{transition:none!important}
+ .map-workspace:not([data-traveling="true"]) .atlas-map-token,.map-workspace:not([data-traveling="true"]) .map-pin.has-crest{animation:none!important}
+}
