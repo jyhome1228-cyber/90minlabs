@@ -10,6 +10,7 @@ const koToEn=new Map();
 for(const [en,ko] of enToKo){if(!koToEn.has(ko)||en.length<koToEn.get(ko).length)koToEn.set(ko,en);}
 const koPairs=[...koToEn.entries()].sort((a,b)=>b[0].length-a[0].length);
 const labels={
+"좋아하는 팀을 찾아보세요.":"Find your favorite team.",
 "경기만 보고 끝내지 마세요.":"Don't just watch the match.",
 "나만의 기록을 남겨보세요.":"Keep a record of your game.",
 "회원가입 후에는 승·무·패 예측과 관심 구단을 한곳에 모으고, 매주 경기의 흐름을 나만의 기록으로 이어갈 수 있습니다.":"With membership, bring your predictions and favorite clubs together and build your personal match record.",

@@ -504,12 +504,61 @@ function createCountryHotspots(data){
  }
  updateCountryHotspots();
 }
+// Trackpad pinch is a ctrl+wheel gesture in Chromium/Firefox, and a
+// GestureEvent in desktop Safari. Keep normal wheel scrolling available to the page.
+function bindMapPinch(map){
+ const canvas=map.getContainer();
+ let remainder=0,frame=0,anchor=null,lastInput=0,safariScale=null;
+ const flush=()=>{
+  frame=0;
+  if(isTraveling()){remainder=0;return;}
+  const step=.25;
+  const delta=Math.trunc(remainder/step)*step;
+  if(!delta)return;
+  remainder-=delta;
+  const zoom=map.getZoom();
+  const target=Math.max(map.getMinZoom(),Math.min(map.getMaxZoom(),zoom+delta));
+  if(target===zoom){remainder=0;return;}
+  map.setZoomAround(anchor,target,{animate:false});
+ };
+ const queue=(delta,event)=>{
+  const now=Date.now();
+  if(now-lastInput>250)remainder=0;
+  lastInput=now;
+  anchor=Number.isFinite(event.clientX)&&Number.isFinite(event.clientY)?map.mouseEventToContainerPoint(event):map.getSize().divideBy(2);
+  remainder+=delta;
+  if(!frame)frame=root.requestAnimationFrame(flush);
+ };
+ canvas.addEventListener("wheel",event=>{
+  if(!event.ctrlKey)return;
+  event.preventDefault();
+  if(safariScale!==null||isTraveling())return;
+  const pixels=event.deltaY*(event.deltaMode===1?16:event.deltaMode===2?canvas.clientHeight:1);
+  queue(-pixels/120,event);
+ },{passive:false,capture:true});
+ // Desktop Safari's trackpad path is separate from Leaflet's native mobile touch zoom.
+ if(root.matchMedia?.("(pointer: fine)").matches){
+  canvas.addEventListener("gesturestart",event=>{
+   event.preventDefault();safariScale=1;remainder=0;
+  },{passive:false});
+  canvas.addEventListener("gesturechange",event=>{
+   event.preventDefault();
+   if(safariScale===null||!Number.isFinite(event.scale)||event.scale<=0)return;
+   const delta=Math.log2(event.scale/safariScale);safariScale=event.scale;
+   if(!isTraveling())queue(delta,event);
+  },{passive:false});
+  canvas.addEventListener("gestureend",event=>{
+   event.preventDefault();safariScale=null;
+  },{passive:false});
+ }
+}
 function createMap(){
  if(!root.L){workspace().dataset.mapReady="fallback";$("clubMapStatus").textContent="지도 라이브러리를 불러오지 못했습니다. 국가 목록을 이용하세요.";return;}
  try{
   state.map=root.L.map("clubMapCanvas",{scrollWheelZoom:false,zoomControl:false,preferCanvas:false,minZoom:2,maxZoom:18,zoomSnap:.25,zoomDelta:.5}).setView(countryCenters[state.country].center,countryCenters[state.country].zoom);
   state.map.attributionControl.setPrefix(false);
-  // Use native double-click, pinch and keyboard zoom without map chrome.
+  // Keep native touch, double-click and keyboard zoom, plus desktop trackpad pinch.
+  bindMapPinch(state.map);
   state.map.attributionControl.addAttribution("Natural Earth");
   state.map.on("click",()=>{closeDetail();});
   state.markerLayer=root.L.markerClusterGroup?root.L.markerClusterGroup({
@@ -889,7 +938,6 @@ async function start(){
   }else if(state.country==="all")state.cityKey=null;
   state.ready=true;appendCountryCounts();createMap();renderFiltered();
   if(chosen)selectClub(chosen,true);
-  $("clubMapDisclaimer").textContent="구단 위치는 대부분 연고 도시의 대표 지점으로 표시되며, 실제 홈구장 입구와 다를 수 있습니다. 일부 잉글랜드 구단은 경기장 근사 좌표를 사용합니다. 국가 경계 © Natural Earth.";
  }catch(e){
   workspace().dataset.mapReady="fallback";
   $("clubMapStatus").textContent="지도 데이터를 가져오지 못했습니다. 새로고침 후 다시 확인해 주세요.";
