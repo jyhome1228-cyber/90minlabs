@@ -1,10 +1,10 @@
 {
-  "lastCheckedAtKst": "2026-12-19T14:13:52+09:00",
+  "lastCheckedAtKst": "2026-12-19T14:45:33+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 5,
-  "previouslyFinished": 1269,
+  "completedUpdated": 0,
+  "previouslyFinished": 1274,
   "existingScoreConflicts": [
     {
       "league": "bundesliga",
@@ -44,65 +44,8 @@
     }
   ],
   "unmatchedSourceResults": 23,
-  "updatedLeagueStandings": [
-    "epl",
-    "seriea",
-    "bundesliga",
-    "ligue1",
-    "laliga"
-  ],
+  "updatedLeagueStandings": [],
   "skippedStandings": [],
-  "changedMatches": [
-    {
-      "league": "championship",
-      "date": "2026-12-19",
-      "home": "West Bromwich Albion",
-      "away": "Sheffield United",
-      "score": [
-        2,
-        0
-      ]
-    },
-    {
-      "league": "seriea",
-      "date": "2026-12-19",
-      "home": "Frosinone",
-      "away": "Lazio",
-      "score": [
-        2,
-        6
-      ]
-    },
-    {
-      "league": "seriea",
-      "date": "2026-12-19",
-      "home": "Lecce",
-      "away": "Internazionale",
-      "score": [
-        1,
-        5
-      ]
-    },
-    {
-      "league": "bundesliga",
-      "date": "2026-12-19",
-      "home": "FC Bayern München",
-      "away": "SV Werder Bremen",
-      "score": [
-        2,
-        0
-      ]
-    },
-    {
-      "league": "uecl",
-      "date": "2026-12-18",
-      "home": "Jablonec",
-      "away": "Iberia Tbilisi",
-      "score": [
-        1,
-        0
-      ]
-    }
-  ],
+  "changedMatches": [],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
