@@ -23810,8 +23810,15 @@
       "homeTeamLeague": "uecl",
       "awayTeam": "Iberia Tbilisi",
       "awayTeamLeague": "uecl",
-      "status": "scheduled",
-      "round": "6"
+      "status": "finished",
+      "round": "6",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/UEFA_1_conference-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-19T14:13:52+09:00"
     },
     {
       "date": "2026-12-18",
@@ -24007,8 +24014,15 @@
       "awayTeam": "Lazio",
       "awayTeamLeague": "seriea",
       "awayCrest": 110,
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        2,
+        6
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-19T14:13:52+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24022,8 +24036,15 @@
       "awayTeam": "Werder Bremen",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 12,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-19T14:13:52+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24037,8 +24058,15 @@
       "awayTeam": "Inter",
       "awayTeamLeague": "seriea",
       "awayCrest": 108,
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        1,
+        5
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-19T14:13:52+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24046,8 +24074,15 @@
       "league": "championship",
       "home": "West Bromwich Albion",
       "away": "Sheffield United",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-19T14:13:52+09:00"
     },
     {
       "date": "2026-12-19",
@@ -43041,7 +43076,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-18T14:24:35+09:00",
+  "verifiedAtKst": "2026-12-19T14:13:52+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
