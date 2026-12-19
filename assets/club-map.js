@@ -7,7 +7,8 @@
 const $=id=>document.getElementById(id);
 const FAVORITES_KEY="90minlabs.myteams.v1",FAVORITE_LIMIT=18;
 const teamCollator=new Intl.Collator("ko",{numeric:true,sensitivity:"base"});
-let searchTimer=0;
+let searchTimer=0,travelTimer=0;
+let rosterOpen=false;
 const reducedMotion=()=>Boolean(root.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
 const workspace=()=>$("clubMapCanvas").closest(".map-workspace");
 const nationNames={GB:"United Kingdom",ES:"Spain",IT:"Italy",DE:"Germany"};
@@ -109,13 +110,27 @@ function cityGroups(clubs){
  }
  return [...groups.values()].sort((a,b)=>b.clubs.length-a.clubs.length||teamCollator.compare(a.name,b.name));
 }
+function syncDrawer(){
+ const show=currentStep()!=="country"&&(rosterOpen||Boolean(state.selectedId));
+ workspace().dataset.drawer=show?"open":"closed";
+ const button=$("clubMapRoster");
+ if(button){button.hidden=currentStep()==="country";button.setAttribute("aria-expanded",String(show));button.textContent=show?"목록 닫기":"구단 목록";}
+}
+function beginTravel(){
+ clearTimeout(travelTimer);
+ if(reducedMotion())return;
+ workspace().dataset.traveling="true";
+ travelTimer=setTimeout(()=>{workspace().dataset.traveling="false";},680);
+}
 function clearSelection(){
  state.selectedId=null;
  $("clubMapDetail").hidden=true;
+ syncDrawer();
  $("clubMapDetail").closest(".map-sidebar")?.classList.remove("has-selection");
 }
 function selectCountry(country){
  if(!countries[country])return;
+ rosterOpen=false;beginTravel();
  state.country=country;state.cityKey=null;state.query="";state.favoritesOnly=false;
  $("clubMapSearch").value="";
  clearSelection();renderFiltered({animate:true});
@@ -124,6 +139,7 @@ function selectCity(key){
  if(state.country==="all")return;
  const found=cityGroups(filterClubs()).find(c=>c.key===key);
  if(!found)return;
+ rosterOpen=false;beginTravel();
  state.cityKey=key;clearSelection();renderFiltered({keepView:true});
  if(state.map){
   const target=[found.lat,found.lng],zoom=8.75;
@@ -138,6 +154,7 @@ function selectCity(key){
  }
 }
 function backExplore(){
+ rosterOpen=false;beginTravel();
  if(state.query){state.query="";$("clubMapSearch").value="";clearSelection();}
  else if(state.favoritesOnly){state.favoritesOnly=false;clearSelection();}
  else if(state.cityKey){state.cityKey=null;clearSelection();}
@@ -200,7 +217,10 @@ function updateExploreUI(filtered){
  chooser.hidden=step!=="country";
  const sidebar=$("clubMapSidebar");if(sidebar)sidebar.dataset.stage=step;
  workspace().dataset.stage=step;
+ syncDrawer();
  $("clubMapWorld").hidden=step==="country";
+ $("clubMapWorld").textContent=state.cityKey?"‹ "+(countries[state.country]||"국가")+" 전체":"‹ 유럽 전체";
+ $("clubMapWorld").setAttribute("aria-label",state.cityKey?"국가 전체 지도로 돌아가기":"유럽 전체 지도로 돌아가기");
  const tabs=root.document.querySelector(".map-country-tabs");if(tabs)tabs.hidden=step==="country";
  const controls=root.document.querySelector(".map-controls");if(controls)controls.dataset.step=step;
  const legend=root.document.querySelector(".map-legend");
@@ -222,6 +242,8 @@ function updateExploreUI(filtered){
  if(step==="country")$("clubMapListCount").textContent="4개 국가 · 8개 리그";
  const stageLabel=$("clubMapStageName");
  if(stageLabel)stageLabel.textContent=step==="country"?"유럽 구단 지도":step==="city"?countries[state.country]:city?.name||countries[state.country]||"구단 선택";
+ const meta=$("clubMapStageMeta");
+ if(meta)meta.textContent=step==="country"?"4개 국가 · 8개 리그":(step==="city"?leagueNames[state.country]+" · "+filtered.length+"개 구단":(city?city.clubs.length:filtered.length)+"개 구단");
  const bar=root.document.querySelector(".map-results-bar");if(bar)bar.hidden=step==="country";
  // Show the country club crest gallery immediately.
  updateCountryHotspots();
@@ -258,6 +280,7 @@ function localCrest(club){
  const crestUrl=root.ClubLogos?.fastUrl?.(club.name)||root.ClubLogos?.localUrl?.(club.name);
  return typeof crestUrl==="string"&&/^assets\/club-crests(?:-96)?\/[a-z0-9-]+\.(?:svg|webp)$/.test(crestUrl)?crestUrl:null;
 }
+const escapeHtml=value=>String(value??"").replace(/[&<>"\']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
 function crestPreviewIcon(clubs,kind){
  const unique=[...new Map(clubs.map(club=>[club.id,club])).values()];
  const preview=unique.slice(0,3);
@@ -267,8 +290,12 @@ function crestPreviewIcon(clubs,kind){
   const initials=(club.name||"FC").replace(/[^A-Za-z]/g,"").slice(0,2).toUpperCase()||"FC";
   return '<span class="atlas-preview-crest'+(club.division===2?' is-second':'')+'">'+(url?'<img src="'+url+'" alt="" decoding="async">':initials)+'</span>';
  }).join("");
- const size=preview.length*28+(more?25:0)+10;
- return root.L.divIcon({className:kind+" atlas-preview-shell",html:'<span class="atlas-preview">'+tiles+(more?'<span class="atlas-preview-more">+'+more+'</span>':'')+'</span>',iconSize:[size,38],iconAnchor:[size/2,19]});
+ const cities=new Map();
+ for(const club of unique){const city=club.cityKo||club.city;if(city)cities.set(city,(cities.get(city)||0)+1);}
+ const ranked=[...cities.entries()].sort((a,b)=>b[1]-a[1]);
+ const label=ranked.length===1?ranked[0][0]:ranked.length>1?ranked[0][0]+" 외 "+(ranked.length-1)+"곳":"구단";
+ const size=Math.max(92,preview.length*42+(more?31:0)+12);
+ return root.L.divIcon({className:kind+" atlas-preview-shell",html:'<span class="atlas-map-token"><span class="atlas-preview">'+tiles+(more?'<span class="atlas-preview-more">+'+more+'</span>':'')+'</span><span class="atlas-marker-name">'+escapeHtml(label)+'</span></span>',iconSize:[size,75],iconAnchor:[size/2,29]});
 }
 function markerIcon(club){
  const classes=["map-pin",club.division===2?"is-second":"",isFav(club)?"is-favorite":"",state.selectedId===club.id?"is-current":""].filter(Boolean);
@@ -277,7 +304,7 @@ function markerIcon(club){
  const withCrest=(zoom>=9||currentStep()==="club")&&typeof crestUrl==="string"&&/^assets\/club-crests(?:-96)?\/[a-z0-9-]+\.(?:svg|webp)$/.test(crestUrl);
  if(withCrest){
   classes.push("has-crest");
-  return root.L.divIcon({className:"club-pin-shell",html:'<span class="'+classes.join(" ")+'"><img src="'+crestUrl+'" loading="lazy" decoding="async" alt=""></span>',iconSize:[42,42],iconAnchor:[21,21]});
+  return root.L.divIcon({className:"club-pin-shell",html:'<span class="'+classes.join(" ")+'"><img src="'+crestUrl+'" loading="lazy" decoding="async" alt=""></span>',iconSize:[52,52],iconAnchor:[26,26]});
  }
  return root.L.divIcon({className:"club-pin-shell",html:'<span class="'+classes.join(" ")+'"></span>',iconSize:[22,22],iconAnchor:[11,11]});
 }
@@ -288,8 +315,8 @@ function clusterIcon(group){
 // A local, deliberately simplified map: no roads, labels, or external raster tiles.
 function activeCountryStyle(code,hover=false){
  const selected=state.country===code;
- return {color:hover?"#203a50":"#9aabb9",weight:hover?2.2:1.15,
-  opacity:1,fillColor:hover?"#243e55":selected?"#b3c6d7":"#9cb1c3",fillOpacity:1};
+ return {color:hover?"#e1eefb":"#778da5",weight:hover?2.4:1.4,
+  opacity:1,fillColor:hover?"#6789ad":selected?"#526e8a":"#40566d",fillOpacity:1};
 }
 const leagueNames={GB:"프리미어리그 · 챔피언십",ES:"라리가 · 라리가 2",IT:"세리에 A · 세리에 B",DE:"분데스리가 · 2. 분데스리가"};
 function countryTooltip(code){
@@ -306,7 +333,7 @@ async function loadLocalGeoOutline(){
   state.map.createPane("atlas-geography");
   const pane=state.map.getPane("atlas-geography");pane.style.zIndex="245";pane.style.pointerEvents="none";
   state.geoLayer=root.L.geoJSON(data,{pane:"atlas-geography",interactive:false,
-   style:()=>({color:"#c0c8ce",weight:1,opacity:1,fillColor:"#f0f2f2",fillOpacity:1})}).addTo(state.map);
+   style:()=>({color:"#52647a",weight:1,opacity:1,fillColor:"#263747",fillOpacity:1})}).addTo(state.map);
   createCountryHotspots(data);
   workspace().dataset.mapReady="true";
   state.map.invalidateSize({pan:false});
@@ -321,9 +348,10 @@ function updateCountryHotspots(){
  if(!state.map)return;
  const visible=currentStep()==="country";
  if(state.countryLayer){
+  const pane=state.map.getPane("atlas-country-hit");if(pane)pane.style.pointerEvents=visible?"auto":"none";
   state.countryLayer.eachLayer(layer=>{
    const code=layer.atlasCode;
-   layer.setStyle(visible?activeCountryStyle(code):{...activeCountryStyle(code),fillColor:state.country===code?"#d1dce4":"#f0f2f2",color:"#aebac4"});
+   layer.setStyle(visible?activeCountryStyle(code):{...activeCountryStyle(code),fillColor:state.country===code?"#526e8a":"#263747",color:state.country===code?"#8ca3ba":"#52647a"});
   });
  }
  if(state.countryLabels){
@@ -347,7 +375,7 @@ function createCountryHotspots(data){
    geo.on("click",event=>{
     if(currentStep()!=="country")return;
     root.L.DomEvent?.stopPropagation?.(event.originalEvent||event);
-    geo.closeTooltip();selectCountry(code);
+    geo.closeTooltip();geo.getElement?.()?.blur?.();selectCountry(code);
    });
    geo.bindTooltip(countryTooltip(code),{sticky:true,direction:"top",className:"atlas-nation-tooltip",opacity:1});
    geo.on("tooltipopen",()=>{if(currentStep()!=="country")geo.closeTooltip();});
@@ -357,7 +385,7 @@ function createCountryHotspots(data){
  const markerLocations={GB:[53.5,-2.1],ES:[40.3,-3.7],IT:[42.8,12.4],DE:[51.2,10.3]};
  state.countryLabels=root.L.layerGroup();
  for(const [code,latlng] of Object.entries(markerLocations)){
-  const icon=root.L.divIcon({className:"atlas-nation-shell",html:'<span class="atlas-country-target" aria-hidden="true"></span>',iconSize:[36,36],iconAnchor:[18,18]});
+  const icon=root.L.divIcon({className:"atlas-nation-shell",html:'<span class="atlas-world-node"><span class="atlas-country-target" aria-hidden="true"></span><span class="atlas-node-name">'+countries[code]+'</span></span>',iconSize:[100,54],iconAnchor:[50,15]});
   const marker=root.L.marker(latlng,{icon,keyboard:true,alt:countries[code]+" 선택",title:countries[code]+" 선택"});
   marker.bindTooltip(countryTooltip(code),{direction:"top",offset:[0,-12],className:"atlas-nation-tooltip",opacity:1});
   const highlight=()=>shapes.get(code)?.setStyle(activeCountryStyle(code,true));
@@ -379,10 +407,11 @@ function createMap(){
  try{
   state.map=root.L.map("clubMapCanvas",{scrollWheelZoom:false,zoomControl:false,preferCanvas:false,minZoom:2,maxZoom:18,zoomSnap:.25,zoomDelta:.5}).setView(countryCenters[state.country].center,countryCenters[state.country].zoom);
   state.map.attributionControl.setPrefix(false);
+  root.L.control?.zoom?.({position:"bottomright"})?.addTo(state.map);
   state.map.attributionControl.addAttribution("Natural Earth");
   state.map.on("click",()=>{closeDetail();});
   state.markerLayer=root.L.markerClusterGroup?root.L.markerClusterGroup({
-   showCoverageOnHover:false,spiderfyOnMaxZoom:true,animate:false,spiderfyDistanceMultiplier:1.65,maxClusterRadius:zoom=>currentStep()==="city"?65:48,disableClusteringAtZoom:12,
+   showCoverageOnHover:false,spiderfyOnMaxZoom:true,animate:false,spiderfyDistanceMultiplier:2.45,maxClusterRadius:zoom=>zoom<8?92:56,disableClusteringAtZoom:12,
    iconCreateFunction:clusterIcon,removeOutsideVisibleBounds:true,chunkedLoading:true
   }):root.L.layerGroup();
   state.map.addLayer(state.markerLayer);
@@ -435,6 +464,7 @@ function updateMarkers(filtered){
   if(!usableCoord(club))continue;
   const marker=root.L.marker([club.lat,club.lng],{icon:markerIcon(club),title:clubName(club),alt:clubName(club)+" 지도 마커"});
   marker.atlasClubs=[club];
+  marker.bindTooltip(escapeHtml(clubName(club)),{direction:"top",offset:[0,-25],className:"atlas-nation-tooltip",opacity:1});
   marker.on("click",()=>selectClub(club,false));
   state.markers.set(club.id,marker);
   state.markerLayer.addLayer(marker);
@@ -444,7 +474,7 @@ function focusDefault(animate=false){
  if(!state.map)return;
  state.map.invalidateSize({pan:false,animate:false});
  state.map.stop();
- const motion=animate&&!reducedMotion(),opts={animate:motion,duration:.72,padding:[32,32],maxZoom:8};
+ const motion=animate&&!reducedMotion(),mobile=root.matchMedia?.("(max-width: 790px)").matches,opts={animate:motion,duration:.85,paddingTopLeft:mobile?[28,104]:[92,108],paddingBottomRight:mobile?[28,84]:[92,95],maxZoom:8};
  const set=(center,zoom)=>motion?state.map.flyTo(center,zoom,{duration:.72}):state.map.setView(center,zoom,{animate:false});
  const fit=bounds=>motion?state.map.flyToBounds(bounds,opts):state.map.fitBounds(bounds,{...opts,animate:false});
  if(currentStep()==="country"){
@@ -478,6 +508,7 @@ function focusClub(club){
 }
 function showDetail(club){
  const panel=$("clubMapDetail");panel.hidden=false;
+ syncDrawer();
  const sidebar=panel.closest(".map-sidebar");if(sidebar)sidebar.classList.add("has-selection");
  $("clubMapDetailName").textContent=clubName(club);
  $("clubMapDetailEn").textContent=club.name;
@@ -502,6 +533,7 @@ function showDetail(club){
 }
 function closeDetail(){
  state.selectedId=null;$("clubMapDetail").hidden=true;
+ syncDrawer();
  $("clubMapDetail").closest(".map-sidebar")?.classList.remove("has-selection");
  updateUrl();
  root.document.querySelectorAll(".map-club-row.is-selected").forEach(row=>row.classList.remove("is-selected"));
@@ -510,6 +542,7 @@ function closeDetail(){
 function selectClub(club,focus){
  const fromCountry=currentStep()==="city";
  if(fromCountry||state.country==="all"||scopeCountry(club)!==state.country){
+  if(fromCountry)beginTravel();
   state.country=scopeCountry(club);state.cityKey=cityKeyFor(club);
   renderFiltered({keepView:true});
  }
@@ -532,8 +565,8 @@ function selectClub(club,focus){
  }else if(focus)focusClub(club);
  if(root.matchMedia?.("(max-width: 790px)").matches){
   const reduced=Boolean(root.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
-  const target=focus&&!fromCountry?$("clubMapCanvas"):$("clubMapDetail");
-  root.requestAnimationFrame?.(()=>target.scrollIntoView({behavior:reduced?"auto":"smooth",block:"center"}));
+  const target=$("clubMapCanvas");
+  root.requestAnimationFrame?.(()=>target.scrollIntoView({behavior:reduced?"auto":"smooth",block:"start"}));
  }
  $("clubMapStatus").textContent=clubName(club)+" · "+(club.precision==="stadium-approx"?"경기장 근사 위치":"연고 도시 기준 위치");
 }
@@ -564,11 +597,12 @@ function renderFiltered({keepView=false,animate=false}={}){
   state.selectedId=null;$("clubMapDetail").hidden=true;
   $("clubMapDetail").closest(".map-sidebar")?.classList.remove("has-selection");
  }
+ syncDrawer();
  if(!keepView)focusDefault(animate);
  updateUrl();
  if(!state.storageInvalid){
   $("clubMapStatus").textContent=state.map
-   ?stage==="country"?"국가를 선택하세요.":stage==="city"?"구단 로고를 선택하세요.":"구단을 선택하세요."
+   ?stage==="country"?"국가를 선택하세요":stage==="city"?"도시 또는 구단을 선택하세요":"구단을 선택하세요"
    :"지도 연결이 제한되어 있습니다. 왼쪽 국가·도시 목록으로 탐색할 수 있습니다.";
  }
 }
@@ -587,7 +621,13 @@ function bindControls(){
   btn.addEventListener("click",()=>selectCountry(country));
  });
  $("clubMapBack").addEventListener("click",backExplore);
- $("clubMapWorld").addEventListener("click",()=>{state.country="all";state.cityKey=null;state.division="all";state.query="";state.favoritesOnly=false;$("clubMapSearch").value="";clearSelection();renderFiltered({animate:true});});
+ $("clubMapWorld").addEventListener("click",backExplore);
+ $("clubMapRoster").addEventListener("click",()=>{
+  if(workspace().dataset.drawer==="open"){rosterOpen=false;closeDetail();}
+  else{rosterOpen=true;syncDrawer();}
+ });
+ $("clubMapMapFit").addEventListener("click",()=>{beginTravel();focusDefault(true);});
+ $("clubMapDrawerClose").addEventListener("click",()=>{rosterOpen=false;closeDetail();$("clubMapRoster").focus();});
  root.document.querySelectorAll("[data-map-division]").forEach(btn=>btn.addEventListener("click",()=>{
   state.division=btn.dataset.mapDivision==="all"?"all":Number(btn.dataset.mapDivision);clearSelection();renderFiltered();
  }));

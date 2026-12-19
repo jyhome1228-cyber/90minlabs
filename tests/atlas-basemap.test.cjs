@@ -63,3 +63,24 @@ test('all catalog club crests use local URLs and country marker clusters preview
  assert.equal(cluster.html,icon.html);
  assert.match(a.cityIcon({clubs:[clubs[0]]}).html,/<img /);
 });
+
+test('map keeps the roster optional and has motion with reduced motion support',()=>{
+ const js=read('assets/club-map.js'),css=read('assets/club-map.css');
+ assert.match(js,/function syncDrawer\(\)/);
+ assert.match(js,/function beginTravel\(\)/);
+ assert.match(js,/if\(reducedMotion\(\)\)return/);
+ assert.match(css,/data-drawer="open"/);
+ assert.match(css,/@keyframes atlasTokenIn/);
+ assert.match(css,/prefers-reduced-motion:reduce/);
+ for(const page of ['index.html','club-map.html']){
+  const html=read(page);
+  for(const id of ['clubMapRoster','clubMapMapFit','clubMapDrawerClose','clubMapStageMeta'])assert.match(html,new RegExp('id="'+id+'"'));
+ }
+});
+test('city tokens include clear text and an expanded click target',()=>{
+ const js=read('assets/club-map.js'),css=read('assets/club-map.css');
+ assert.match(js,/atlas-marker-name/);
+ assert.match(js,/escapeHtml\(label\)/);
+ assert.match(css,/\.atlas-marker-name\{/);
+ assert.match(css,/\.map-workspace \.map-pin\.has-crest\{width:52px/);
+});
