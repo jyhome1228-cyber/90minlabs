@@ -992,10 +992,18 @@ body.club-map-route .skip-link:focus{position:fixed;z-index:1000;top:8px;left:8p
 .map-workspace .map-canvas{overscroll-behavior:contain}
 .atlas-explore-prompt{display:none}
 .map-workspace[data-stage="country"][data-map-ready="true"] .atlas-explore-prompt{
- position:absolute;top:28px;left:30px;z-index:650;display:block;margin:0;
- color:#f2f6fa;font-size:clamp(18px,1.65vw,25px);font-weight:650;letter-spacing:-.035em;
+ position:absolute;inset:auto 20px max(44px,calc(env(safe-area-inset-bottom,0px) + 28px));z-index:650;display:block;margin:0;
+ text-align:center;color:#f2f6fa;font-size:clamp(18px,1.65vw,25px);font-weight:650;letter-spacing:-.035em;
  line-height:1.4;text-shadow:0 2px 12px #101d2a;pointer-events:none;
+ animation:atlasExplorePromptIn .85s cubic-bezier(.16,1,.3,1) .22s both;
+}
+@keyframes atlasExplorePromptIn{
+ from{opacity:0;transform:translateY(16px)}
+ to{opacity:1;transform:translateY(0)}
 }
 @media(max-width:790px){
- .map-workspace[data-stage="country"][data-map-ready="true"] .atlas-explore-prompt{top:19px;left:20px;font-size:18px}
+ .map-workspace[data-stage="country"][data-map-ready="true"] .atlas-explore-prompt{bottom:max(30px,calc(env(safe-area-inset-bottom,0px) + 20px));font-size:18px}
+}
+@media(prefers-reduced-motion:reduce){
+ .map-workspace[data-stage="country"][data-map-ready="true"] .atlas-explore-prompt{animation:none}
 }
