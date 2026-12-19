@@ -201,9 +201,39 @@ main .breadcrumb{margin-bottom:52px;line-height:1.9}
 .club-archive-note{padding-top:11px;font-size:12px;color:#777;line-height:1.8}
 @media(max-width:650px){.club-timeline li{grid-template-columns:65px minmax(0,1fr);gap:12px}.club-achievements,.club-rivals{grid-template-columns:1fr}.hero-actions{margin-top:15px}}
 
+
+/* Stadium-led profile. The dark identity header remains when photography is unavailable. */
+main.container{padding-top:30px}
+main .breadcrumb{margin-bottom:22px}
+.hero{position:relative;isolation:isolate;overflow:hidden;min-height:340px;padding:38px 42px 72px;gap:25px;background:linear-gradient(112deg,#14212c,#253c50);color:white;border:0;align-items:center}
+.hero>.crest,.hero>.crest+div{position:relative;z-index:2}
+.hero>.crest{width:100px;height:100px;padding:14px;background:#fff;border:none}
+.hero h1{color:#fff;font-size:clamp(29px,3.2vw,45px);line-height:1.19;letter-spacing:-.045em}
+.hero .eyebrow,.hero .subname{color:#e3e9ee}
+.hero .meta-pills{margin-top:16px}
+.hero .pill{background:#fff1;border-color:#fff4;color:white}
+.hero .club-follow{color:#fff;background:#ffffff18;border-color:#ffffff80}
+.hero .club-follow:hover,.hero .club-follow[aria-pressed=true]{color:#172535;background:#fff}
+.hero .club-follow-status{color:#e3e9ee}
+.stadium-hero-image{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;display:none}
+.hero.has-stadium-photo .stadium-hero-image:not([hidden]){display:block;animation:stadiumFade .65s ease both}
+.stadium-hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,#101e2bea 0%,#142333b8 33%,#14233336 75%),linear-gradient(0deg,#101c29b0,transparent 36%);z-index:-1}
+.stadium-hero-caption{position:absolute;bottom:16px;right:23px;left:23px;z-index:3;text-align:right;line-height:1.4}
+.stadium-hero-caption strong{display:block;font-size:14px;color:white;font-weight:650}
+.stadium-hero-caption small{color:#e4e9ef;font-size:10px}
+.stadium-hero-caption a{color:inherit;text-decoration:underline}
+#clubNextFixture{margin-bottom:38px}
+#teamNextFixture .next-fixture-card{max-width:100%}
+@keyframes stadiumFade{from{opacity:0}to{opacity:1}}
+@media(max-width:650px){main.container{padding-top:20px}main .breadcrumb{margin-bottom:18px}.hero{min-height:350px;padding:26px 20px 76px;gap:13px;align-items:center}.hero>.crest{width:64px;height:64px;padding:9px}.hero h1{font-size:27px}.stadium-hero-overlay{background:linear-gradient(90deg,#142333db,#14233370),linear-gradient(0deg,#101c29d0,transparent 40%)}.stadium-hero-caption{left:15px;right:15px;bottom:12px}}
+@media(prefers-reduced-motion:reduce){.hero.has-stadium-photo .stadium-hero-image{animation:none!important}}
+
 </style><link rel="stylesheet" href="assets/site-shell.css?v=20261124-authmenu1">
 <script src="assets/site-shell.js?v=20261124-stability1" defer></script>
-<script src="assets/club-logos.js?v=20261219-webp162fast2" defer></script>
+<script src="assets/club-logos.js?v=20261219-webp162fast2"></script>
+<script src="assets/stadium-hero.js?v=20261219-fixture6"></script>
+<script src="assets/club-fixture.js?v=20261219-fixture6"></script>
+<link rel="stylesheet" href="assets/club-fixture.css?v=20261219-fixture6">
 <script src="assets/team-names-ko.js?v=20261123-i18n" defer></script>
 <script src="assets/site-language.js?v=20261124-layout2" defer></script>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=90">
@@ -244,11 +274,15 @@ main .breadcrumb{margin-bottom:52px;line-height:1.9}
 <div id="invalid" class="error" hidden>선택한 구단을 찾을 수 없어. <a href="leagues.html">리그 순위에서 다시 선택하기</a></div>
 <div id="content" hidden>
 <div class="hero">
+<img id="stadiumHeroImage" class="stadium-hero-image" alt="" hidden fetchpriority="high">
+<div class="stadium-hero-overlay" aria-hidden="true"></div>
+<div class="stadium-hero-caption"><strong id="stadiumHeroName"></strong><small id="stadiumHeroCredit" hidden></small></div>
 <div class="crest" id="crest"><span class="crest-fallback">FC</span></div>
 <div><div class="eyebrow" id="heroLeague">LEAGUE</div><h1 id="teamTitle"></h1><div class="subname" id="teamEnglish"></div><div class="meta-pills" id="pills"></div><div class="hero-actions"><button id="clubFollow" class="club-follow" type="button" aria-pressed="false" hidden>MY CLUB에 저장</button><span id="clubFollowStatus" class="club-follow-status" role="status" aria-live="polite"></span></div></div>
 </div>
 <div class="layout">
 <div>
+<section class="section" id="clubNextFixture"><h2>다음 경기</h2><div id="teamNextFixture" aria-live="polite">경기 일정 확인 중</div></section>
 <section class="section" id="clubHistory"><h2>구단 소개와 역사</h2><p class="description" id="history">구단 소개를 불러오는 중이야.</p><div class="source" id="historySource"></div></section>
 <section class="section" id="clubArchive" hidden><h2>구단 역사 아카이브</h2><p class="club-archive-intro">대표적인 연혁·우승 기록·라이벌과 레전드를 살펴보세요. 전체 역사와 역대 모든 우승 기록을 뜻하지는 않습니다.</p><div id="clubArchiveBody"></div><p id="clubArchiveNotice" class="club-archive-note" role="status"></p><div id="clubArchiveSources" class="source"></div></section>
 <section class="section" id="teamStructure"><h2>감독과 선수단</h2><div class="two-col"><div class="box"><h3>감독</h3><p id="manager">최신 명단 확인 중</p><a class="external" id="managerLink" hidden target="_blank" rel="noopener noreferrer">감독 정보 출처</a></div><div class="box"><h3>선수단 구성</h3><p id="squadSummary">선수 정보 확인 중</p></div></div><div id="squadGroups"></div><div class="source" id="squadSource">선수단 자료 확인 중</div><div class="squad-links" id="squadLinks"></div><div class="season-profile" id="uefaRecord" hidden></div></section>
@@ -303,7 +337,7 @@ main .breadcrumb{margin-bottom:52px;line-height:1.9}
   </div>
 </footer>
 <script>
-const names={epl:"프리미어리그",laliga:"라리가",seriea:"세리에 A",bundesliga:"분데스리가",ligue1:"리그앙",ucl:"챔피언스리그",uel:"유로파리그",uecl:"컨퍼런스리그"};
+const names={championship:"챔피언십",laliga2:"라리가 2",serieb:"세리에 B",bundesliga2:"2. 분데스리가",epl:"프리미어리그",laliga:"라리가",seriea:"세리에 A",bundesliga:"분데스리가",ligue1:"리그앙",ucl:"챔피언스리그",uel:"유로파리그",uecl:"컨퍼런스리그"};
 const expectedCountry={epl:["England","United Kingdom"],seriea:["Italy"],bundesliga:["Germany"],ligue1:["France","Monaco"],laliga:["Spain"],ucl:["Greece","Norway","Belgium","Turkey","Austria","Netherlands","Portugal","Slovakia","Azerbaijan","Ukraine","Czech Republic","Czechia"],uel:null,uecl:null};
 const params=new URLSearchParams(location.search);
 const teamName=params.get("team")||"";
@@ -640,11 +674,18 @@ function showMatches(events,tid){
 async function loadTeam(){
  const [reg,standings,matchHistory]=await Promise.all([getJSON("data/team-profiles.json"),getJSON("data/league-data.json"),getJSON("data/team-results.json").catch(()=>null)]);
  currentRegistry=reg;
- const local=reg.clubs?.[pageKey];
+ let local=reg.clubs?.[pageKey],catalogOnly=false;
  const leagueData=standings.leagues?.[league];
- if(!local||(!leagueData&&!["ucl","uel","uecl"].includes(league))){select("invalid").hidden=false;return}
+ if(!local&&["championship","laliga2","serieb","bundesliga2"].includes(league)){
+  const catalog=await getJSON("data/club-map.json").catch(()=>null);
+  const club=catalog?.clubs?.find(c=>c.legacyKey===pageKey);
+  if(club){local={...club,wikiKo:club.nameKo,searchName:club.name,wikiSearchUrl:"https://en.wikipedia.org/w/index.php?search="+encodeURIComponent(club.name)};catalogOnly=true;}
+ }
+ if(!local||(!leagueData&&!catalogOnly&&!["ucl","uel","uecl"].includes(league))){select("invalid").hidden=false;return}
  currentLocalProfile=local;
  select("content").hidden=false;
+ window.StadiumHero?.render({...local,league});
+ window.ClubFixture?.load({...local,league}).then(match=>window.ClubFixture.render(select("teamNextFixture"),match)).catch(()=>window.ClubFixture.render(select("teamNextFixture"),null));
  updateFollowButton();
  document.title=teamName+" 구단 정보 | 90MIN LABS";
  show("teamTitle",local.wikiKo||teamName);show("teamEnglish",teamName);
@@ -653,12 +694,12 @@ async function loadTeam(){
  const compTeams=reg.uefaCompetitions?.[league]?.teams;
  summaryOf(teamName,compTeams?compTeams.map(c=>({name:c.team,league:c.league})):Object.values(reg.clubs||{}).filter(c=>c.league===league).map(c=>({name:c.name,league:c.league})));
  setCrest(window.ClubLogos?.fastUrl?.(local.name)||window.ClubLogos?.localUrl?.(local.name)||local.badgeUrl||(local.crestId?"https://crests.football-data.org/"+local.crestId+".png":""),teamName);
- if(!local.badgeUrl)fallbackBadge(local);
+ if(!local.badgeUrl&&!window.ClubLogos?.localUrl?.(local.name))fallbackBadge(local);
  if(local.cityKo)show("location",[local.countryKo,local.cityKo].filter(Boolean).join(" · "));
  if(local.stadium){show("stadium",local.stadium);const loc=[local.stadium,local.cityKo].filter(Boolean).join(", ");select("maplink").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(loc);select("maplink").hidden=false;}
  if(local.stadiumSourceUrl){select("stadiumSource").href=local.stadiumSourceUrl;select("stadiumSource").hidden=false;}
  if(local.foundedYear)show("founded",local.foundedYear+"년 (구단 역사)");
- setHistory(local);
+ if(!catalogOnly)setHistory(local);else appendLink(select("historySource"),"구단 역사 검색",local.wikiSearchUrl);
  if(MYCLUB_LEAGUES.has(league))getJSON("data/club-heritage.json").then(data=>renderClubArchive(data.clubs?.[pageKey],data.clubs)).catch(()=>renderClubArchive(null,null));
  renderCompetitions({});
  select("squadSummary").textContent="공식 선수단 등록 정보 확인";
@@ -668,6 +709,16 @@ async function loadTeam(){
  if(local.wikiSearchUrl)appendLink(squadLinks,"구단 소개 더 보기",local.wikiSearchUrl);
  if(local.officialWebsite)select("officialNews").href=local.officialWebsite;
  renderStaticSquad(local);
+ if(catalogOnly){
+  show("history","구단 역사 자료 등록 준비 중입니다.");
+  show("manager","감독 정보 미등록");show("squadSummary","선수 명단 미등록");show("squadSource","확인된 선수 자료만 추후 표시합니다.");
+  show("matchNotice","확인된 최근 경기 결과가 등록되지 않았습니다.");
+  select("newsSearch").href="https://news.google.com/search?q="+encodeURIComponent(local.name+" football")+"&hl=ko&gl=KR&ceid=KR:ko";
+  select("officialNews").href=local.wikiSearchUrl;
+  select("officialNews").querySelector("h3").textContent="구단 기본 정보";select("officialNews").querySelector("p").textContent="구단 역사 및 소개 검색";
+  select("crumbLeague").href="club-map.html";select("crumbLeague").textContent="구단 지도";
+  return;
+ }
  const tableData=await getJSON("data/uefa-standings.json").catch(()=>null);
  renderUEFAOverview(local,tableData);
  if(local.manager){staticManagerVerified=true;show("manager",local.manager+" (2026/27 시즌)");const link=select("managerLink");link.hidden=false;link.href=local.managerSourceUrl;link.textContent="감독 명단 출처 · 2026년 11월 23일 확인";}

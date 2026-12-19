@@ -147,7 +147,7 @@ main#leagues{scroll-margin-top:82px}
 </style>
 <link rel="stylesheet" href="assets/site-shell.css?v=20261124-authmenu1">
 <script src="assets/site-shell.js?v=20261124-stability1" defer></script>
-<script src="assets/club-logos.js?v=20261219-webp162fast2" defer></script>
+<script src="assets/club-logos.js?v=20261219-webp162fast2"></script>
 <script src="assets/team-names-ko.js?v=20261123-i18n" defer></script>
 <script src="assets/site-language.js?v=20261124-layout2" defer></script>
 <link rel="icon" type="image/svg+xml" href="favicon.svg?v=90">
@@ -256,11 +256,13 @@ function crest(name) {
  const slug=clubSlugs[name];
  const id=crestIds[name]||state.registry?.clubs?.[state.league+":"+name]?.crestId;
  const fallback='<span class="teamcode" data-crest-team="'+esc(name)+'">'+esc(name.slice(0,3).toUpperCase())+'</span>';
- if(!slug && !id)return fallback;
- const urls=[];
+ const profile=state.registry?.clubs?.[state.league+":"+name];
+ const search=profile?.searchName||name;
+ const urls=[window.ClubLogos?.fastUrl(name),window.ClubLogos?.localUrl(name),window.ClubLogos?.fastUrl(search),window.ClubLogos?.localUrl(search)].filter(Boolean);
+ if(!urls.length&&!slug&&!id)return fallback;
  if(id)urls.push('https://crests.football-data.org/'+id+'.png');
  if(slug)urls.push('https://sachawd.github.io/wc26-assets/club-logos/clubs_'+slug+'.png');
- return '<img class="teamlogo" loading="lazy" alt="'+esc(name)+' 엠블럼" data-sources="'+encodeURIComponent(JSON.stringify(urls))+'" data-step="0" src="'+esc(urls[0])+'">';
+ return '<img class="teamlogo" loading="lazy" alt="'+esc(name)+' 엠블럼" data-sources="'+encodeURIComponent(JSON.stringify([...new Set(urls)]))+'" data-step="0" src="'+esc(urls[0])+'">';
 }
 document.addEventListener('error',event=>{
  const img=event.target;

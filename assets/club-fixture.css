@@ -1,0 +1,10 @@
+
+.next-fixture-card{display:grid;gap:10px;padding:17px 19px;background:#f0f4f7;border:1px solid #e0e7ec;color:#182637}
+.next-fixture-top{display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:650;font-size:12px}
+.next-fixture-venue{padding:4px 8px;background:#263c53;color:#fff;font-size:11px}
+.next-fixture-pair{display:flex;align-items:center;gap:10px;font-size:17px;line-height:1.4}
+.next-fixture-crest{display:grid;place-items:center;width:39px;height:39px;flex:0 0 39px;font-size:12px}
+.next-fixture-crest img{width:100%;height:100%;object-fit:contain}
+.next-fixture-ground{font-size:14px;font-weight:650;overflow-wrap:anywhere}
+.next-fixture-ground small,.next-fixture-note,.next-fixture-source,.next-fixture-empty{color:#536778;font-size:11px;line-height:1.5}
+.next-fixture-source{text-decoration:underline;justify-self:start}

@@ -1,7 +1,7 @@
 /* Map-side club profile: existing site datasets, lazy-loaded on selection. */
 (function(root){
 "use strict";
-const paths=["team-profiles","team-results","league-data","club-heritage"];
+const paths=["team-profiles","team-results","league-data","club-heritage","nearby-fixtures","club-map"];
 let revision=0, inflight=null, cached=null, cacheAt=0;
 const norm=s=>String(s||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]/g,"");
 function model(club,db){
@@ -66,6 +66,8 @@ function renderData(parent,club,data){
  fact(facts,"감독",p.manager||"미등록");fact(facts,"창단",founded?founded+"년":null);
  fact(facts,"리그 순위",standing?.rank?standing.rank+"위":null);fact(facts,"승점",standing?.points);
  info.append(facts);source(info,"감독 출처",p.managerSourceUrl,p.managerVerifiedAt);source(info,"순위 출처",l.standings?.sourceUrl,l.standings?.updatedAt);
+ const upcoming=section(parent,"다음 경기");
+ if(root.ClubFixture)root.ClubFixture.render(upcoming,root.ClubFixture.next({...p,...club},data[4],data[5],data[0]));
  const recent=section(parent,"최근 경기");
  if(matches.length){
  const form=node("div","atlas-profile-form");for(const m of matches){const badge=node("span","atlas-form-result",m.result);badge.dataset.result=m.result;form.append(badge);}recent.append(form);

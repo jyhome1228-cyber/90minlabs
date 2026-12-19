@@ -58,7 +58,6 @@ function updateFavorite(club){
  }
 }
 function profileUrl(club){
- if(club.division!==1)return "";
  return "team.html?team="+encodeURIComponent(club.name)+"&league="+encodeURIComponent(club.league);
 }
 function updateUrl(){
