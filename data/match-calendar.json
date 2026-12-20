@@ -24096,8 +24096,15 @@
       "awayTeam": "Newcastle",
       "awayTeamLeague": "epl",
       "awayCrest": 67,
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        1,
+        4
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24105,8 +24112,15 @@
       "league": "championship",
       "home": "Birmingham City",
       "away": "West Ham United",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        0,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24114,8 +24128,15 @@
       "league": "championship",
       "home": "Bristol City",
       "away": "Cardiff City",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        1,
+        4
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24123,8 +24144,15 @@
       "league": "championship",
       "home": "Millwall",
       "away": "Charlton Athletic",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24132,8 +24160,15 @@
       "league": "championship",
       "home": "Swansea City",
       "away": "Preston North End",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24141,8 +24176,15 @@
       "league": "championship",
       "home": "Watford",
       "away": "Bolton Wanderers",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        3,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24156,8 +24198,15 @@
       "awayTeam": "Parma",
       "awayTeamLeague": "seriea",
       "awayCrest": 112,
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        4,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24171,8 +24220,15 @@
       "awayTeam": "Köln",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 1,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        2,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24186,8 +24242,15 @@
       "awayTeam": "Eintracht Frankfurt",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 19,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        4,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24200,8 +24263,15 @@
       "homeCrest": 16,
       "awayTeam": "Paderborn",
       "awayTeamLeague": "bundesliga",
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        3,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-19",
@@ -24214,8 +24284,15 @@
       "awayTeam": "Hamburg",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 7,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24228,8 +24305,15 @@
       "homeCrest": 1044,
       "awayTeam": "Coventry City",
       "awayTeamLeague": "epl",
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24243,8 +24327,15 @@
       "awayTeam": "Fulham",
       "awayTeamLeague": "epl",
       "awayCrest": 63,
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        3,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24257,8 +24348,15 @@
       "homeCrest": 65,
       "awayTeam": "Hull City",
       "awayTeamLeague": "epl",
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24266,8 +24364,15 @@
       "league": "championship",
       "home": "Burnley",
       "away": "Stoke City",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        3,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24275,8 +24380,15 @@
       "league": "championship",
       "home": "Derby County",
       "away": "Lincoln City",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24284,8 +24396,15 @@
       "league": "championship",
       "home": "Middlesbrough",
       "away": "Portsmouth",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        1,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24293,8 +24412,15 @@
       "league": "championship",
       "home": "Norwich City",
       "away": "Wolverhampton Wanderers",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        3,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24302,8 +24428,15 @@
       "league": "championship",
       "home": "Southampton",
       "away": "Blackburn Rovers",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        3,
+        2
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24311,8 +24444,15 @@
       "league": "championship",
       "home": "Wrexham",
       "away": "Queens Park Rangers",
-      "status": "scheduled",
-      "round": "22"
+      "status": "finished",
+      "round": "22",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_2_championship/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24326,8 +24466,15 @@
       "awayTeam": "Como",
       "awayTeamLeague": "seriea",
       "awayCrest": 7397,
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24341,8 +24488,15 @@
       "awayTeam": "Borussia Dortmund",
       "awayTeamLeague": "bundesliga",
       "awayCrest": 4,
-      "status": "scheduled",
-      "round": "14"
+      "status": "finished",
+      "round": "14",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/GER_1_bundesliga/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24356,8 +24510,15 @@
       "awayTeam": "Tottenham",
       "awayTeamLeague": "epl",
       "awayCrest": 73,
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        2,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -24371,8 +24532,15 @@
       "awayTeam": "Juventus",
       "awayTeamLeague": "seriea",
       "awayCrest": 109,
-      "status": "scheduled",
-      "round": "16"
+      "status": "finished",
+      "round": "16",
+      "score": [
+        0,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ITA_1_serie-a/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-20T14:01:46+09:00"
     },
     {
       "date": "2026-12-20",
@@ -43076,7 +43244,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-19T14:13:52+09:00",
+  "verifiedAtKst": "2026-12-20T14:01:46+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",

@@ -1,9 +1,9 @@
 {
-  "lastCheckedAtKst": "2026-12-20T11:50:10+09:00",
+  "lastCheckedAtKst": "2026-12-20T14:01:46+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 0,
+  "completedUpdated": 24,
   "previouslyFinished": 1274,
   "existingScoreConflicts": [
     {
@@ -43,9 +43,256 @@
       "reason": "duplicate provider matches"
     }
   ],
-  "unmatchedSourceResults": 23,
-  "updatedLeagueStandings": [],
+  "unmatchedSourceResults": 27,
+  "updatedLeagueStandings": [
+    "epl",
+    "seriea",
+    "bundesliga",
+    "ligue1",
+    "laliga"
+  ],
   "skippedStandings": [],
-  "changedMatches": [],
+  "changedMatches": [
+    {
+      "league": "epl",
+      "date": "2026-12-19",
+      "home": "Brentford",
+      "away": "Newcastle",
+      "score": [
+        1,
+        4
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-20",
+      "home": "Bournemouth",
+      "away": "Coventry",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-20",
+      "home": "Leeds",
+      "away": "Fulham",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-20",
+      "home": "Man City",
+      "away": "Hull",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-20",
+      "home": "Liverpool",
+      "away": "Spurs",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-19",
+      "home": "Birmingham City",
+      "away": "West Ham United",
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-19",
+      "home": "Bristol City",
+      "away": "Cardiff City",
+      "score": [
+        1,
+        4
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-19",
+      "home": "Millwall",
+      "away": "Charlton Athletic",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-19",
+      "home": "Swansea City",
+      "away": "Preston North End",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-19",
+      "home": "Watford",
+      "away": "Bolton Wanderers",
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-20",
+      "home": "Burnley",
+      "away": "Stoke City",
+      "score": [
+        3,
+        3
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-20",
+      "home": "Derby County",
+      "away": "Lincoln City",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-20",
+      "home": "Middlesbrough",
+      "away": "Portsmouth",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-20",
+      "home": "Norwich City",
+      "away": "Wolverhampton Wanderers",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-20",
+      "home": "Southampton",
+      "away": "Blackburn Rovers",
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-20",
+      "home": "Wrexham",
+      "away": "Queens Park Rangers",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "league": "seriea",
+      "date": "2026-12-19",
+      "home": "Sassuolo",
+      "away": "Parma",
+      "score": [
+        4,
+        1
+      ]
+    },
+    {
+      "league": "seriea",
+      "date": "2026-12-20",
+      "home": "Milan",
+      "away": "Como",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "seriea",
+      "date": "2026-12-20",
+      "home": "Roma",
+      "away": "Juventus",
+      "score": [
+        0,
+        3
+      ]
+    },
+    {
+      "league": "bundesliga",
+      "date": "2026-12-19",
+      "home": "1. FSV Mainz 05",
+      "away": "1. FC Köln",
+      "score": [
+        2,
+        2
+      ]
+    },
+    {
+      "league": "bundesliga",
+      "date": "2026-12-19",
+      "home": "Bayer 04 Leverkusen",
+      "away": "Eintracht Frankfurt",
+      "score": [
+        4,
+        1
+      ]
+    },
+    {
+      "league": "bundesliga",
+      "date": "2026-12-19",
+      "home": "FC Augsburg",
+      "away": "SC Paderborn 07",
+      "score": [
+        3,
+        2
+      ]
+    },
+    {
+      "league": "bundesliga",
+      "date": "2026-12-19",
+      "home": "SV 07 Elversberg",
+      "away": "Hamburger SV",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "bundesliga",
+      "date": "2026-12-20",
+      "home": "RB Leipzig",
+      "away": "Borussia Dortmund",
+      "score": [
+        2,
+        0
+      ]
+    }
+  ],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }

@@ -237,9 +237,18 @@
       "team": "Manchester City",
       "league": "epl",
       "matchName": "Man City",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Man City",
+          "away": "Hull",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Man City",
@@ -340,15 +349,6 @@
           "awayScore": 1,
           "round": "8",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-17",
-          "home": "Man City",
-          "away": "Ipswich",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "7",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -356,9 +356,18 @@
       "team": "Liverpool",
       "league": "epl",
       "matchName": "Liverpool",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Liverpool",
+          "away": "Spurs",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Liverpool",
@@ -459,15 +468,6 @@
           "awayScore": 0,
           "round": "8",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-17",
-          "home": "Brentford",
-          "away": "Liverpool",
-          "homeScore": 1,
-          "awayScore": 2,
-          "round": "7",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -477,9 +477,18 @@
       "team": "Bournemouth",
       "league": "epl",
       "matchName": "Bournemouth",
-      "lastMatchDate": "2026-12-13",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Bournemouth",
+          "away": "Coventry",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-13",
           "home": "Arsenal",
@@ -579,15 +588,6 @@
           "awayScore": 3,
           "round": "8",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-18",
-          "home": "Bournemouth",
-          "away": "Sunderland",
-          "homeScore": 2,
-          "awayScore": 0,
-          "round": "7",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -595,9 +595,18 @@
       "team": "Leeds United",
       "league": "epl",
       "matchName": "Leeds",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Leeds",
+          "away": "Fulham",
+          "homeScore": 3,
+          "awayScore": 0,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Liverpool",
@@ -698,15 +707,6 @@
           "homeScore": 1,
           "awayScore": 1,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-10",
-          "home": "Arsenal",
-          "away": "Leeds",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "6",
           "provider": "fixturedl"
         }
       ]
@@ -943,9 +943,18 @@
       "team": "Tottenham",
       "league": "epl",
       "matchName": "Spurs",
-      "lastMatchDate": "2026-12-14",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Liverpool",
+          "away": "Spurs",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-14",
           "home": "Hull",
@@ -1035,15 +1044,6 @@
           "awayScore": 1,
           "round": "7",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-10",
-          "home": "Man Utd",
-          "away": "Spurs",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "6",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1051,9 +1051,18 @@
       "team": "Brentford",
       "league": "epl",
       "matchName": "Brentford",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Brentford",
+          "away": "Newcastle",
+          "homeScore": 1,
+          "awayScore": 4,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Fulham",
@@ -1157,15 +1166,6 @@
           "awayScore": 2,
           "round": "7",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-10",
-          "home": "Aston Villa",
-          "away": "Brentford",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "6",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1173,9 +1173,18 @@
       "team": "Hull City",
       "league": "epl",
       "matchName": "Hull",
-      "lastMatchDate": "2026-12-14",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Man City",
+          "away": "Hull",
+          "homeScore": 2,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-14",
           "home": "Hull",
@@ -1271,15 +1280,6 @@
           "homeScore": 1,
           "awayScore": 0,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-11",
-          "home": "Hull",
-          "away": "Everton",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "6",
           "provider": "fixturedl"
         }
       ]
@@ -1411,9 +1411,18 @@
       "team": "Newcastle",
       "league": "epl",
       "matchName": "Newcastle",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Brentford",
+          "away": "Newcastle",
+          "homeScore": 1,
+          "awayScore": 4,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Ipswich",
@@ -1503,15 +1512,6 @@
           "awayScore": 1,
           "round": "7",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-12",
-          "home": "Coventry",
-          "away": "Newcastle",
-          "homeScore": 4,
-          "awayScore": 1,
-          "round": "6",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1519,9 +1519,18 @@
       "team": "Coventry City",
       "league": "epl",
       "matchName": "Coventry",
-      "lastMatchDate": "2026-12-13",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Bournemouth",
+          "away": "Coventry",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-13",
           "home": "Coventry",
@@ -1626,15 +1635,6 @@
           "awayScore": 1,
           "round": "7",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-12",
-          "home": "Coventry",
-          "away": "Newcastle",
-          "homeScore": 4,
-          "awayScore": 1,
-          "round": "6",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -1642,9 +1642,18 @@
       "team": "Fulham",
       "league": "epl",
       "matchName": "Fulham",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ENG_1_premier-league/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Leeds",
+          "away": "Fulham",
+          "homeScore": 3,
+          "awayScore": 0,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Fulham",
@@ -1733,15 +1742,6 @@
           "homeScore": 1,
           "awayScore": 0,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-10",
-          "home": "Ipswich",
-          "away": "Fulham",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "6",
           "provider": "fixturedl"
         }
       ]
@@ -2453,9 +2453,18 @@
       "team": "Roma",
       "league": "seriea",
       "matchName": "Roma",
-      "lastMatchDate": "2026-12-13",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Roma",
+          "away": "Juventus",
+          "homeScore": 0,
+          "awayScore": 3,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-13",
           "home": "Lazio",
@@ -2547,15 +2556,6 @@
           "homeScore": 3,
           "awayScore": 3,
           "round": "8",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-17",
-          "home": "Roma",
-          "away": "Genoa",
-          "homeScore": 2,
-          "awayScore": 0,
-          "round": "7",
           "provider": "fixturedl"
         }
       ]
@@ -2683,9 +2683,18 @@
       "team": "Milan",
       "league": "seriea",
       "matchName": "Milan",
-      "lastMatchDate": "2026-12-13",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Milan",
+          "away": "Como",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-13",
           "home": "Napoli",
@@ -2772,15 +2781,6 @@
           "awayScore": 2,
           "round": "8",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-18",
-          "home": "Milan",
-          "away": "Atalanta",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "7",
-          "provider": "fixturedl"
         }
       ],
       "verifiedSourceUrl": "https://www.acmilan.com/en/news/articles/serie-a/2026-11-30/ac-milan-defeats-cagliari-rabiot-seals-0-1-win",
@@ -2790,9 +2790,18 @@
       "team": "Como",
       "league": "seriea",
       "matchName": "Como",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Milan",
+          "away": "Como",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Como",
@@ -2885,15 +2894,6 @@
           "awayScore": 0,
           "round": "8",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-18",
-          "home": "Fiorentina",
-          "away": "Como",
-          "homeScore": 1,
-          "awayScore": 3,
-          "round": "7",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -2901,9 +2901,18 @@
       "team": "Juventus",
       "league": "seriea",
       "matchName": "Juventus",
-      "lastMatchDate": "2026-12-14",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Roma",
+          "away": "Juventus",
+          "homeScore": 0,
+          "awayScore": 3,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-14",
           "home": "Juventus",
@@ -2988,15 +2997,6 @@
           "homeScore": 0,
           "awayScore": 2,
           "round": "8",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-18",
-          "home": "Juventus",
-          "away": "Lazio",
-          "homeScore": 0,
-          "awayScore": 3,
-          "round": "7",
           "provider": "fixturedl"
         }
       ]
@@ -3983,9 +3983,18 @@
       "team": "Parma",
       "league": "seriea",
       "matchName": "Parma",
-      "lastMatchDate": "2026-12-13",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Sassuolo",
+          "away": "Parma",
+          "homeScore": 4,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-13",
           "home": "Parma",
@@ -4073,15 +4082,6 @@
           "awayScore": 3,
           "round": "7",
           "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-10",
-          "home": "Internazionale",
-          "away": "Parma",
-          "homeScore": 3,
-          "awayScore": 0,
-          "round": "6",
-          "provider": "fixturedl"
         }
       ]
     },
@@ -4089,9 +4089,18 @@
       "team": "Sassuolo",
       "league": "seriea",
       "matchName": "Sassuolo",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/ITA_1_serie-a/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Sassuolo",
+          "away": "Parma",
+          "homeScore": 4,
+          "awayScore": 1,
+          "round": "16",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Lecce",
@@ -4173,15 +4182,6 @@
           "homeScore": 4,
           "awayScore": 2,
           "round": "7",
-          "provider": "fixturedl"
-        },
-        {
-          "date": "2026-10-11",
-          "home": "Sassuolo",
-          "away": "Milan",
-          "homeScore": 1,
-          "awayScore": 1,
-          "round": "6",
           "provider": "fixturedl"
         }
       ]
@@ -4506,9 +4506,18 @@
       "team": "Borussia Dortmund",
       "league": "bundesliga",
       "matchName": "Borussia Dortmund",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Borussia Dortmund",
@@ -4593,15 +4602,6 @@
           "homeScore": 0,
           "awayScore": 0,
           "round": "6",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-10-09",
-          "home": "Borussia Dortmund",
-          "away": "SV Werder Bremen",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "5",
           "provider": "openligadb"
         }
       ]
@@ -4836,9 +4836,18 @@
       "team": "RB Leipzig",
       "league": "bundesliga",
       "matchName": "RB Leipzig",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "RB Leipzig",
+          "away": "Borussia Dortmund",
+          "homeScore": 2,
+          "awayScore": 0,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "1. FC Köln",
@@ -4931,15 +4940,6 @@
           "awayScore": 1,
           "round": "6",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-10-10",
-          "home": "RB Leipzig",
-          "away": "Eintracht Frankfurt",
-          "homeScore": 6,
-          "awayScore": 0,
-          "round": "5",
-          "provider": "openligadb"
         }
       ]
     },
@@ -4947,9 +4947,18 @@
       "team": "Bayer Leverkusen",
       "league": "bundesliga",
       "matchName": "Bayer 04 Leverkusen",
-      "lastMatchDate": "2026-12-13",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Bayer 04 Leverkusen",
+          "away": "Eintracht Frankfurt",
+          "homeScore": 4,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-13",
           "home": "SV Werder Bremen",
@@ -5041,15 +5050,6 @@
           "homeScore": 2,
           "awayScore": 1,
           "round": "6",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-10-10",
-          "home": "1. FSV Mainz 05",
-          "away": "Bayer 04 Leverkusen",
-          "homeScore": 3,
-          "awayScore": 4,
-          "round": "5",
           "provider": "openligadb"
         }
       ]
@@ -5173,9 +5173,18 @@
       "team": "Eintracht Frankfurt",
       "league": "bundesliga",
       "matchName": "Eintracht Frankfurt",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "Bayer 04 Leverkusen",
+          "away": "Eintracht Frankfurt",
+          "homeScore": 4,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Borussia Mönchengladbach",
@@ -5269,15 +5278,6 @@
           "homeScore": 6,
           "awayScore": 0,
           "round": "5",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Eintracht Frankfurt",
-          "away": "SC Freiburg",
-          "homeScore": 2,
-          "awayScore": 2,
-          "round": "4",
           "provider": "openligadb"
         }
       ]
@@ -5395,9 +5395,18 @@
       "team": "Elversberg",
       "league": "bundesliga",
       "matchName": "SV 07 Elversberg",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "SV 07 Elversberg",
+          "away": "Hamburger SV",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "SC Paderborn 07",
@@ -5485,15 +5494,6 @@
           "awayScore": 0,
           "round": "5",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "FC Schalke 04",
-          "away": "SV 07 Elversberg",
-          "homeScore": 0,
-          "awayScore": 0,
-          "round": "4",
-          "provider": "openligadb"
         }
       ]
     },
@@ -5501,9 +5501,18 @@
       "team": "Augsburg",
       "league": "bundesliga",
       "matchName": "FC Augsburg",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "FC Augsburg",
+          "away": "SC Paderborn 07",
+          "homeScore": 3,
+          "awayScore": 2,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "Borussia Dortmund",
@@ -5592,15 +5601,6 @@
           "homeScore": 2,
           "awayScore": 2,
           "round": "5",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "SV Werder Bremen",
-          "away": "FC Augsburg",
-          "homeScore": 3,
-          "awayScore": 2,
-          "round": "4",
           "provider": "openligadb"
         }
       ]
@@ -5720,9 +5720,18 @@
       "team": "Hamburg",
       "league": "bundesliga",
       "matchName": "Hamburger SV",
-      "lastMatchDate": "2026-12-11",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "SV 07 Elversberg",
+          "away": "Hamburger SV",
+          "homeScore": 1,
+          "awayScore": 1,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-11",
           "home": "Hamburger SV",
@@ -5818,15 +5827,6 @@
           "awayScore": 3,
           "round": "5",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Hamburger SV",
-          "away": "1. FC Köln",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "4",
-          "provider": "openligadb"
         }
       ],
       "verifiedSourceUrl": "https://www.livescores.com/football/2026-11-22/?tz=2",
@@ -5836,9 +5836,18 @@
       "team": "Mainz",
       "league": "bundesliga",
       "matchName": "1. FSV Mainz 05",
-      "lastMatchDate": "2026-12-13",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "1. FSV Mainz 05",
+          "away": "1. FC Köln",
+          "homeScore": 2,
+          "awayScore": 2,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-13",
           "home": "1. FSV Mainz 05",
@@ -5933,15 +5942,6 @@
           "awayScore": 4,
           "round": "5",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Borussia Mönchengladbach",
-          "away": "1. FSV Mainz 05",
-          "homeScore": 3,
-          "awayScore": 4,
-          "round": "4",
-          "provider": "openligadb"
         }
       ]
     },
@@ -5949,9 +5949,18 @@
       "team": "Köln",
       "league": "bundesliga",
       "matchName": "1. FC Köln",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "1. FSV Mainz 05",
+          "away": "1. FC Köln",
+          "homeScore": 2,
+          "awayScore": 2,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "1. FC Köln",
@@ -6046,15 +6055,6 @@
           "awayScore": 1,
           "round": "5",
           "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-19",
-          "home": "Hamburger SV",
-          "away": "1. FC Köln",
-          "homeScore": 2,
-          "awayScore": 1,
-          "round": "4",
-          "provider": "openligadb"
         }
       ]
     },
@@ -6062,9 +6062,18 @@
       "team": "Paderborn",
       "league": "bundesliga",
       "matchName": "SC Paderborn 07",
-      "lastMatchDate": "2026-12-12",
+      "lastMatchDate": "2026-12-19",
       "sourceUrl": "https://github.com/oladeeayo/open-matchday/blob/master/data/GER_1_bundesliga/results_2627.csv",
       "matches": [
+        {
+          "date": "2026-12-19",
+          "home": "FC Augsburg",
+          "away": "SC Paderborn 07",
+          "homeScore": 3,
+          "awayScore": 2,
+          "round": "14",
+          "provider": "open-matchday-daily"
+        },
         {
           "date": "2026-12-12",
           "home": "SC Paderborn 07",
@@ -6157,15 +6166,6 @@
           "homeScore": 0,
           "awayScore": 2,
           "round": "5",
-          "provider": "openligadb"
-        },
-        {
-          "date": "2026-09-20",
-          "home": "SC Paderborn 07",
-          "away": "TSG Hoffenheim",
-          "homeScore": 3,
-          "awayScore": 1,
-          "round": "4",
           "provider": "openligadb"
         }
       ]
@@ -18271,5 +18271,5 @@
   "notes": "2026/27 시즌 국내 리그 최근 10경기 스냅샷. 한국시간 2026-11-23 종료 9경기의 양 팀(총 18개 구단)은 LiveScore/Football Web Pages로 검증한 결과를 우선 사용하며, 나머지는 기존 open-matchday 데이터를 사용. 유럽대항전 별도 프로필은 검증 가능한 경기만 표기.",
   "supplementalVerifiedAtKst": "2026-12-06T09:03:08+09:00",
   "supplementalSourceUrl": "https://www.livescore.mobi/football/2026-12-05/",
-  "lastAutoSyncAtKst": "2026-12-19T14:13:52+09:00"
+  "lastAutoSyncAtKst": "2026-12-20T14:01:46+09:00"
 }
