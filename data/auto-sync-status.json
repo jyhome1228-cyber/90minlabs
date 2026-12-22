@@ -1,9 +1,9 @@
 {
-  "lastCheckedAtKst": "2026-12-22T13:51:04+09:00",
+  "lastCheckedAtKst": "2026-12-22T15:44:52+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 0,
+  "completedUpdated": 1,
   "previouslyFinished": 1310,
   "existingScoreConflicts": [
     {
@@ -43,9 +43,26 @@
       "reason": "duplicate provider matches"
     }
   ],
-  "unmatchedSourceResults": 32,
-  "updatedLeagueStandings": [],
+  "unmatchedSourceResults": 33,
+  "updatedLeagueStandings": [
+    "epl",
+    "seriea",
+    "bundesliga",
+    "ligue1",
+    "laliga"
+  ],
   "skippedStandings": [],
-  "changedMatches": [],
+  "changedMatches": [
+    {
+      "league": "epl",
+      "date": "2026-12-22",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "score": [
+        0,
+        2
+      ]
+    }
+  ],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
