@@ -1,9 +1,9 @@
 {
-  "lastCheckedAtKst": "2026-12-27T12:24:47+09:00",
+  "lastCheckedAtKst": "2026-12-27T14:46:18+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 0,
+  "completedUpdated": 19,
   "previouslyFinished": 1311,
   "existingScoreConflicts": [
     {
@@ -44,8 +44,205 @@
     }
   ],
   "unmatchedSourceResults": 33,
-  "updatedLeagueStandings": [],
+  "updatedLeagueStandings": [
+    "epl",
+    "seriea",
+    "bundesliga",
+    "ligue1",
+    "laliga"
+  ],
   "skippedStandings": [],
-  "changedMatches": [],
+  "changedMatches": [
+    {
+      "league": "epl",
+      "date": "2026-12-26",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-27",
+      "home": "Everton",
+      "away": "Sunderland",
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-27",
+      "home": "Fulham",
+      "away": "Brighton",
+      "score": [
+        0,
+        4
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-27",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-27",
+      "home": "Spurs",
+      "away": "Bournemouth",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-27",
+      "home": "Hull",
+      "away": "Liverpool",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "epl",
+      "date": "2026-12-27",
+      "home": "Newcastle",
+      "away": "Man City",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-26",
+      "home": "Bolton Wanderers",
+      "away": "Burnley",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-26",
+      "home": "Sheffield United",
+      "away": "Middlesbrough",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Blackburn Rovers",
+      "away": "Birmingham City",
+      "score": [
+        0,
+        2
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Cardiff City",
+      "away": "Millwall",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Charlton Athletic",
+      "away": "Southampton",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Lincoln City",
+      "away": "West Bromwich Albion",
+      "score": [
+        0,
+        0
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Portsmouth",
+      "away": "Watford",
+      "score": [
+        4,
+        4
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Preston North End",
+      "away": "Derby County",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Queens Park Rangers",
+      "away": "Bristol City",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Stoke City",
+      "away": "Wrexham",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "West Ham United",
+      "away": "Norwich City",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2026-12-27",
+      "home": "Wolverhampton Wanderers",
+      "away": "Swansea City",
+      "score": [
+        2,
+        2
+      ]
+    }
+  ],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
