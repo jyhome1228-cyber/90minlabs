@@ -1,10 +1,10 @@
 {
-  "lastCheckedAtKst": "2026-12-28T15:36:14+09:00",
+  "lastCheckedAtKst": "2026-12-28T16:26:58+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 3,
-  "previouslyFinished": 1330,
+  "completedUpdated": 0,
+  "previouslyFinished": 1333,
   "existingScoreConflicts": [
     {
       "league": "bundesliga",
@@ -44,45 +44,8 @@
     }
   ],
   "unmatchedSourceResults": 33,
-  "updatedLeagueStandings": [
-    "epl",
-    "seriea",
-    "bundesliga",
-    "ligue1",
-    "laliga"
-  ],
+  "updatedLeagueStandings": [],
   "skippedStandings": [],
-  "changedMatches": [
-    {
-      "league": "epl",
-      "date": "2026-12-27",
-      "home": "Coventry",
-      "away": "Chelsea",
-      "score": [
-        1,
-        3
-      ]
-    },
-    {
-      "league": "epl",
-      "date": "2026-12-28",
-      "home": "Man Utd",
-      "away": "Nott'm Forest",
-      "score": [
-        2,
-        0
-      ]
-    },
-    {
-      "league": "epl",
-      "date": "2026-12-28",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "score": [
-        1,
-        1
-      ]
-    }
-  ],
+  "changedMatches": [],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
