@@ -25329,8 +25329,15 @@
       "awayTeam": "Chelsea",
       "awayTeamLeague": "epl",
       "awayCrest": 61,
-      "status": "scheduled",
-      "round": "17"
+      "status": "finished",
+      "round": "17",
+      "score": [
+        1,
+        3
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-28T15:36:14+09:00"
     },
     {
       "date": "2026-12-28",
@@ -25344,8 +25351,15 @@
       "awayTeam": "Nottingham Forest",
       "awayTeamLeague": "epl",
       "awayCrest": 351,
-      "status": "scheduled",
-      "round": "17"
+      "status": "finished",
+      "round": "17",
+      "score": [
+        2,
+        0
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-28T15:36:14+09:00"
     },
     {
       "date": "2026-12-28",
@@ -25359,8 +25373,15 @@
       "awayTeam": "Arsenal",
       "awayTeamLeague": "epl",
       "awayCrest": 57,
-      "status": "scheduled",
-      "round": "17"
+      "status": "finished",
+      "round": "17",
+      "score": [
+        1,
+        1
+      ],
+      "scoreSource": "open-matchday",
+      "scoreSourceUrl": "https://raw.githubusercontent.com/oladeeayo/open-matchday/master/data/ENG_1_premier-league/results_2627.csv",
+      "scoreVerifiedAtKst": "2026-12-28T15:36:14+09:00"
     },
     {
       "date": "2026-12-30",
@@ -43468,7 +43489,7 @@
       "round": "38"
     }
   ],
-  "verifiedAtKst": "2026-12-27T14:46:18+09:00",
+  "verifiedAtKst": "2026-12-28T15:36:14+09:00",
   "verification": {
     "type": "compared-upstream-result-and-fixture-counts",
     "source": "open-matchday",
