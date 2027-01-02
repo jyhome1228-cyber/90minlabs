@@ -3,7 +3,7 @@
   "leagues": {
     "epl": {
       "standings": {
-        "updatedAt": "2027-01-01T13:38:28+09:00",
+        "updatedAt": "2027-01-02T15:18:21+09:00",
         "sourceUrl": "https://scoremondo.com/en/competition/england-premier-league-538/standings",
         "rows": [
           {
@@ -38,6 +38,16 @@
           },
           {
             "rank": 4,
+            "team": "Leeds United",
+            "played": 19,
+            "won": 9,
+            "drawn": 6,
+            "lost": 4,
+            "goalDifference": 15,
+            "points": 33
+          },
+          {
+            "rank": 5,
             "team": "Liverpool",
             "played": 18,
             "won": 9,
@@ -45,16 +55,6 @@
             "lost": 3,
             "goalDifference": 10,
             "points": 33
-          },
-          {
-            "rank": 5,
-            "team": "Leeds United",
-            "played": 18,
-            "won": 8,
-            "drawn": 6,
-            "lost": 4,
-            "goalDifference": 13,
-            "points": 30
           },
           {
             "rank": 6,
@@ -139,11 +139,11 @@
           {
             "rank": 14,
             "team": "Everton",
-            "played": 18,
+            "played": 19,
             "won": 4,
             "drawn": 7,
-            "lost": 7,
-            "goalDifference": -7,
+            "lost": 8,
+            "goalDifference": -9,
             "points": 19
           },
           {
@@ -268,7 +268,7 @@
     },
     "seriea": {
       "standings": {
-        "updatedAt": "2027-01-01T13:38:28+09:00",
+        "updatedAt": "2027-01-02T15:18:21+09:00",
         "sourceUrl": "https://www.legaseriea.it/serie-a/classifica?lang=en",
         "rows": [
           {
@@ -533,7 +533,7 @@
     },
     "bundesliga": {
       "standings": {
-        "updatedAt": "2027-01-01T13:38:28+09:00",
+        "updatedAt": "2027-01-02T15:18:21+09:00",
         "sourceUrl": "https://www.bundesliga.com/en/bundesliga/table/2026-2027",
         "rows": [
           {
@@ -766,7 +766,7 @@
     },
     "ligue1": {
       "standings": {
-        "updatedAt": "2027-01-01T13:38:28+09:00",
+        "updatedAt": "2027-01-02T15:18:21+09:00",
         "sourceUrl": "https://www.ninetyminutesplus.com/league/ligue-1/standings",
         "rows": [
           {
@@ -1005,7 +1005,7 @@
     },
     "laliga": {
       "standings": {
-        "updatedAt": "2027-01-01T13:38:28+09:00",
+        "updatedAt": "2027-01-02T15:18:21+09:00",
         "sourceUrl": "https://www.laliga.com/en-GB/laliga-easports/standing",
         "note": "2026/27 시즌 확정 경기 결과로 자동 재계산한 참고 순위. 동률 규정(상대 전적 등)은 공식 순위와 다를 수 있습니다.",
         "rows": [

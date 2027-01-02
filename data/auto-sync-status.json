@@ -1,9 +1,9 @@
 {
-  "lastCheckedAtKst": "2027-01-02T13:02:00+09:00",
+  "lastCheckedAtKst": "2027-01-02T15:18:21+09:00",
   "source": "open-matchday",
   "schedule": "09:00 Asia/Seoul daily",
   "providerFiles": 9,
-  "completedUpdated": 0,
+  "completedUpdated": 13,
   "previouslyFinished": 1355,
   "existingScoreConflicts": [
     {
@@ -44,8 +44,145 @@
     }
   ],
   "unmatchedSourceResults": 33,
-  "updatedLeagueStandings": [],
+  "updatedLeagueStandings": [
+    "epl",
+    "seriea",
+    "bundesliga",
+    "ligue1",
+    "laliga"
+  ],
   "skippedStandings": [],
-  "changedMatches": [],
+  "changedMatches": [
+    {
+      "league": "epl",
+      "date": "2027-01-02",
+      "home": "Leeds",
+      "away": "Everton",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-01",
+      "home": "Millwall",
+      "away": "Wolverhampton Wanderers",
+      "score": [
+        2,
+        0
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Birmingham City",
+      "away": "Portsmouth",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Bristol City",
+      "away": "West Ham United",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Derby County",
+      "away": "Blackburn Rovers",
+      "score": [
+        1,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Middlesbrough",
+      "away": "Preston North End",
+      "score": [
+        7,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Norwich City",
+      "away": "Lincoln City",
+      "score": [
+        3,
+        0
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Southampton",
+      "away": "Cardiff City",
+      "score": [
+        2,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Swansea City",
+      "away": "Charlton Athletic",
+      "score": [
+        3,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Watford",
+      "away": "Queens Park Rangers",
+      "score": [
+        0,
+        1
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "West Bromwich Albion",
+      "away": "Stoke City",
+      "score": [
+        1,
+        0
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Wrexham",
+      "away": "Bolton Wanderers",
+      "score": [
+        1,
+        2
+      ]
+    },
+    {
+      "league": "championship",
+      "date": "2027-01-02",
+      "home": "Burnley",
+      "away": "Sheffield United",
+      "score": [
+        4,
+        2
+      ]
+    }
+  ],
   "note": "Verified finals only. No guessing; upstream timestamps and scheduling can lag. League standings are derived from the local finished-match calendar."
 }
